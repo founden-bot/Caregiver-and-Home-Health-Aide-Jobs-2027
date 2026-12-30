@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Sunrise Senior Living,
 
 # Sunrise Senior Living: caregiver and home health aide jobs (2027)
 
-**18 open caregiver and home health aide jobs at Sunrise Senior Living on this list. Updated Dec 30, 2026.** [Sunrise Senior Living on CareJobs.Now](https://carejobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**17 open caregiver and home health aide jobs at Sunrise Senior Living on this list. Updated Dec 30, 2026.** [Sunrise Senior Living on CareJobs.Now](https://carejobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "Open caregiver and home health aide jobs at Sunrise Senior Living,
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Beverly Hills, Oceanside and 1 more, CA |  | Dec 29 |
-| [Caregiver PT 7-3](https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt-7-3?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA |  | Dec 28 |
 | [FT Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Charlotte and Raleigh, NC |  | Dec 24 |
 | [PT lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/pt-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charlotte and Raleigh, NC |  | Dec 24 |
 | [Full-time Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/full-time-caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township and Franklin Lakes, NJ |  | Dec 4 |

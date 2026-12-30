@@ -124,8 +124,8 @@ Jump to: [Caregivers](#caregivers) (458), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Orab, Geneva and 18 more, OH |  | Dec 29 |
 | Help Foundation | [Direct Support Professional - Full Time/Part Time](https://carejobs.now/jobs/help-foundation/direct-support-professional-full-time-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Cleveland, OH | $16.5-$18.5/hr | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Orab, Geneva and 18 more, OH |  | Dec 29 |
 | Sevita | [Direct Care Professional](https://carejobs.now/jobs/sevita/direct-care-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Akron, OH |  | Dec 28 |
 | Sevita | [Overnight Direct Care Staff](https://carejobs.now/jobs/sevita/overnight-direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Sardinia and Cambridge, OH |  | Dec 28 |
 | AW Holdings | [Direct Support Professional, DSP](https://carejobs.now/jobs/aw-holdings/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Lima, St. Marys and 2 more, OH | $15-$25/hr | Dec 23 |

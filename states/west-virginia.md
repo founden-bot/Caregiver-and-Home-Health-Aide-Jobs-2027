@@ -21,12 +21,12 @@ Jump to: [Caregivers](#caregivers) (138), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Accoville, Huntington and 23 more, WV |  | Dec 29 |
 | Sevita | [Caregiver (AMAP)](https://carejobs.now/jobs/sevita/caregiver-amap?utm_source=github&utm_medium=caregiver-jobs-list) | Beckley and Martinsburg, WV |  | Dec 3 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charles Town and Charleston, WV |  | Dec 29 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sissonville, Foster and 23 more, WV |  | Dec 29 |
 | Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Weirton and Parkersburg, WV |  | Dec 29 |
 | Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Martinsburg and South Charleston, WV |  | Dec 29 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Accoville, Huntington and 23 more, WV |  | Dec 29 |
 | Sevita | [Caregiver Part-Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Clarksburg, WV |  | Dec 29 |
 | Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Parkersburg and Salem, WV |  | Dec 29 |
 | Visiting Angels Hygeia | [Compassionate In-Home Caregiver Needed](https://carejobs.now/jobs/visiting-angels-hygeia/compassionate-in-home-caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Maidsville, WV | $15-$18/hr | Dec 28 |

@@ -11,17 +11,16 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (10), [Arlington](../cities/arlington-va.md) (5), [Charlottesville](../cities/charlottesville-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Hampton](../cities/hampton-va.md) (5), [Woodbridge](../cities/woodbridge-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (10), [Charlottesville](../cities/charlottesville-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Hampton](../cities/hampton-va.md) (5), [Woodbridge](../cities/woodbridge-va.md) (5)
 
 Jump to: [Caregivers](#caregivers) (549), [Home health aides](#home-health-aides) (44), [Direct support professionals](#direct-support-professionals) (65)
 
 ## Caregivers
 
-**549 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $19.00, with $17.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
+**549 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $19.00, with $17.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sunrise Senior Living | [Caregiver PT 7-3](https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt-7-3?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA |  | Dec 28 |
 | Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Allen and Williamsburg, VA |  | Dec 8 |
 | Senior Helpers | [Caregiver-CNA/PCA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-pca-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Warrenton, Culpeper and 1 more, VA | $14-$20/hr | Feb 14, 2026 |
 | Senior Helpers of Warrenton | [Caregiver CNA, PCA, HHA](https://carejobs.now/jobs/senior-helpers-of-warrenton/caregiver-cna-pca-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Warrenton, Culpeper and 1 more, VA | $17-$20/hr | Dec 7, 2024 |

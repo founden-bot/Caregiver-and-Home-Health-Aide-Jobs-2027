@@ -13,8 +13,8 @@ description: "5 open caregiver and home health aide jobs in Richmond, Indiana, w
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CommonSpirit Health | [Home Health Aide - PRN](https://carejobs.now/jobs/commonspirit-health/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | $17.24-$24.35/hr | Nov 27 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| CommonSpirit Health | [Home Health Aide - PRN](https://carejobs.now/jobs/commonspirit-health/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | $17.24-$24.35/hr | Nov 27 |
 | AW Holdings | [DSP Career Coach](https://carejobs.now/jobs/aw-holdings/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Dec 18 |
 | Benchmark Human Services-IN | [DSP Career Coach](https://carejobs.now/jobs/benchmark-human-services-in/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Dec 18 |
 | Damar Services | [Residential Direct Support Specialist](https://carejobs.now/jobs/damar-services/residential-direct-support-specialist?utm_source=github&utm_medium=caregiver-jobs-list) | $15.25/hour | Dec 2 |

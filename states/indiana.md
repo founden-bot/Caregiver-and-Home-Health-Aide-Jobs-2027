@@ -118,8 +118,8 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Franklin and 4 more, IN |  | Dec 30 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, Indianapolis and 23 more, IN |  | Dec 29 |
+| Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Franklin and 4 more, IN |  | Dec 30 |
 | Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, New Haven and 1 more, IN |  | Dec 29 |
 | Dungarvin | [Direct Support Professional (DSP) / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN |  | Dec 28 |
 | Dungarvin | [Direct Support Professional / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Shelbyville, IN |  | Dec 28 |
