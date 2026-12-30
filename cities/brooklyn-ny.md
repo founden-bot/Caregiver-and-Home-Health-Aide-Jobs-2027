@@ -1,0 +1,27 @@
+---
+title: "Caregiver, Home Health Aide and DSP Jobs in Brooklyn, NY (2027)"
+description: "12 open caregiver and home health aide jobs in Brooklyn, New York, with the pay each posting states. Updated every day."
+---
+
+# Caregiver, Home Health Aide and DSP Jobs in Brooklyn, NY (2027)
+
+**12 open caregiver and home health aide jobs in Brooklyn, NY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New York: [caregivers](https://carejobs.now/occupations/caregiver/new-york?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/new-york?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+
+[This list in New York](../states/new-york.md) · [All caregiver and home health aide jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Elite Home Health Care | [Home Health Aide](https://carejobs.now/jobs/elite-home-health-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $19.65-$21/hr | Dec 21 |
+| Constant Care Health Services | [HHA](https://carejobs.now/jobs/constant-care-health-services/hha?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 11 |
+| Affirmed Home Care | [Home Health Aide Short Hours and Long Hours](https://carejobs.now/jobs/affirmed-home-care/home-health-aide-short-hours-and-long-hours?utm_source=github&utm_medium=caregiver-jobs-list) | $19.65-$21/hr | Sep 14 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| Community Options | [Senior Direct Support Professional](https://carejobs.now/jobs/community-options/senior-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
+| AHRC New York City | [DSP Complex Needs - Brooklyn](https://carejobs.now/jobs/ahrc-new-york-city/dsp-complex-needs-brooklyn?utm_source=github&utm_medium=caregiver-jobs-list) | $22 per hour | Dec 24 |
+| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \# 868bhxhtx](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-868bhxhtx?utm_source=github&utm_medium=caregiver-jobs-list) | $30/hour | Dec 23 |
+| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \#8687drhar](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-8687drhar?utm_source=github&utm_medium=caregiver-jobs-list) | $30/hour | Dec 23 |
+| Castle Rock Home Care | [Home Health Aide for Pediatric Case in Brooklyn](https://carejobs.now/jobs/castle-rock-home-care/home-health-aide-for-pediatric-case-in-brooklyn?utm_source=github&utm_medium=caregiver-jobs-list) | $22/hr | Dec 17 |
+| EOM Home Care | [Lead Home Health Aide (HHA)](https://carejobs.now/jobs/eom-home-care/lead-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 16 |
+| Services for the Underserved | [Direct Support Professional](https://carejobs.now/jobs/services-for-the-underserved/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $19-$20/hr | Dec 16 |
+| The New York Foundling | [DSP - Schenck Court](https://carejobs.now/jobs/the-new-york-foundling/dsp-schenck-court?utm_source=github&utm_medium=caregiver-jobs-list) | $19.54/hour | Dec 12 |
