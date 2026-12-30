@@ -13,9 +13,9 @@ description: "16 open caregiver and home health aide jobs in Indianapolis, India
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | CorsoCare | [Home Health Aide](https://carejobs.now/jobs/corsocare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$22/hr | Dec 3 |
 | Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Right at Home Indianapolis Southeast, IN | [Personal Care Attendant needed for the Trafalgar location](https://carejobs.now/jobs/right-at-home-indianapolis-southeast-in/personal-care-attendant-needed-for-the-trafalgar-location?utm_source=github&utm_medium=caregiver-jobs-list) | $16/hr | Dec 28 |
 | Right At Home Indianapolis West | [Immediate Hire!!! Male Caregiver Needed](https://carejobs.now/jobs/right-at-home-indianapolis-west/immediate-hire-male-caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 23 |
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 17 |

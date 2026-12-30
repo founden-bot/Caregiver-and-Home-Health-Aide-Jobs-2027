@@ -13,9 +13,9 @@ description: "8 open caregiver and home health aide jobs in Springfield, Missour
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | VitalCaring | [Home Health Aide, HHA - PRN](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list) |  | Sep 9 |
 | Elara Caring | [Special Care Aide SCA](https://carejobs.now/jobs/elara-caring/special-care-aide-sca?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | BAYADA Home Health Care | [Part Time Special Needs Caregiver (DSP)](https://carejobs.now/jobs/bayada/part-time-special-needs-caregiver-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
 | Phoenix Senior Living | [Resident Care Associate](https://carejobs.now/jobs/phoenix-senior-living/resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
 | Turners Rock Senior Living | [Senior Living Caregiver](https://carejobs.now/jobs/turners-rock-senior-living/senior-living-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |

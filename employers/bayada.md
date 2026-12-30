@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at BAYADA Home Health Car
 
 # BAYADA Home Health Care: caregiver and home health aide jobs (2027)
 
-**65 open caregiver and home health aide jobs at BAYADA Home Health Care on this list. Updated Dec 30, 2026.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**66 open caregiver and home health aide jobs at BAYADA Home Health Care on this list. Updated Dec 30, 2026.** [BAYADA Home Health Care on CareJobs.Now](https://carejobs.now/employers/bayada?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -16,6 +16,7 @@ description: "Open caregiver and home health aide jobs at BAYADA Home Health Car
 | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://carejobs.now/jobs/bayada/certified-nursing-assistant-cna-home-health-aide-hha-pediatrics?utm_source=github&utm_medium=caregiver-jobs-list) | St. Marys, Indiana and 2 more, PA |  | Dec 29 |
 | [Home Health Aide (HHA) In-Home Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-in-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, FL | $17-19/hour | Dec 29 |
 | [HHA, Home Health Aide](https://carejobs.now/jobs/bayada/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Dec 28 |
+| [Home Caregiver/HHA](https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ | $16.50-$20.00/HR | Dec 23 |
 | [Home Health Aide](https://carejobs.now/jobs/bayada/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lynn and Dedham, MA |  | Dec 21 |
 | [Home Health Aide (HHA)](https://carejobs.now/jobs/bayada/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Waltham, Beverly and 3 more, MA |  | Dec 17 |
 | [Caregiver/HHA - Home Health Aide](https://carejobs.now/jobs/bayada/caregiver-hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sierra Vista, AZ | $16.75 - $30.00/hour | Dec 16 |
@@ -24,6 +25,7 @@ description: "Open caregiver and home health aide jobs at BAYADA Home Health Car
 | [Home Health Aide- Adult Care](https://carejobs.now/jobs/bayada/home-health-aide-adult-care?utm_source=github&utm_medium=caregiver-jobs-list) | Wilkes-Barre and Dallas, PA |  | Dec 15 |
 | [Caregiver/HHA](https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City, AZ | $16.50-$20.00/HR | Dec 9 |
 | [Home Health Aide - Pediatrics](https://carejobs.now/jobs/bayada/home-health-aide-pediatrics?utm_source=github&utm_medium=caregiver-jobs-list) | DuBois, Clearfield and 3 more, PA | $15.50/hour | Dec 9 |
+| [Private In-Home Caregiver](https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ | $16.75 - $30.00/hour | Dec 9 |
 | [Caregiver / CNA / PCA /HHA – In-Home Senior Care](https://carejobs.now/jobs/bayada/caregiver-cna-pca-hha-in-home-senior-care?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson and Las Vegas, NV |  | Dec 2 |
 | [Home Health Aide, Home Health](https://carejobs.now/jobs/bayada/home-health-aide-home-health?utm_source=github&utm_medium=caregiver-jobs-list) | Lewes, DE |  | Nov 30 |
 | [Home Health Aide (HHA) - Pediatric Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-pediatric-care?utm_source=github&utm_medium=caregiver-jobs-list) | Loganton, Renovo and 1 more, PA |  | Nov 16 |
@@ -58,7 +60,6 @@ description: "Open caregiver and home health aide jobs at BAYADA Home Health Car
 | [Help Someone Build Their Best Life - Caregiver for People with Disabilities](https://carejobs.now/jobs/bayada/help-someone-build-their-best-life-caregiver-for-people-with-disabilities?utm_source=github&utm_medium=caregiver-jobs-list) | Eleele, HI | $21/Hour | Dec 24 |
 | [Special Needs Caregiver](https://carejobs.now/jobs/bayada/special-needs-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kihei and Aiea, HI |  | Dec 24 |
 | [Direct Support Professional (DSP) / Special Needs Caregiver](https://carejobs.now/jobs/bayada/direct-support-professional-dsp-special-needs-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Harrisonville, MO |  | Dec 23 |
-| [Home Caregiver/HHA](https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ | $16.50-$20.00/HR | Dec 23 |
 | [Homemakers needed for the Greenfield and surrounding areas](https://carejobs.now/jobs/bayada/homemakers-needed-for-the-greenfield-and-surrounding-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, MA | $23.00 / hour | Dec 23 |
 | [Special Needs Caregiver / DSP](https://carejobs.now/jobs/bayada/special-needs-caregiver-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Fulton, MO | $16-$20/hr | Dec 23 |
 | [Direct Care Worker](https://carejobs.now/jobs/bayada/direct-care-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Leland, NC |  | Dec 22 |

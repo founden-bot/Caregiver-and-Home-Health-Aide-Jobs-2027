@@ -1,6 +1,6 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Arizona (2027)"
-description: "561 open caregiver and home health aide jobs in Arizona, at Upscale Home Care, Sevita, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "561 open caregiver and home health aide jobs in Arizona, at Upscale Home Care, BAYADA Home Health Care, Sevita and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Arizona (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (28), [Tucson](../cities/tucson-az.md) (17), [Mesa](../cities/mesa-az.md) (10), [Chandler](../cities/chandler-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (7), [Glendale](../cities/glendale-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5), [Sun City](../cities/sun-city-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (28), [Tucson](../cities/tucson-az.md) (18), [Mesa](../cities/mesa-az.md) (10), [Chandler](../cities/chandler-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (7), [Glendale](../cities/glendale-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5), [Sun City](../cities/sun-city-az.md) (5), [Tempe](../cities/tempe-az.md) (5)
 
 Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides) (30), [Direct support professionals](#direct-support-professionals) (114)
 
@@ -21,16 +21,17 @@ Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [Private In-Home Caregiver](https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ | $16.75 - $30.00/hour | Dec 9 |
+| BAYADA Home Health Care | [Caregiver/HHA](https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City, AZ | $16.50-$20.00/HR | Dec 9 |
+| BAYADA Home Health Care | [Certified Caregiver/CNA/ Certified Nursing Assistant](https://carejobs.now/jobs/bayada/certified-caregiver-cna-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Oro Valley, AZ | $16.75 - $30.00/hour | Dec 16 |
+| BAYADA Home Health Care | [Home Caregiver/HHA](https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ | $16.50-$20.00/HR | Dec 23 |
+| BAYADA Home Health Care | [Caregiver/HHA - Home Health Aide](https://carejobs.now/jobs/bayada/caregiver-hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sierra Vista, AZ | $16.75 - $30.00/hour | Dec 16 |
 | Brookdale Senior Living | [Certified Caregiver](https://carejobs.now/jobs/brookdale-senior-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Dec 24 |
 | Spectrum Retirement Communities | [Certified Caregiver, Assisted Living](https://carejobs.now/jobs/spectrum-retirement-communities/certified-caregiver-assisted-living?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler and Mesa, AZ | $19 - $22/hour | Dec 23 |
 | LCS (Life Care Services) | [Certified Caregiver - PRN - Home Care](https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-prn-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $18.50 - $22.50/hour | Dec 21 |
-| BAYADA Home Health Care | [Caregiver/HHA - Home Health Aide](https://carejobs.now/jobs/bayada/caregiver-hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sierra Vista, AZ | $16.75 - $30.00/hour | Dec 16 |
-| BAYADA Home Health Care | [Certified Caregiver/CNA/ Certified Nursing Assistant](https://carejobs.now/jobs/bayada/certified-caregiver-cna-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Oro Valley, AZ | $16.75 - $30.00/hour | Dec 16 |
-| BAYADA Home Health Care | [Caregiver/HHA](https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City, AZ | $16.50-$20.00/HR | Dec 9 |
 | The Beatitudes Campus | [Certified Caregiver FT $21.12/hour- Day shift-6am to 6:30pm- 3 days/week](https://carejobs.now/jobs/the-beatitudes-campus/certified-caregiver-ft-21-12-hour-day-shift-6am-to-6-30pm-3-days-week?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $21.12/hr | Oct 19 |
 | The Beatitudes Campus | [Certified Caregiver FT $21.12/hour- NOC shift-6pm to 6:30am- 3 days/week](https://carejobs.now/jobs/the-beatitudes-campus/certified-caregiver-ft-21-12-hour-noc-shift-6pm-to-6-30am-3-days-week?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $21.12/hr | Oct 19 |
 | Touchmark | [Certified Caregiver](https://carejobs.now/jobs/touchmark/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Prescott, AZ |  | Aug 31 |
-| Clearwater Living | [Certified Caregiver - Part-Time](https://carejobs.now/jobs/clearwater-living/certified-caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Gilbert, AZ |  | Jul 23 |
 | Golden Heart Senior Care | [Overnight Certified Caregiver](https://carejobs.now/jobs/golden-heart-senior-care/overnight-certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City and Phoenix West Valley, AZ | $17-$19/hr | Oct 21 |
 | Spectrum Retirement Communities | [Certified Caregiver, Memory Care](https://carejobs.now/jobs/spectrum-retirement-communities/certified-caregiver-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Scottsdale, AZ | $19 - $21/hour | Dec 2 |
 | Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ |  | Dec 30 |
@@ -56,7 +57,6 @@ Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides
 | One You Love Homecare | [PRN - Night shift only Caregiver](https://carejobs.now/jobs/one-you-love-homecare/prn-night-shift-only-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler, AZ | $20/hr | Dec 28 |
 | ComForCare | [Caregiver / Home Health Aide](https://carejobs.now/jobs/comforcare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Peoria, AZ | $14-$18.50/hr | Dec 25 |
 | Eden Health | [In Home Caregiver](https://carejobs.now/jobs/eden-health/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Safford, Sierra Vista and 1 more, AZ |  | Dec 24 |
-| BAYADA Home Health Care | [Home Caregiver/HHA](https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ | $16.50-$20.00/HR | Dec 23 |
 | MBK Senior Living | [Caregiver](https://carejobs.now/jobs/mbk-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gilbert: Sky Ridge, Mesa: Sky Vista and 1 more, AZ |  | Dec 23 |
 | Upscale Home Care | [Experienced Caregiver](https://carejobs.now/jobs/upscale-home-care/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $16-$18/hr | Dec 23 |
 | MBK Senior Living | [PRN Caregiver](https://carejobs.now/jobs/mbk-senior-living/prn-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gilbert: Sky Ridge, AZ | $16-$21/hr | Dec 22 |
@@ -82,6 +82,7 @@ Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Scottsdale, Glendale and 1 more, AZ |  | Dec 16 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, Cottonwood and 1 more, AZ | $33,700-$56,900/yr | Oct 21 |
 | Angels Care Home Health | [Home Health Aide - Apache Junction, AZ](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-apache-junction-az?utm_source=github&utm_medium=caregiver-jobs-list) | Apache Junction, AZ |  | Oct 8 |
+| MD Home Health | [Home Health Aide - Phoenix, AZ](https://carejobs.now/jobs/md-home-health/home-health-aide-phoenix-az?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $24-$25/hr | Oct 6 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Dec 20 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA)](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Camp Verde, AZ | $13-$20/hr | Dec 16 |
 | Upscale Home Care | [Veteran Home Health Aide](https://carejobs.now/jobs/upscale-home-care/veteran-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Peridot, AZ | $18-$20/hr | Dec 14 |
@@ -101,7 +102,6 @@ Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides
 | Golden Heart Senior Care | [CNA / HHA / Certified Caregiver](https://carejobs.now/jobs/golden-heart-senior-care/cna-hha-certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City and Phoenix West Valley, AZ | $17-$19/hr | Oct 21 |
 | Angels Care Home Health | [Home Health Aide - Prescott Valley, AZ](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-prescott-valley-az?utm_source=github&utm_medium=caregiver-jobs-list) | Prescott Valley, AZ |  | Oct 12 |
 | Angels Care Home Health | [Home Health Aide - Sun City West, AZ](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-sun-city-west-az?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City West, AZ |  | Oct 12 |
-| MD Home Health | [Home Health Aide - Phoenix, AZ](https://carejobs.now/jobs/md-home-health/home-health-aide-phoenix-az?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $24-$25/hr | Oct 6 |
 | Senior Helpers of Sun City West, AZ | [Home Care Aide](https://carejobs.now/jobs/senior-helpers-of-sun-city-west-az/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City West, AZ | $17-$18/hr | Feb 14, 2026 |
 
 ## Direct support professionals

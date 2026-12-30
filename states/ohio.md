@@ -17,12 +17,11 @@ Jump to: [Caregivers](#caregivers) (458), [Home health aides](#home-health-aides
 
 ## Caregivers
 
-**458 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
+**458 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Caregiver Part-Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Geneva and Canton, OH |  | Dec 29 |
-| Cherished Companions Home Care | [Part-Time Elderly Companion/ Caregiver](https://carejobs.now/jobs/cherished-companions-home-care/part-time-elderly-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Middlefield, OH | $16.75-$18.75/hr | Jun 20, 2025 |
 | Touching Hearts of Cleveland | [Companion Caregiver](https://carejobs.now/jobs/touching-hearts-of-cleveland/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Akron, Wadsworth and 1 more, OH |  | Nov 20 |
 | Optalis Health & Rehabilitation | [Resident Assistant- Cranberry Park at Mill Run](https://carejobs.now/jobs/optalis-health-and-rehabilitation/resident-assistant-cranberry-park-at-mill-run?utm_source=github&utm_medium=caregiver-jobs-list) | Hilliard, OH |  | Dec 30 |
 | Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Austintown Township, OH |  | Dec 30 |

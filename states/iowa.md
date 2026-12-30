@@ -21,9 +21,9 @@ Jump to: [Caregivers](#caregivers) (182), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sioux City, Ankeny and 8 more, IA |  | Dec 29 |
 | Sevita | [Group Home Caregiver](https://carejobs.now/jobs/sevita/group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion and Cedar Rapids, IA |  | Dec 29 |
 | Sevita | [Caregiver for Residential Program](https://carejobs.now/jobs/sevita/caregiver-for-residential-program?utm_source=github&utm_medium=caregiver-jobs-list) | Marshalltown, Cedar Rapids and 3 more, IA |  | Dec 28 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sioux City, Ankeny and 8 more, IA |  | Dec 29 |
 | Sevita | [Adult Day Health Caregiver](https://carejobs.now/jobs/sevita/adult-day-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hiawatha, IA |  | Dec 21 |
 | Sevita | [Day Program Caregiver](https://carejobs.now/jobs/sevita/day-program-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Waterloo, West Des Moines and 1 more, IA | $15.25-$17.50/hr | Nov 13 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rock Rapids, IA |  | Dec 29 |
