@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (16), [Fort Wayne](../cities/fort-wayne-in.md) (10), [South Bend](../cities/south-bend-in.md) (9), [Valparaiso](../cities/valparaiso-in.md) (8), [Lafayette](../cities/lafayette-in.md) (7), [Fishers](../cities/fishers-in.md) (5), [Richmond](../cities/richmond-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (17), [Fort Wayne](../cities/fort-wayne-in.md) (10), [South Bend](../cities/south-bend-in.md) (9), [Valparaiso](../cities/valparaiso-in.md) (9), [Lafayette](../cities/lafayette-in.md) (7), [Fishers](../cities/fishers-in.md) (5), [Richmond](../cities/richmond-in.md) (5)
 
 Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides) (134), [Direct support professionals](#direct-support-professionals) (78)
 
@@ -65,7 +65,7 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**134 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $17.00, with $16.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**134 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $17.00, with $16.50 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -79,6 +79,8 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 | BrightStar Care of Valparaiso | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-of-valparaiso/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, IN | $16-$17/hr | Oct 23, 2015 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA)](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Lawrenceburg, IN | $13-$20/hr | Dec 16 |
 | Trilogy Health Services | [Certified Home Health Aide (HHA)](https://carejobs.now/jobs/trilogy-health-services/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Monticello, Delphi and 16 more, IN |  | Dec 16 |
+| The Wyndmoor of Castleton | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-wyndmoor-of-castleton/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN | $17-$18/hr | Oct 29 |
+| Benchmark Human Services-IN | [Home Health Aide (HHA) / Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/benchmark-human-services-in/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso and Kendallville, IN | $16/hr | Oct 23 |
 | PurposeCare | [On Call Home Health Aide-Madison and Delaware Counties, Indiana](https://carejobs.now/jobs/purposecare/on-call-home-health-aide-madison-and-delaware-counties-indiana?utm_source=github&utm_medium=caregiver-jobs-list) | Anderson, IN |  | Dec 30 |
 | Assisting Hands Home Care | [Home Care Aide](https://carejobs.now/jobs/assisting-hands-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Highland, IN | $14-$26/hr | Dec 28 |
 | Village Caregiving | [Home Health Aide](https://carejobs.now/jobs/village-caregiving/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Madison, IN |  | Dec 28 |

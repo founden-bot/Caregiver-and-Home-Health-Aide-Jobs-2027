@@ -72,6 +72,7 @@ Jump to: [Caregivers](#caregivers) (377), [Home health aides](#home-health-aides
 |---|---|---|---|---|
 | CentraCare | [Home Health Aide](https://carejobs.now/jobs/centracare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waite Park, MN | $18.06-$27.07/hr | Dec 28 |
 | Adara Home Health | [Home Health Aide (CNA)](https://carejobs.now/jobs/adara-home-health/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Lakeville and Owatonna, MN | $16 - $22 per hour | Dec 28 |
+| Comfort Keepers | [Home Health Aide (HHA)](https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Anoka, MN | $17-$24/hr | Dec 24 |
 | Cassia | [Home Health Aide (CNA)](https://carejobs.now/jobs/cassia/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Buffalo, MN | $22-$25/hr | Dec 3 |
 | BrightStar Care Franchise Network | [Per Diem Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/per-diem-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rochester and Duluth, MN | $19-$22/hr | Nov 20 |
 | Grand Meadow Senior Living | [Home Health Aide (HHA)](https://carejobs.now/jobs/grand-meadow-senior-living/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Meadow, MN | $22.00-$24.30/hour | Nov 13 |
@@ -83,7 +84,6 @@ Jump to: [Caregivers](#caregivers) (377), [Home health aides](#home-health-aides
 | Village Caregiving | [Home Health Aide (HHA)](https://carejobs.now/jobs/village-caregiving/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Albert Lea, MN |  | Dec 29 |
 | Comfort Keepers \#581 | [PT In Home Health Aide](https://carejobs.now/jobs/comfort-keepers-581/pt-in-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Brainerd, MN | $18-$21/hr | Dec 29 |
 | Cura Health | [Home Health Aide - Day Shift - Meadow Place Assisted Living](https://carejobs.now/jobs/cura-health/home-health-aide-day-shift-meadow-place-assisted-living?utm_source=github&utm_medium=caregiver-jobs-list) | Long Prairie, MN | $17.25-$19.75/hour | Dec 29 |
-| Comfort Keepers | [Home Health Aide (HHA)](https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Anoka, MN | $17-$24/hr | Dec 24 |
 | Right at Home Lino Lakes | [HHA/Caregiver](https://carejobs.now/jobs/right-at-home-lino-lakes/hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Blaine, MN | $19-$21/hr | Dec 23 |
 | Essentia Health | [Home Hospice Aide - Virginia - Virginia, MN](https://carejobs.now/jobs/essentia-health/home-hospice-aide-virginia-virginia-mn?utm_source=github&utm_medium=caregiver-jobs-list) | Virginia, MN |  | Dec 22 |
 | Cura Health | [Home Care Aide at Garden View Assisted Living - DAY SHIFT](https://carejobs.now/jobs/cura-health/home-care-aide-at-garden-view-assisted-living-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Watkins, MN |  | Dec 21 |
@@ -114,12 +114,10 @@ Jump to: [Caregivers](#caregivers) (377), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**175 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.00, with $19.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/minnesota?utm_source=github&utm_medium=caregiver-jobs-list).
+**175 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.00, with $19.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/minnesota?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Rudolph Community and Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Shakopee and Cedar Lake, MN | $17-$25/hr | Dec 16 |
-| Rudolph Community and Care | [Direct Support Professional (DSP) - Bonus Included!](https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp-bonus-included?utm_source=github&utm_medium=caregiver-jobs-list) | Elko New Market, MN | $17-$25/hr | Nov 20 |
 | Redwood Family Care Network | [Direct Support Professional-Crookston](https://carejobs.now/jobs/redwood-family-care-network/direct-support-professional-crookston?utm_source=github&utm_medium=caregiver-jobs-list) | East Grand Forks, MN | $15.75 to $17.25/hr | Dec 29 |
 | Redwood Family Care Network | [Direct Support Professional -East Grand Forks](https://carejobs.now/jobs/redwood-family-care-network/direct-support-professional-east-grand-forks?utm_source=github&utm_medium=caregiver-jobs-list) | East Grand Forks, MN | $15.75 to $17.25/hr | Dec 29 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Austin, Owatonna and 23 more, MN |  | Dec 29 |
@@ -139,6 +137,7 @@ Jump to: [Caregivers](#caregivers) (377), [Home health aides](#home-health-aides
 | Redwood Family Care Network | [Direct Support Professional-Bemidji, MN (Temp)](https://carejobs.now/jobs/redwood-family-care-network/direct-support-professional-bemidji-mn-temp?utm_source=github&utm_medium=caregiver-jobs-list) | Bemidji, MN | $15.75 to $17.25/hr | Dec 17 |
 | Hearts in Homes MN | [DSP In Home Caregiver Weekends](https://carejobs.now/jobs/hearts-in-homes-mn/dsp-in-home-caregiver-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Delano, MN | $22/hr | Dec 17 |
 | Mt Olivet Rolling Acres | [Direct Support Professional (DSP) -Asleep Overnight- Glen Lake](https://carejobs.now/jobs/mt-olivet-rolling-acres/direct-support-professional-dsp-asleep-overnight-glen-lake?utm_source=github&utm_medium=caregiver-jobs-list) | Minnetonka, MN | $18/hr | Dec 17 |
+| Rudolph Community and Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Shakopee and Cedar Lake, MN | $17-$25/hr | Dec 16 |
 | Rise | [Direct Support Professional Lead - Supported Employment Team (ASL Proficient)](https://carejobs.now/jobs/rise/direct-support-professional-lead-supported-employment-team-asl-proficient?utm_source=github&utm_medium=caregiver-jobs-list) | New Brighton, MN | $21.01-$22.06/hr | Dec 16 |
 | Opportunity Matters | [Float Direct Support Professional](https://carejobs.now/jobs/opportunity-matters/float-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | St. Cloud, MN | $19.50/hr | Dec 15 |
 | Hearts in Homes MN | [DSP In Home Caregiver Delano MN](https://carejobs.now/jobs/hearts-in-homes-mn/dsp-in-home-caregiver-delano-mn?utm_source=github&utm_medium=caregiver-jobs-list) | Delano, MN | $21-$22/hr | Dec 15 |

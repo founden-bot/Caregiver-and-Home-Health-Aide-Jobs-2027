@@ -21,10 +21,10 @@ Jump to: [Caregivers](#caregivers) (417), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [Private In-Home Caregiver](https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ | $16.75 - $30.00/hour | Dec 9 |
-| BAYADA Home Health Care | [Caregiver/HHA](https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City, AZ | $16.50-$20.00/HR | Dec 9 |
-| BAYADA Home Health Care | [Certified Caregiver/CNA/ Certified Nursing Assistant](https://carejobs.now/jobs/bayada/certified-caregiver-cna-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Oro Valley, AZ | $16.75 - $30.00/hour | Dec 16 |
 | BAYADA Home Health Care | [Home Caregiver/HHA](https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mesa, AZ | $16.50-$20.00/HR | Dec 23 |
+| BAYADA Home Health Care | [Caregiver/HHA](https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sun City, AZ | $16.50-$20.00/HR | Dec 9 |
+| BAYADA Home Health Care | [Private In-Home Caregiver](https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ | $16.75 - $30.00/hour | Dec 9 |
+| BAYADA Home Health Care | [Certified Caregiver/CNA/ Certified Nursing Assistant](https://carejobs.now/jobs/bayada/certified-caregiver-cna-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Oro Valley, AZ | $16.75 - $30.00/hour | Dec 16 |
 | BAYADA Home Health Care | [Caregiver/HHA - Home Health Aide](https://carejobs.now/jobs/bayada/caregiver-hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sierra Vista, AZ | $16.75 - $30.00/hour | Dec 16 |
 | Brookdale Senior Living | [Certified Caregiver](https://carejobs.now/jobs/brookdale-senior-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Dec 24 |
 | Spectrum Retirement Communities | [Certified Caregiver, Assisted Living](https://carejobs.now/jobs/spectrum-retirement-communities/certified-caregiver-assisted-living?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler and Mesa, AZ | $19 - $22/hour | Dec 23 |

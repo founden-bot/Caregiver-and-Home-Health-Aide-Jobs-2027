@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Comfort Keepers, with 
 
 # Comfort Keepers: caregiver and home health aide jobs (2027)
 
-**33 open caregiver and home health aide jobs at Comfort Keepers on this list. Updated Dec 30, 2026.** [Comfort Keepers on CareJobs.Now](https://carejobs.now/employers/comfort-keepers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**35 open caregiver and home health aide jobs at Comfort Keepers on this list. Updated Dec 30, 2026.** [Comfort Keepers on CareJobs.Now](https://carejobs.now/employers/comfort-keepers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,12 +13,14 @@ description: "Open caregiver and home health aide jobs at Comfort Keepers, with 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Home Health Aide (HHA)](https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Middleburg, Jacksonville and 12 more, FL | $17-$24/hr | Dec 24 |
 | [Home Health Aide](https://carejobs.now/jobs/comfort-keepers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Winter Haven and Green Cove Springs, FL |  | Dec 11 |
 | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valdosta, GA |  | Dec 8 |
+| [CNA/Caregivers - Chestertown/Rock Hall](https://carejobs.now/jobs/comfort-keepers/cna-caregivers-chestertown-rock-hall?utm_source=github&utm_medium=caregiver-jobs-list) | Chestertown, MD | $17-$19/hr | Nov 21 |
+| [Home Health Aide/Caregiver needed Parlin, Perth Amboy](https://carejobs.now/jobs/comfort-keepers/home-health-aide-caregiver-needed-parlin-perth-amboy?utm_source=github&utm_medium=caregiver-jobs-list) | Perth Amboy, NJ |  | Nov 12 |
 | [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Elk Grove, Sacramento and 9 more, CA |  | Dec 29 |
 | [1:1 In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/1-1-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Manitowoc, Sheboygan and 3 more, WI | $17-$18/hr | Dec 28 |
 | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Foley, Huntsville and 2 more, AL |  | Dec 28 |
-| [Home Health Aide (HHA)](https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Middleburg, Jacksonville and 12 more, FL | $17-$24/hr | Dec 24 |
 | [Caregiver / Dog Lover – Chandler, AZ](https://carejobs.now/jobs/comfort-keepers/caregiver-dog-lover-chandler-az?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler, AZ |  | Dec 18 |
 | [Direct Care Professional](https://carejobs.now/jobs/comfort-keepers/direct-care-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus and Shelby, NC | $13-$18/hr | Dec 17 |
 | [Direct Support Professional](https://carejobs.now/jobs/comfort-keepers/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Lakeland, Celebration and 3 more, FL | $17-$18.50/hr | Dec 15 |

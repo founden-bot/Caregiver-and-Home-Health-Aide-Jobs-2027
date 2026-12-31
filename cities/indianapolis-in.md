@@ -1,11 +1,11 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Indianapolis, IN (2027)"
-description: "16 open caregiver and home health aide jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
+description: "17 open caregiver and home health aide jobs in Indianapolis, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Indianapolis, IN (2027)
 
-**16 open caregiver and home health aide jobs in Indianapolis, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Indiana: [caregivers](https://carejobs.now/occupations/caregiver/indiana?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**17 open caregiver and home health aide jobs in Indianapolis, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Indiana: [caregivers](https://carejobs.now/occupations/caregiver/indiana?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,6 +14,7 @@ description: "16 open caregiver and home health aide jobs in Indianapolis, India
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | CorsoCare | [Home Health Aide](https://carejobs.now/jobs/corsocare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$22/hr | Dec 3 |
+| The Wyndmoor of Castleton | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-wyndmoor-of-castleton/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | $17-$18/hr | Oct 29 |
 | Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Right at Home Indianapolis Southeast, IN | [Personal Care Attendant needed for the Trafalgar location](https://carejobs.now/jobs/right-at-home-indianapolis-southeast-in/personal-care-attendant-needed-for-the-trafalgar-location?utm_source=github&utm_medium=caregiver-jobs-list) | $16/hr | Dec 28 |

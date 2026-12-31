@@ -80,7 +80,6 @@ Jump to: [Caregivers](#caregivers) (647), [Home health aides](#home-health-aides
 | Humana | [Home Health Aide-Per Diem](https://carejobs.now/jobs/humana/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA | $33,700-$52,600/yr | Oct 21 |
 | Destiny's Child | [Home Health Aide](https://carejobs.now/jobs/destinys-child/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA | $12.5-$13/hr | Aug 24, 2023 |
 | Right at Home Peachtree City | [Home Health Aide](https://carejobs.now/jobs/right-at-home-peachtree-city/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, Newnan and 2 more, GA | $14-$15/hr | Nov 14 |
-| Because We Care | [Part Time Home Health Aide](https://carejobs.now/jobs/because-we-care/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Athens, GA | $13-$15/hr | Oct 29 |
 | Maxim Healthcare Services | [CNA - Home Health Aide](https://carejobs.now/jobs/maxim-healthcare-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Savannah, GA | $13-$16 / per hour | Dec 1 |
 | Complete Home Care Holdings | [Home Health Aides Wanted (HHA)](https://carejobs.now/jobs/complete-home-care-holdings/home-health-aides-wanted-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Rome, GA |  | Dec 29 |
 | Modani Care | [Experienced HHA Job Opportunity](https://carejobs.now/jobs/modani-care/experienced-hha-job-opportunity?utm_source=github&utm_medium=caregiver-jobs-list) | McRae-Helena, GA |  | Dec 29 |
@@ -99,6 +98,7 @@ Jump to: [Caregivers](#caregivers) (647), [Home health aides](#home-health-aides
 | Modani Care | [Now Hiring HHA: Create Your Own Schedule, Full or Part-Time](https://carejobs.now/jobs/modani-care/now-hiring-hha-create-your-own-schedule-full-or-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Greensboro, GA |  | Oct 31 |
 | Because We Care | [Compassionate Home Health Aide](https://carejobs.now/jobs/because-we-care/compassionate-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rutledge, GA | $13-$15/hr | Oct 29 |
 | Because We Care | [Experienced Home Care Aide](https://carejobs.now/jobs/because-we-care/experienced-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Newborn, GA | $12-$14/hr | Oct 29 |
+| Because We Care | [Part Time Home Health Aide](https://carejobs.now/jobs/because-we-care/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Athens, GA | $13-$15/hr | Oct 29 |
 | Alivia Care | [IP Clinical Support - Hospice Aide](https://carejobs.now/jobs/alivia-care/ip-clinical-support-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waycross, GA |  | Oct 23 |
 | Longleaf Hospice | [Hospice Aide - Alpharetta](https://carejobs.now/jobs/longleaf-hospice/hospice-aide-alpharetta?utm_source=github&utm_medium=caregiver-jobs-list) | Roswell, GA |  | Oct 7 |
 | St. Josephs Candler | [Home Health Aide](https://carejobs.now/jobs/st-josephs-candler/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Savannah, GA | $16.09-$24.39/hr | Oct 1 |

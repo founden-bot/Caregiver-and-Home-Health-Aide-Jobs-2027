@@ -14,6 +14,7 @@ description: "11 open caregiver and home health aide jobs in Dallas, Texas, with
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Silverado | [PRN Hospice Certified Home Health Aide (CHHA/CNA)](https://carejobs.now/jobs/silverado/prn-hospice-certified-home-health-aide-chha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | $19 - $21/hour | Dec 23 |
+| Right at Home North Dallas | [Home Health Aide (HHA) (1 Year Experience Required)](https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Nov 11 |
 | Adaptive Home Health | [Certified Home Health Aide (HHA)](https://carejobs.now/jobs/adaptive-home-health/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | $17-$18/hour | Oct 6 |
 | Clearwater Living | [Certified Caregiver](https://carejobs.now/jobs/clearwater-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jul 7 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant) - Dallas, TX](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-dallas-tx?utm_source=github&utm_medium=caregiver-jobs-list) | $17 - $20/hour | Dec 30 |
@@ -22,5 +23,4 @@ description: "11 open caregiver and home health aide jobs in Dallas, Texas, with
 | Luminary Hospice | [PRN Hospice Aide](https://carejobs.now/jobs/luminary-hospice/prn-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 22 |
 | Luminary Hospice | [Hospice Aide](https://carejobs.now/jobs/luminary-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 16 |
 | Autism Treatment Center | [Direct Support Professional - WEEKENDS](https://carejobs.now/jobs/autism-treatment-center/direct-support-professional-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | $8.11-$10/hr | Dec 11 |
-| Right at Home North Dallas | [Home Health Aide (HHA) (1 Year Experience Required)](https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Nov 11 |
 | Autism Treatment Center | [Life Skills Trainer](https://carejobs.now/jobs/autism-treatment-center/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) |  | May 5 |

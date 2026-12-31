@@ -13,9 +13,9 @@ description: "6 open caregiver and home health aide jobs in Traverse City, Michi
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Munson Healthcare | [Home Health Aide - Hospice House - Part Time Variable Shift](https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice-house-part-time-variable-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 24 |
+| Health Care Associates and Community Care Givers | [Home Health Aide](https://carejobs.now/jobs/health-care-associates-and-community-care-givers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 1 |
 | Kennedy Care | [In Home Caregiver](https://carejobs.now/jobs/kennedy-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$21.75/hr | Dec 29 |
 | Hospice of Michigan | [Hospice Aide](https://carejobs.now/jobs/hospice-of-michigan/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 17 |
 | Munson Healthcare | [Home Health Aide - Hospice](https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 24 |
 | Munson Healthcare | [Home Health Aide - Hospice House - Full Time Days](https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice-house-full-time-days?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 24 |
-| Health Care Associates and Community Care Givers | [Home Health Aide](https://carejobs.now/jobs/health-care-associates-and-community-care-givers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 1 |
+| Munson Healthcare | [Home Health Aide - Hospice House - Part Time Variable Shift](https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice-house-part-time-variable-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 24 |

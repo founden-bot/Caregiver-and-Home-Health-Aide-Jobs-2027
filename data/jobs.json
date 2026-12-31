@@ -1347,6 +1347,7 @@
    "where": "Anchorage, Homer and 4 more, AK",
    "states": [
     "AK",
+    "CA",
     "CT",
     "ID",
     "IN",
@@ -1653,18 +1654,18 @@
    "url": "https://carejobs.now/jobs/senior-helpers-of-the-kenai-peninsula/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Private In-Home Caregiver",
+   "title": "Home Caregiver/HHA",
    "employer": "BAYADA Home Health Care",
    "kinds": [
     "caregiver"
    ],
-   "where": "Tucson, AZ",
+   "where": "Mesa, AZ",
    "states": [
     "AZ"
    ],
-   "pay": "$16.75 - $30.00/hour",
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+   "pay": "$16.50–$20.00/HR",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Caregiver/HHA",
@@ -1681,6 +1682,20 @@
    "url": "https://carejobs.now/jobs/bayada/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Private In-Home Caregiver",
+   "employer": "BAYADA Home Health Care",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$16.75 - $30.00/hour",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/bayada/private-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Certified Caregiver/CNA/ Certified Nursing Assistant",
    "employer": "BAYADA Home Health Care",
    "kinds": [
@@ -1693,20 +1708,6 @@
    "pay": "$16.75 - $30.00/hour",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/bayada/certified-caregiver-cna-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Caregiver/HHA",
-   "employer": "BAYADA Home Health Care",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Mesa, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$16.50–$20.00/HR",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/bayada/home-caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Caregiver/HHA - Home Health Aide",
@@ -2891,6 +2892,20 @@
    "url": "https://carejobs.now/jobs/lake-forest-senior-living-at-hot-springs-village/caregiver-home-services?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "CNA / Caregiver/ Patient Care Tech – 9:00AM–6:00PM – Leadership Growth Opportunity",
+   "employer": "A Place at Home Encinitas",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Encinitas, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$19/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/a-place-at-home-encinitas/cna-caregiver-patient-care-tech-9-00am-6-00pm-leadership-growth-opportunity?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "CARE GIVER - NOC SHIFT - Santa Barbara, CA",
    "employer": "Integral Senior Living",
    "kinds": [
@@ -2905,18 +2920,17 @@
    "url": "https://carejobs.now/jobs/integral-senior-living/care-giver-noc-shift-santa-barbara-ca?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "PCA (Personal Care Assistant) - Fresno County",
+   "title": "Caregiver",
    "employer": "Maxim Healthcare Services",
    "kinds": [
     "caregiver"
    ],
-   "where": "Fresno, CA",
+   "where": "Los Angeles, Whittier and 4 more, CA",
    "states": [
     "CA"
    ],
-   "pay": "$17.40 - $19 per hour",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-fresno-county?utm_source=github&utm_medium=caregiver-jobs-list"
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/maxim-healthcare-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Caregiver - Part Time/Full Time",
@@ -2945,6 +2959,20 @@
    "pay": "$20 - $22/hour",
    "posted_on": "2026-12-09",
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-lompoc?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "PCA (Personal Care Assistant) - Fresno County",
+   "employer": "Maxim Healthcare Services",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Fresno, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$17.40 - $19 per hour",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-fresno-county?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Lead Care Manager",
@@ -3065,20 +3093,6 @@
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/in-home-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "PCA (Personal Care Assistant) - Caregiver - Direct Support",
-   "employer": "Maxim Healthcare Services",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Bakersfield, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$16.90 - $19.00 / HR",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-caregiver-direct-support?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "PCA (Personal Care Assistant) - Homecare - Caregiver",
    "employer": "Maxim Healthcare Services",
    "kinds": [
@@ -3105,19 +3119,6 @@
    "pay": "$16.90 - $21.00 / HR",
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-homecare-direct-support?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Caregiver",
-   "employer": "Maxim Healthcare Services",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Los Angeles, Whittier and 4 more, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/maxim-healthcare-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Personal Care Assistant",
@@ -3203,6 +3204,34 @@
    "pay": "$13–$20/hr",
    "posted_on": "2026-10-21",
    "url": "https://carejobs.now/jobs/comforcare/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Companion Caregiver",
+   "employer": "Right at Home Marin",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "San Rafael, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$21-$30/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-marin/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Companion Caregiver",
+   "employer": "Right at Home Torrance",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Lawndale, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$19-$21/hr",
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/right-at-home-torrance/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Certified Caregiver",
@@ -4118,6 +4147,21 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/brightstar-care-franchise-network/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Personal Care Assistant (PCA) - Caregiver",
+   "employer": "Assisted Living Services",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Fairfield, Chaplin and 11 more, CT",
+   "states": [
+    "CT",
+    "MA"
+   ],
+   "pay": "$16.94–$22/hr",
+   "posted_on": "2026-10-30",
+   "url": "https://carejobs.now/jobs/assisted-living-services/personal-care-assistant-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Now Hiring: Companion Caregiver – Make Every Day Meaningful",
@@ -5169,6 +5213,48 @@
    "url": "https://carejobs.now/jobs/assisting-hands-home-care/live-in-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Caregivers, HHA, CNA, Broward County",
+   "employer": "Right at Home Plantation and Stuart",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Hollywood and Davie, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15-$25/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-plantation-and-stuart/caregivers-hha-cna-broward-county?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Caregivers, HHA, CNA, Martin County",
+   "employer": "Right at Home Plantation and Stuart",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Indiantown and Stuart, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15-$25/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-plantation-and-stuart/caregivers-hha-cna-martin-county?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Male Caregivers, HHA, CNA, Broward County",
+   "employer": "Right at Home Plantation and Stuart",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Davie and Hollywood, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15-$25/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-plantation-and-stuart/male-caregivers-hha-cna-broward-county?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Hiring Part time/ Full Time / PRN Caregiver (CNA/HHA)",
    "employer": "Preferred Care at Home of North East Orlando",
    "kinds": [
@@ -5621,6 +5707,7 @@
    "states": [
     "GA",
     "NJ",
+    "TX",
     "VA"
    ],
    "posted_on": "2026-12-08",
@@ -6842,6 +6929,76 @@
    "pay": "$19-$22.5/hr",
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/family-resource-home-care/in-home-care-caregiver-lewiston?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Caregiver Transfer Needed (Riverside, IL)",
+   "employer": "Amada Senior Care NorthShore",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Riverside, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.50 - $18.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-northshore/caregiver-transfer-needed-riverside-il?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "CNA / Caregiver - Home Health",
+   "employer": "Amada Senior Care NorthShore",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Skokie, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.50 - $18.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-northshore/cna-caregiver-home-health?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Cna/Caregivers- Interviewing this week",
+   "employer": "Amada Senior Care NorthShore",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Highland Park, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.50 - $18.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-northshore/cna-caregivers-interviewing-this-week?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Transfer Experience Required - Caregiver",
+   "employer": "Amada Senior Care NorthShore",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Riverside, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.50 - $18.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Transfer Experience Required -- Caregiver / CNA",
+   "employer": "Amada Senior Care NorthShore",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Glenview, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$16.50 - $18.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "CNA/Caregiver - PRN - Courtyard @ McHenry",
@@ -9349,6 +9506,20 @@
    "url": "https://carejobs.now/jobs/comfort-keepers/in-home-caregiver-scarborough-me?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "CNA/Caregivers - Chestertown/Rock Hall",
+   "employer": "Comfort Keepers",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Chestertown, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-11-21",
+   "url": "https://carejobs.now/jobs/comfort-keepers/cna-caregivers-chestertown-rock-hall?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Care Caregiver - Howard County",
    "employer": "Griswold Home Care for Howard County, Maryland",
    "kinds": [
@@ -9819,6 +9990,20 @@
    ],
    "posted_on": "2026-12-07",
    "url": "https://carejobs.now/jobs/guardian-angel-senior-services/companion-caregiver-hudson-ma?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Companion Caregiver",
+   "employer": "Right at Home Hyannis",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Barnstable, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20-$23/hr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/right-at-home-hyannis/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "CNA/Caregiver",
@@ -14932,6 +15117,20 @@
    "url": "https://carejobs.now/jobs/touching-hearts-of-cleveland/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Companion Caregiver",
+   "employer": "Right at Home Cleveland West",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Cleveland, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$13-$15/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-cleveland-west/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Resident Assistant- Cranberry Park at Mill Run",
    "employer": "Optalis Health & Rehabilitation",
    "kinds": [
@@ -18554,6 +18753,20 @@
    "url": "https://carejobs.now/jobs/cascadia-senior-living/nursing-caregiver-prn?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Certified Caregiver- Benefits paid- Weekly Pay",
+   "employer": "Amada Senior Care Southwest Washington",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Vancouver, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$15-$20 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-southwest-washington/certified-caregiver-benefits-paid-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Certified Caregiver Snohomish County",
    "employer": "Always Best Care Senior Services",
    "kinds": [
@@ -19894,7 +20107,6 @@
     "AZ",
     "CA",
     "CT",
-    "FL",
     "GA",
     "IL",
     "KS",
@@ -20459,6 +20671,20 @@
    "url": "https://carejobs.now/jobs/senior-helpers-of-sun-city-west-az/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide",
+   "employer": "Area Agency on Aging of Western Arkansas",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Paris and Fort Smith, AR",
+   "states": [
+    "AR"
+   ],
+   "pay": "$12.5/hr",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/area-agency-on-aging-of-western-arkansas/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Care Aide",
    "employer": "AFNB Home Care",
    "kinds": [
@@ -20472,20 +20698,6 @@
    "pay": "$10.50–$13/hr",
    "posted_on": "2026-12-24",
    "url": "https://carejobs.now/jobs/afnb-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide",
-   "employer": "Area Agency on Aging of Western Arkansas",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Paris and Fort Smith, AR",
-   "states": [
-    "AR"
-   ],
-   "pay": "$12.5/hr",
-   "posted_on": "2026-11-17",
-   "url": "https://carejobs.now/jobs/area-agency-on-aging-of-western-arkansas/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide",
@@ -20580,6 +20792,19 @@
    "pay": "$17.24–$27.35/hr",
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Healthy At Home Caregivers",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Rancho Santa Margarita and Irvine, CA",
+   "states": [
+    "CA"
+   ],
+   "posted_on": "2026-12-12",
+   "url": "https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide - HHA",
@@ -21004,19 +21229,6 @@
    "url": "https://carejobs.now/jobs/snowline-hospice-of-el-dorado/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Home Health Aide",
-   "employer": "Healthy At Home Caregivers",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Rancho Santa Margarita and Irvine, CA",
-   "states": [
-    "CA"
-   ],
-   "posted_on": "2026-12-12",
-   "url": "https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Home Health Aide/Auxiliar de atención domiciliaria (Spanish Speaking)",
    "employer": "Healthy At Home Caregivers",
    "kinds": [
@@ -21320,6 +21532,20 @@
    "url": "https://carejobs.now/jobs/caring-hospice-services/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Right at Home Tolland",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Tolland, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "CNA Home Health Aide (DAY SHIFT)",
    "employer": "Masonicare",
    "kinds": [
@@ -21531,20 +21757,6 @@
    "specialty": "Hospice aide",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/affinity-hospice-management/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide (HHA)",
-   "employer": "Right at Home Tolland",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Tolland, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$17-$19/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Traveling CNAs HHAs PCAs for MA and Maine Live in and Local Hourly Shifts Caregiver Assignments",
@@ -22070,6 +22282,21 @@
    "url": "https://carejobs.now/jobs/bayada/home-health-aide-hha-in-home-care?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Comfort Keepers",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Middleburg, Jacksonville and 12 more, FL",
+   "states": [
+    "FL",
+    "MN"
+   ],
+   "pay": "$17–$24/hr",
+   "posted_on": "2026-12-24",
+   "url": "https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide",
    "employer": "Comfort Keepers",
    "kinds": [
@@ -22082,6 +22309,7 @@
     "NC",
     "NY",
     "OH",
+    "PA",
     "SC"
    ],
    "posted_on": "2026-12-11",
@@ -22336,6 +22564,20 @@
    "url": "https://carejobs.now/jobs/assisting-hands-home-care/hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Certified Nurse Assistants (CNAs)or Home Health Aide (HHA)",
+   "employer": "Right at Home Plant City",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Eagle Lake, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15-$18/hr",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/right-at-home-plant-city/certified-nurse-assistants-cnas-or-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide",
    "employer": "Alivia Care",
    "kinds": [
@@ -22401,6 +22643,20 @@
    "url": "https://carejobs.now/jobs/assisting-hands-tampa-bay/home-health-aide-certified-nursing-assistant-hillsborough-county?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Certified Nurse Assistants (CNAs) and Home Health Aide (HHA)",
+   "employer": "Right at Home Plant City",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Lakeland, Tampa and 2 more, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15-$18/hr",
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/right-at-home-plant-city/certified-nurse-assistants-cnas-and-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide/CNA - Tampa, FL",
    "employer": "Discovery At Home",
    "kinds": [
@@ -22412,6 +22668,59 @@
    ],
    "posted_on": "2026-11-04",
    "url": "https://carejobs.now/jobs/discovery-at-home/home-health-aide-cna-tampa-fl?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Certified Nursing Assistant (CNA) or Home Health Aide (HHA)",
+   "employer": "Right at Home Greater Jax",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Palm Coast, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-greater-jax/certified-nursing-assistant-cna-or-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Right at Home Greater Jax",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Orange Park, Palm Coast and 1 more, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-greater-jax/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA), Certified Nursing Assistant (CNA)",
+   "employer": "Right at Home Greater Jax",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Jacksonville, Palm Coast and 1 more, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-greater-jax/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Weekend Home Health Aide",
+   "employer": "Right at Home Greater Jax",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Jacksonville, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$15/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-greater-jax/weekend-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide",
@@ -22451,6 +22760,33 @@
    ],
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/the-lakes-home-care/home-health-aide-in-north-port?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide or CNA",
+   "employer": "Dial-a-Nurse",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Palmetto, Bradenton and 6 more, FL",
+   "states": [
+    "FL"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/dial-a-nurse/home-health-aide-or-cna?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide or CNA in Davenport",
+   "employer": "Central Florida Care Group",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Davenport, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$16-$18/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/central-florida-care-group/home-health-aide-or-cna-in-davenport?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Certified Nursing Assistant (CNA) / Home Health Aide (HHA) Vero Beach",
@@ -22838,21 +23174,6 @@
    "url": "https://carejobs.now/jobs/family-pillars-homecare/home-health-aides-needed-asap-for-12hr-shifts-8pm-8am-in-miami-fl-33134?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Home Health Aide (HHA)",
-   "employer": "Comfort Keepers",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Middleburg, Jacksonville and 12 more, FL",
-   "states": [
-    "FL",
-    "MN"
-   ],
-   "pay": "$17–$24/hr",
-   "posted_on": "2026-12-24",
-   "url": "https://carejobs.now/jobs/comfort-keepers/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Home Health Aides (HHA) Sundays in coconut creek URG ( espanol )",
    "employer": "The Lakes Home Care",
    "kinds": [
@@ -22938,102 +23259,6 @@
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/hha-home-health-aide-hh?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Certified Nursing Assistant or Home Health Aide Caregiver CNA HHA",
-   "employer": "Concierge Care - Villages/Ocala",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Brooksville, Crystal River and 3 more, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$16–$21/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/concierge-care-villages-ocala/certified-nursing-assistant-or-home-health-aide-caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Certified Home Health Aide (CNA) Flexible Scheduling and Competitive Pay",
-   "employer": "HomeWell Care Services of Orlando",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Orlando, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15-$17/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/homewell-care-services-of-orlando/certified-home-health-aide-cna-flexible-scheduling-and-competitive-pay?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide (HHA) – ADL Support & Companionship, in Orlando 32839",
-   "employer": "HomeWell Care Services of Orlando",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Alafaya, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15-$20/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/homewell-care-services-of-orlando/home-health-aide-hha-adl-support-companionship-in-orlando-32839?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide (HHA) – Flexible Scheduling & Competitive Pay in 32707",
-   "employer": "HomeWell Care Services of Orlando",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Casselberry, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15-$20 per hour",
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/homewell-care-services-of-orlando/home-health-aide-hha-flexible-scheduling-competitive-pay-in-32707?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "In-Home Cargiver - CNA/ Home Health Aide (Wellington, FL) - Wellington, FL",
-   "employer": "Mind & Mobility",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Wellington, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/mind-and-mobility/in-home-cargiver-cna-home-health-aide-wellington-fl-wellington-fl?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aides (HHA) espanol in Lauderhill",
-   "employer": "The Lakes Home Care",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Sunrise, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://carejobs.now/jobs/the-lakes-home-care/home-health-aides-hha-espanol-in-lauderhill?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Experienced CNA/HHA/Caregiver",
-   "employer": "Assisting Hands Home Care",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Dade City and Pinellas Park, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$15–$18/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/assisting-hands-home-care/experienced-cna-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Home Health Aide (HHA) or Certified Nursing Assistant (CNA)",
    "employer": "Giving Home Health Care",
    "kinds": [
@@ -23107,20 +23332,6 @@
    "pay": "$14-$15/hr",
    "posted_on": "2026-11-14",
    "url": "https://carejobs.now/jobs/right-at-home-peachtree-city/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Part Time Home Health Aide",
-   "employer": "Because We Care",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Athens, GA",
-   "states": [
-    "GA"
-   ],
-   "pay": "$13-$15/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/because-we-care/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "CNA - Home Health Aide",
@@ -23313,6 +23524,20 @@
    "pay": "$12-$14/hr",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/because-we-care/experienced-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Part Time Home Health Aide",
+   "employer": "Because We Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Athens, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$13-$15/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/because-we-care/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "IP Clinical Support - Hospice Aide",
@@ -24111,6 +24336,34 @@
    ],
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/trilogy-health-services/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA)",
+   "employer": "The Wyndmoor of Castleton",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Indianapolis, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$17-$18/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/the-wyndmoor-of-castleton/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA) / Certified Nursing Assistant (CNA)",
+   "employer": "Benchmark Human Services-IN",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Valparaiso and Kendallville, IN",
+   "states": [
+    "IN"
+   ],
+   "pay": "$16/hr",
+   "posted_on": "2026-10-23",
+   "url": "https://carejobs.now/jobs/benchmark-human-services-in/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "On Call Home Health Aide-Madison and Delaware Counties, Indiana",
@@ -25607,6 +25860,20 @@
    "url": "https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-natick-ma?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health AIde",
+   "employer": "Cape Senior Home Healthcare",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Plymouth, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$20-$23/hr",
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/cape-senior-home-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Care Aide (HHA, CNA, PCA) /no experience - Shrewsbury, MA",
    "employer": "Guardian Angel Senior Services",
    "kinds": [
@@ -25647,6 +25914,20 @@
    "pay": "$16.00-$19.00 per hour",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide-hha-cna-pca-with-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide/HHA",
+   "employer": "Right at Home Boston Northwest",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Concord, Carlisle and 3 more, MA",
+   "states": [
+    "MA"
+   ],
+   "pay": "$18–$21/hr",
+   "posted_on": "2026-10-09",
+   "url": "https://carejobs.now/jobs/right-at-home-boston-northwest/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Per Diem Home Health Aide",
@@ -26163,8 +26444,8 @@
    "url": "https://carejobs.now/jobs/centria-healthcare/home-health-aide-private-duty-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Home Health Aide - Hospice House - Part Time Variable Shift",
-   "employer": "Munson Healthcare",
+   "title": "Home Health Aide",
+   "employer": "Health Care Associates and Community Care Givers",
    "kinds": [
     "home-health-aide"
    ],
@@ -26172,8 +26453,8 @@
    "states": [
     "MI"
    ],
-   "posted_on": "2026-11-24",
-   "url": "https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice-house-part-time-variable-shift?utm_source=github&utm_medium=caregiver-jobs-list"
+   "posted_on": "2026-10-01",
+   "url": "https://carejobs.now/jobs/health-care-associates-and-community-care-givers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Care Aide - Ypsilanti MI",
@@ -26354,6 +26635,19 @@
    "url": "https://carejobs.now/jobs/centria-healthcare/private-duty-home-health-aide-alto-mi?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide - Hospice House - Part Time Variable Shift",
+   "employer": "Munson Healthcare",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Traverse City, MI",
+   "states": [
+    "MI"
+   ],
+   "posted_on": "2026-11-24",
+   "url": "https://carejobs.now/jobs/munson-healthcare/home-health-aide-hospice-house-part-time-variable-shift?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide - Hospice House - Full Time Days",
    "employer": "Munson Healthcare",
    "kinds": [
@@ -26474,19 +26768,6 @@
    ],
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/quality-home-care-michigan-private-duty-aides/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide",
-   "employer": "Health Care Associates and Community Care Givers",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Traverse City, MI",
-   "states": [
-    "MI"
-   ],
-   "posted_on": "2026-10-01",
-   "url": "https://carejobs.now/jobs/health-care-associates-and-community-care-givers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "In-Home Care Assistant – Flexible Shifts",
@@ -27076,6 +27357,20 @@
    "url": "https://carejobs.now/jobs/vitalcaring/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide and/or Personal Care Assistant",
+   "employer": "Right at Home Northeast MS",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Tupelo and Burnsville, MS",
+   "states": [
+    "MS"
+   ],
+   "pay": "$11-$13/hr",
+   "posted_on": "2026-11-14",
+   "url": "https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide - Full Time and Part Time",
    "employer": "AFNB Home Care",
    "kinds": [
@@ -27117,20 +27412,6 @@
    "pay": "$11-$13/hr",
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant-7a-7p-and-7p-7a?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide and/or Personal Care Assistant",
-   "employer": "Right at Home Northeast MS",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Tupelo and Burnsville, MS",
-   "states": [
-    "MS"
-   ],
-   "pay": "$11-$13/hr",
-   "posted_on": "2026-11-14",
-   "url": "https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Hospice Aide",
@@ -28027,6 +28308,20 @@
    "url": "https://carejobs.now/jobs/suncrest-health-services/weekend-certified-nursing-assistant-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide Needed",
+   "employer": "Gardenview Home Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Jersey City, Plainsboro Township and 2 more, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$17.5-$19/hr",
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/gardenview-home-care/home-health-aide-needed?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide",
    "employer": "Maya Home Care",
    "kinds": [
@@ -28054,6 +28349,32 @@
    "url": "https://carejobs.now/jobs/gardenview-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Gardenview Home Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Penns Grove, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/gardenview-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide Wildwood",
+   "employer": "Gardenview Home Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "West Wildwood, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/gardenview-home-care/home-health-aide-wildwood?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Part Time Home Health Aide",
    "employer": "ComForCare",
    "kinds": [
@@ -28066,6 +28387,20 @@
    "pay": "$19-$20/hr",
    "posted_on": "2026-10-26",
    "url": "https://carejobs.now/jobs/comforcare/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Arbor Terrace Shrewsbury",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Eatontown, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$20-$22.5/hr",
+   "posted_on": "2026-09-30",
+   "url": "https://carejobs.now/jobs/arbor-terrace-shrewsbury/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide Caregiver",
@@ -28083,6 +28418,19 @@
   },
   {
    "title": "Home Health Aide",
+   "employer": "Right at Home Denville",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Montville Township and Dover, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/right-at-home-denville/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
    "employer": "WelbeHealth",
    "kinds": [
     "home-health-aide"
@@ -28094,6 +28442,19 @@
    "pay": "$22-$25 per hour",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/welbehealth/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide/Caregiver needed Parlin, Perth Amboy",
+   "employer": "Comfort Keepers",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Perth Amboy, NJ",
+   "states": [
+    "NJ"
+   ],
+   "posted_on": "2026-11-12",
+   "url": "https://carejobs.now/jobs/comfort-keepers/home-health-aide-caregiver-needed-parlin-perth-amboy?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide Caregiver - LIVE IN",
@@ -28401,19 +28762,6 @@
    "url": "https://carejobs.now/jobs/right-at-home-ocean-county/certified-hha-want-weekdays-or-weekends-day-afternoon-shifts-paid-mileage?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Home Health Aide",
-   "employer": "Right at Home Denville",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Montville Township and Dover, NJ",
-   "states": [
-    "NJ"
-   ],
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/right-at-home-denville/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Certified Home Health Aide CHHA-Bedbound:Hoyer Lift experince",
    "employer": "Elara Caring",
    "kinds": [
@@ -28581,6 +28929,20 @@
    "url": "https://carejobs.now/jobs/right-at-home-hillsborough/looking-for-a-reliable-and-caring-certified-home-health-aide-for-a-male-client-in-clinton?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide (HHA or CNA)",
+   "employer": "Giving Home Health Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Santa Fe, Nambe and 10 more, NM",
+   "states": [
+    "NM"
+   ],
+   "pay": "$15–$20/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-cna?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide Flex",
    "employer": "Addus HomeCare",
    "kinds": [
@@ -28635,20 +28997,6 @@
    "pay": "$16.00-$18.00 per Hour",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/angels-above-home-care/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide (HHA or CNA)",
-   "employer": "Giving Home Health Care",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Santa Fe, Nambe and 10 more, NM",
-   "states": [
-    "NM"
-   ],
-   "pay": "$15–$20/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-cna?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide",
@@ -28817,6 +29165,20 @@
   },
   {
    "title": "Home Health Aide",
+   "employer": "SYNERGY HomeCare (New York, NY)",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Nassau, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$19-$22/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/synergy-homecare-new-york-ny/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
    "employer": "Elite Healthcare Consultants",
    "kinds": [
     "home-health-aide"
@@ -28954,6 +29316,90 @@
    "url": "https://carejobs.now/jobs/constant-care-health-services/hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Constant Care Health Services",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Bronx and Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$19.10–$20/hr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/constant-care-health-services/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA) / Personal Care Aide (PCA)",
+   "employer": "Rockaway Home Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Bronx, New York and 1 more, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18-$22/hr",
+   "posted_on": "2026-11-04",
+   "url": "https://carejobs.now/jobs/rockaway-home-care/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Right at Home Westchester",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Port Chester, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$20-$21/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-westchester/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Valley Stream Home Health Aide HHA Personal Care Aide PCA",
+   "employer": "Right at Home South Shore Long Island",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Valley Stream, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$20/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/right-at-home-south-shore-long-island/valley-stream-home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA)",
+   "employer": "The Paramount at Somers Rehabilitation and Nursing Center",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Somers, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$22.00 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/the-paramount-at-somers-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA) Multiple NYC Locations",
+   "employer": "Four Seasons Home Health Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$19.65/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/four-seasons-home-health-care/home-health-aide-hha-multiple-nyc-locations?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "HHA / PCA Home Health Aide / Personal Care Aide Night shift",
    "employer": "Castle Rock Home Care",
    "kinds": [
@@ -28981,6 +29427,19 @@
    "url": "https://carejobs.now/jobs/glengariff-rehabilitation-and-healthcare-center/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "HHA/Home Health Aide needed for Deaf/HARD of Hearing Manhattan",
+   "employer": "Castle Rock Home Care",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "posted_on": "2026-10-21",
+   "url": "https://carejobs.now/jobs/castle-rock-home-care/hha-home-health-aide-needed-for-deaf-hard-of-hearing-manhattan?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide (HHA)",
    "employer": "Cypress Garden Center for Nursing and Rehabilitation",
    "kinds": [
@@ -28993,6 +29452,20 @@
    "pay": "$18-$20/hr",
    "posted_on": "2026-10-18",
    "url": "https://carejobs.now/jobs/cypress-garden-center-for-nursing-and-rehabilitation/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA)",
+   "employer": "The Phoenix Rehabilitation and Nursing Center",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$18 per hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/the-phoenix-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "HHA PCA Overnight Caregiver",
@@ -29716,6 +30189,60 @@
   },
   {
    "title": "Home Health Aide",
+   "employer": "Right at Home Cleveland West",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Wellington, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$15-$20/hr",
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/right-at-home-cleveland-west/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide / CareGiver",
+   "employer": "Amada Senior Care Cincinnati",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Cincinnati, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$15-$18/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/amada-senior-care-cincinnati/home-health-aide-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide - Oxford, OH",
+   "employer": "A Place At Home West Chester",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Oxford, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/a-place-at-home-west-chester/home-health-aide-oxford-oh?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Buckeye State Health and Family Services",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Marion, Kent and 5 more, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/buckeye-state-health-and-family-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
    "employer": "Cleveland Clinic",
    "kinds": [
     "home-health-aide"
@@ -29726,6 +30253,33 @@
    ],
    "posted_on": "2026-10-07",
    "url": "https://carejobs.now/jobs/cleveland-clinic/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA)",
+   "employer": "Right at Home South Columbus Metro",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Logan, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$16/hr",
+   "posted_on": "2026-11-03",
+   "url": "https://carejobs.now/jobs/right-at-home-south-columbus-metro/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "King David Post Acute Nursing & Rehabilitation",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Beachwood, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-05",
+   "url": "https://carejobs.now/jobs/king-david-post-acute-nursing-and-rehabilitation/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide - Daytime Shifts, No Overnights",
@@ -31782,20 +32336,6 @@
    "url": "https://carejobs.now/jobs/senior-helpers/home-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "PRN Home Health / Hospice Aide Eastland",
-   "employer": "Kinder Hearts Home Health",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Abilene, TX",
-   "states": [
-    "TX"
-   ],
-   "specialty": "Hospice aide",
-   "posted_on": "2025-03-13",
-   "url": "https://carejobs.now/jobs/kinder-hearts-home-health/prn-home-health-hospice-aide-eastland?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "PRN Hospice Certified Home Health Aide (CHHA/CNA)",
    "employer": "Silverado",
    "kinds": [
@@ -31861,6 +32401,47 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/angels-care-home-health/home-health-aide-wichita-falls-tx?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide (HHA) (1 Year Experience Required)",
+   "employer": "Right at Home North Dallas",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Dallas, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$15-$16/hr",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Right at Home San Antonio",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "N/a and San Antonio, TX",
+   "states": [
+    "TX"
+   ],
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/right-at-home-san-antonio/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Home Health Aide",
+   "employer": "Always Best Care Boerne",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Fredericksburg, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$14-$16/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/always-best-care-boerne/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Home Health Aide - Conroe, TX",
@@ -31999,33 +32580,6 @@
    "url": "https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-flex?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Home Health Aide (HHA) (1 Year Experience Required)",
-   "employer": "Right at Home North Dallas",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Dallas, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$15-$16/hr",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide",
-   "employer": "Right at Home San Antonio",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "N/a and San Antonio, TX",
-   "states": [
-    "TX"
-   ],
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/right-at-home-san-antonio/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "In Home Care Assistant",
    "employer": "Right at Home San Antonio",
    "kinds": [
@@ -32106,20 +32660,6 @@
    "pay": "$14-$16/hr",
    "posted_on": "2026-10-29",
    "url": "https://carejobs.now/jobs/always-best-care-boerne/experienced-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide",
-   "employer": "Always Best Care Boerne",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Fredericksburg, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$14-$16/hr",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/always-best-care-boerne/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "CNA / Home Health Aide – Karnes City 24/7 Weekday Care Team, No Weekends – Weekly Pay",
@@ -33035,6 +33575,20 @@
    "url": "https://carejobs.now/jobs/redwood-family-care-network/home-care-aide-caregiver-pierce-county?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide",
+   "employer": "SYNERGY HomeCare (Barboursville, WV)",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Huntington, WV",
+   "states": [
+    "WV"
+   ],
+   "pay": "$14.00–$16.00 per hour",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/synergy-homecare-barboursville-wv/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "HHA (Home Health Aide) - Part Time",
    "employer": "Maxim Healthcare Services",
    "kinds": [
@@ -33061,20 +33615,6 @@
    "pay": "$15-$18/hr",
    "posted_on": "2026-11-17",
    "url": "https://carejobs.now/jobs/home-helpers-of-martinsburg/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Aide",
-   "employer": "SYNERGY HomeCare (Barboursville, WV)",
-   "kinds": [
-    "home-health-aide"
-   ],
-   "where": "Huntington, WV",
-   "states": [
-    "WV"
-   ],
-   "pay": "$14.00–$16.00 per hour",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/synergy-homecare-barboursville-wv/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "HHA",
@@ -39888,34 +40428,6 @@
    "url": "https://carejobs.now/jobs/family-and-children-services/residential-direct-care-staff-overnights?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Direct Support Professional (DSP)",
-   "employer": "Rudolph Community and Care",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Shakopee and Cedar Lake, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$17-$25/hr",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Direct Support Professional (DSP) - Bonus Included!",
-   "employer": "Rudolph Community and Care",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Elko New Market, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$17-$25/hr",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp-bonus-included?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Direct Support Professional-Crookston",
    "employer": "Redwood Family Care Network",
    "kinds": [
@@ -40095,6 +40607,20 @@
    "pay": "$18/hr",
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/mt-olivet-rolling-acres/direct-support-professional-dsp-asleep-overnight-glen-lake?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Direct Support Professional (DSP)",
+   "employer": "Rudolph Community and Care",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Shakopee and Cedar Lake, MN",
+   "states": [
+    "MN"
+   ],
+   "pay": "$17-$25/hr",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/rudolph-community-and-care/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Direct Support Professional Lead - Supported Employment Team (ASL Proficient)",
@@ -43999,20 +44525,6 @@
    "pay": "$15 - $22/hour",
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/maxim-healthcare-services/dsp-home-and-community?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Direct Support Professional - Weekend Availability",
-   "employer": "Maxim Healthcare Services",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "pay": "$15 to $23 per hour",
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "DSP - Homecare",

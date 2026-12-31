@@ -17,7 +17,7 @@ Jump to: [Caregivers](#caregivers) (508), [Home health aides](#home-health-aides
 
 ## Caregivers
 
-**508 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $21.50, with $20.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
+**508 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $21.50, with $20.00 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,8 +26,10 @@ Jump to: [Caregivers](#caregivers) (508), [Home health aides](#home-health-aides
 | Associated Home Care | [Caregiver- HHA](https://carejobs.now/jobs/associated-home-care/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Everett, Natick and 6 more, MA | $20-$26/hr | Dec 28 |
 | Associated Home Care | [Caregiver - HHA Short Shifts](https://carejobs.now/jobs/associated-home-care/caregiver-hha-short-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$22/hr | Dec 21 |
 | Executive Home Care | [In-Home Companion Caregiver](https://carejobs.now/jobs/executive-home-care/in-home-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, MA | $21/hr | Nov 11 |
+| Assisted Living Services | [Personal Care Assistant (PCA) - Caregiver](https://carejobs.now/jobs/assisted-living-services/personal-care-assistant-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, MA | $16.94-$22/hr | Oct 30 |
 | Guardian Angel Senior Services | [BIL- Caregiver/PCA/HHA/CNA - Lowell, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-caregiver-pca-hha-cna-lowell-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Lowell, MA | $18-$20/hr | Dec 23 |
 | Guardian Angel Senior Services | [Companion Caregiver - Hudson, MA](https://carejobs.now/jobs/guardian-angel-senior-services/companion-caregiver-hudson-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Hudson, MA |  | Dec 7 |
+| Right at Home Hyannis | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-hyannis/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Barnstable, MA | $20-$23/hr | Nov 11 |
 | Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgewater, MA |  | Dec 30 |
 | Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, MA |  | Dec 29 |
 | LCS (Life Care Services) | [CNA/Caregiver](https://carejobs.now/jobs/lcs-life-care-services/cna-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woburn, MA | $20-$25/hr | Dec 29 |
@@ -68,7 +70,7 @@ Jump to: [Caregivers](#caregivers) (508), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**327 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.00 in the middle. The 54 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
+**327 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.00 in the middle. The 56 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,9 +91,11 @@ Jump to: [Caregivers](#caregivers) (508), [Home health aides](#home-health-aides
 | Guardian Angel Senior Services | [CNA HHA CAREGIVERS - North Adams, MA](https://carejobs.now/jobs/guardian-angel-senior-services/cna-hha-caregivers-north-adams-ma?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, MA | $18-$20/hr | Dec 29 |
 | HouseWorks Home Care | [Home Health Aide/CNA](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, Burlington and 10 more, MA | $20-$22/hr | Dec 11 |
 | Guardian Angel Senior Services | [Home Care Aide (HHA, CNA, PCA) /no experience - Natick, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-natick-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Natick, MA | $20-$22/hr | Dec 7 |
+| Cape Senior Home Healthcare | [Home Health AIde](https://carejobs.now/jobs/cape-senior-home-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$23/hr | Dec 1 |
 | Guardian Angel Senior Services | [Home Care Aide (HHA, CNA, PCA) /no experience - Shrewsbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-shrewsbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Shrewsbury, MA | $18-$20/hr | Nov 15 |
 | Right at Home Boston Southwest | [Home Health Aide](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Attleboro, MA | $16-$19/hr | Oct 29 |
 | Right at Home Boston Southwest | [Home Health Aide (HHA, CNA, PCA) with Weekend Availability](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide-hha-cna-pca-with-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Brockton, MA | $16.00-$19.00 per hour | Oct 29 |
+| Right at Home Boston Northwest | [Home Health Aide/HHA](https://carejobs.now/jobs/right-at-home-boston-northwest/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, Carlisle and 3 more, MA | $18-$21/hr | Oct 9 |
 | Croí Health | [Per Diem Home Health Aide](https://carejobs.now/jobs/cro-health/per-diem-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hingham, MA | $22 - $25/hr | Sep 2 |
 | Croí Health | [Home Health Aide](https://carejobs.now/jobs/cro-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Weymouth, MA | $22.00/hr | Jul 9 |
 | Guardian Angel Senior Services | [Home Health Aide/Certified Nursing Assistants/PCA - Medway, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-health-aide-certified-nursing-assistants-pca-medway-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$23/hr | Nov 14 |

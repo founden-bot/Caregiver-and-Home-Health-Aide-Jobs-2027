@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Williamsport](../cities/williamsport-pa.md) (17), [Pittsburgh](../cities/pittsburgh-pa.md) (6), [Butler](../cities/butler-pa.md) (5), [Philadelphia](../cities/philadelphia-pa.md) (5)
+By city: [Williamsport](../cities/williamsport-pa.md) (17), [Pittsburgh](../cities/pittsburgh-pa.md) (6), [Butler](../cities/butler-pa.md) (5)
 
 Jump to: [Caregivers](#caregivers) (1,262), [Home health aides](#home-health-aides) (596), [Direct support professionals](#direct-support-professionals) (396)
 
@@ -72,7 +72,7 @@ Jump to: [Caregivers](#caregivers) (1,262), [Home health aides](#home-health-aid
 
 ## Home health aides
 
-**596 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $12.00 and $14.00, with $12.00 in the middle. The 70 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
+**596 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $12.00 and $14.00, with $12.00 in the middle. The 71 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@ Jump to: [Caregivers](#caregivers) (1,262), [Home health aides](#home-health-aid
 | BAYADA Home Health Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/bayada/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Canton and Erie, PA |  | Dec 17 |
 | BrightStar Care Franchise Network | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Newtown Square, New Hope and 3 more, PA |  | Dec 15 |
 | Preferred Care at Home | [Home Health Aide (HHA)](https://carejobs.now/jobs/preferred-care-at-home/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Carnegie and York, PA |  | Dec 14 |
+| Comfort Keepers | [Home Health Aide](https://carejobs.now/jobs/comfort-keepers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | North Versailles Township, McKeesport and 23 more, PA |  | Dec 11 |
 | Lifesteps | [In Home Health Aide](https://carejobs.now/jobs/lifesteps/in-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Monroeville, PA |  | Dec 4 |
 | BAYADA Home Health Care | [Home Health Aide (HHA) - Pediatric Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-pediatric-care?utm_source=github&utm_medium=caregiver-jobs-list) | Loganton, Renovo and 1 more, PA |  | Nov 16 |
 | BAYADA Home Health Care | [Home Health Aide (HHA) - Adult Home Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-adult-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | West Chester, Oxford and 1 more, PA | $16.00 - $18.00 / hour | Oct 30 |
@@ -149,14 +150,13 @@ Jump to: [Caregivers](#caregivers) (1,262), [Home health aides](#home-health-aid
 
 ## Direct support professionals
 
-**396 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $19.56, with $17.80 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
+**396 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $19.56, with $17.80 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [Direct Support Professional](https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Shrewsbury, Allentown and 3 more, PA |  | Dec 29 |
 | Maxim Healthcare Services | [Direct Support Professional - Flexible Hours](https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional-flexible-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Reading, PA | $15 - $22/hour | Dec 21 |
 | Maxim Healthcare Services | [DSP - Home and Community](https://carejobs.now/jobs/maxim-healthcare-services/dsp-home-and-community?utm_source=github&utm_medium=caregiver-jobs-list) | Blandon, PA | $15 - $22/hour | Dec 21 |
-| Maxim Healthcare Services | [Direct Support Professional - Weekend Availability](https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Philadelphia, PA | $15 to $23 per hour | Dec 14 |
 | Maxim Healthcare Services | [DSP - Homecare](https://carejobs.now/jobs/maxim-healthcare-services/dsp-homecare?utm_source=github&utm_medium=caregiver-jobs-list) | Palmyra, PA |  | Dec 11 |
 | Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Wyncote, Coraopolis and 23 more, PA |  | Dec 30 |
 | Merakey | [Residential Support Professional](https://carejobs.now/jobs/merakey/residential-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Coraopolis and Pittsburgh, PA | $18.25-$18.74/hr | Dec 30 |

@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Maxim Healthcare Servi
 
 # Maxim Healthcare Services: caregiver and home health aide jobs (2027)
 
-**46 open caregiver and home health aide jobs at Maxim Healthcare Services on this list. Updated Dec 30, 2026.** [Maxim Healthcare Services on CareJobs.Now](https://carejobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**44 open caregiver and home health aide jobs at Maxim Healthcare Services on this list. Updated Dec 30, 2026.** [Maxim Healthcare Services on CareJobs.Now](https://carejobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -24,13 +24,11 @@ description: "Open caregiver and home health aide jobs at Maxim Healthcare Servi
 | [DSP - Home and Community](https://carejobs.now/jobs/maxim-healthcare-services/dsp-home-and-community?utm_source=github&utm_medium=caregiver-jobs-list) | Blandon, PA | $15 - $22/hour | Dec 21 |
 | [Direct Support Professional - Flexible Hours](https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional-flexible-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Reading, PA | $15 - $22/hour | Dec 21 |
 | [HHA (Home Health Aide)](https://carejobs.now/jobs/maxim-healthcare-services/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Black Mountain and Asheville, NC |  | Dec 18 |
-| [PCA (Personal Care Assistant) - Caregiver - Direct Support](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-caregiver-direct-support?utm_source=github&utm_medium=caregiver-jobs-list) | Bakersfield, CA | $16.90 - $19.00 / HR | Dec 17 |
 | [PCA (Personal Care Assistant) - Homecare - Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-homecare-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tehachapi, CA | $16.90 - $22.00 / HR | Dec 17 |
 | [PCA (Personal Care Assistant) - Homecare - Direct Support](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-homecare-direct-support?utm_source=github&utm_medium=caregiver-jobs-list) | Wasco, CA | $16.90 - $21.00 / HR | Dec 17 |
 | [Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Los Angeles, Whittier and 4 more, CA |  | Dec 16 |
 | [Caregiver - Part Time/Full Time](https://carejobs.now/jobs/maxim-healthcare-services/caregiver-part-time-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Los Angeles, CA | $20 - $23 / per hour | Dec 15 |
 | [Personal Care Assistant](https://carejobs.now/jobs/maxim-healthcare-services/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Cruz, CA | $23 - $25 per hour | Dec 15 |
-| [Direct Support Professional - Weekend Availability](https://carejobs.now/jobs/maxim-healthcare-services/direct-support-professional-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Philadelphia, PA | $15 to $23 per hour | Dec 14 |
 | [DSP - Homecare](https://carejobs.now/jobs/maxim-healthcare-services/dsp-homecare?utm_source=github&utm_medium=caregiver-jobs-list) | Palmyra, PA |  | Dec 11 |
 | [Home Care Aide](https://carejobs.now/jobs/maxim-healthcare-services/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Palo Alto and San Diego, CA | $20-$25/hr | Dec 10 |
 | [Personal Care Assistant (Weekly Pay)](https://carejobs.now/jobs/maxim-healthcare-services/personal-care-assistant-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Clara, CA | $23 - $25 per hour | Dec 10 |

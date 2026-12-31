@@ -1,6 +1,6 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Ohio (2027)"
-description: "706 open caregiver and home health aide jobs in Ohio, at BrightStar Care Franchise Network, Sevita, Village Caregiving and others, with the pay each posting states. Updated every day."
+description: "706 open caregiver and home health aide jobs in Ohio, at BrightStar Care Franchise Network, Sevita, Right at Home Cleveland West and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Ohio (2027)
@@ -11,18 +11,19 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (11), [Cincinnati](../cities/cincinnati-oh.md) (10), [Akron](../cities/akron-oh.md) (9), [Cleveland](../cities/cleveland-oh.md) (7), [Dayton](../cities/dayton-oh.md) (6), [Lima](../cities/lima-oh.md) (6)
+By city: [Cincinnati](../cities/cincinnati-oh.md) (11), [Columbus](../cities/columbus-oh.md) (11), [Akron](../cities/akron-oh.md) (9), [Cleveland](../cities/cleveland-oh.md) (8), [Dayton](../cities/dayton-oh.md) (6), [Lima](../cities/lima-oh.md) (6)
 
 Jump to: [Caregivers](#caregivers) (458), [Home health aides](#home-health-aides) (178), [Direct support professionals](#direct-support-professionals) (70)
 
 ## Caregivers
 
-**458 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
+**458 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Caregiver Part-Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Geneva and Canton, OH |  | Dec 29 |
 | Touching Hearts of Cleveland | [Companion Caregiver](https://carejobs.now/jobs/touching-hearts-of-cleveland/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Akron, Wadsworth and 1 more, OH |  | Nov 20 |
+| Right at Home Cleveland West | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-cleveland-west/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cleveland, OH | $13-$15/hr | Oct 29 |
 | Optalis Health & Rehabilitation | [Resident Assistant- Cranberry Park at Mill Run](https://carejobs.now/jobs/optalis-health-and-rehabilitation/resident-assistant-cranberry-park-at-mill-run?utm_source=github&utm_medium=caregiver-jobs-list) | Hilliard, OH |  | Dec 30 |
 | Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Austintown Township, OH |  | Dec 30 |
 | Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Worthington, OH |  | Dec 30 |
@@ -65,7 +66,7 @@ Jump to: [Caregivers](#caregivers) (458), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**178 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $17.00, with $16.00 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
+**178 open in Ohio. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $17.00, with $16.00 in the middle. The 53 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -79,7 +80,13 @@ Jump to: [Caregivers](#caregivers) (458), [Home health aides](#home-health-aides
 | Humana | [Home Health Aide-Per Diem](https://carejobs.now/jobs/humana/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Ontario, OH | $33,700-$52,600/yr | Oct 21 |
 | VitalCaring | [Home Health Aide HHA](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Steubenville, OH |  | Oct 16 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA)](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Chillicothe, Wheelersburg and 1 more, OH | $13-$20/hr | Dec 16 |
+| Right at Home Cleveland West | [Home Health Aide](https://carejobs.now/jobs/right-at-home-cleveland-west/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wellington, OH | $15-$20/hr | Dec 3 |
+| Amada Senior Care Cincinnati | [Home Health Aide / CareGiver](https://carejobs.now/jobs/amada-senior-care-cincinnati/home-health-aide-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cincinnati, OH | $15-$18/hr | Oct 29 |
+| A Place At Home West Chester | [Home Health Aide - Oxford, OH](https://carejobs.now/jobs/a-place-at-home-west-chester/home-health-aide-oxford-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, OH |  | Oct 29 |
+| Buckeye State Health and Family Services | [Home Health Aide](https://carejobs.now/jobs/buckeye-state-health-and-family-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Kent and 5 more, OH |  | Oct 29 |
 | Cleveland Clinic | [Home Health Aide](https://carejobs.now/jobs/cleveland-clinic/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Independence, OH |  | Oct 7 |
+| Right at Home South Columbus Metro | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-south-columbus-metro/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Logan, OH | $16/hr | Nov 3 |
+| King David Post Acute Nursing & Rehabilitation | [Home Health Aide](https://carejobs.now/jobs/king-david-post-acute-nursing-and-rehabilitation/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Beachwood, OH |  | Oct 5 |
 | Village Caregiving | [Home Health Aide (HHA)](https://carejobs.now/jobs/village-caregiving/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Defiance, OH |  | Dec 29 |
 | Complete Home Care Holdings | [Home Health Aides Wanted (HHA)](https://carejobs.now/jobs/complete-home-care-holdings/home-health-aides-wanted-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Jefferson, Coshocton and 6 more, OH |  | Dec 29 |
 | Haven Home Care | [Home Health Aide - Daytime Shifts, No Overnights](https://carejobs.now/jobs/haven-home-care/home-health-aide-daytime-shifts-no-overnights?utm_source=github&utm_medium=caregiver-jobs-list) | Sharon Center, Granger Township and 20 more, OH | $16-$18/hr | Dec 28 |

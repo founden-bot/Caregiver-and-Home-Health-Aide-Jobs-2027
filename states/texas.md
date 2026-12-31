@@ -17,10 +17,11 @@ Jump to: [Caregivers](#caregivers) (1,573), [Home health aides](#home-health-aid
 
 ## Caregivers
 
-**1,573 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $13.50 and $16.00, with $14.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/texas?utm_source=github&utm_medium=caregiver-jobs-list).
+**1,573 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $13.50 and $16.00, with $14.50 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/texas?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Frisco, TX |  | Dec 8 |
 | Clearwater Living | [Certified Caregiver](https://carejobs.now/jobs/clearwater-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX |  | Jul 7 |
 | Right at Home Midlothian, TX | [Weekend Caregiver/HHA/PCA](https://carejobs.now/jobs/right-at-home-midlothian-tx/weekend-caregiver-hha-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Joshua, Cedar Hill and 5 more, TX |  | Oct 29 |
 | Family Tree Care Provider | [Copy of Caregiver](https://carejobs.now/jobs/family-tree-care-provider/copy-of-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Quitmann/Winnsboro/Mineola, TX |  | Dec 30 |
@@ -66,12 +67,11 @@ Jump to: [Caregivers](#caregivers) (1,573), [Home health aides](#home-health-aid
 
 ## Home health aides
 
-**83 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $13.00 and $17.31, with $15.00 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/texas?utm_source=github&utm_medium=caregiver-jobs-list).
+**83 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $13.00 and $17.31, with $15.00 in the middle. The 46 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/texas?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Katy, TX | $13-$28.20/hr | Dec 13 |
-| Kinder Hearts Home Health | [PRN Home Health / Hospice Aide Eastland](https://carejobs.now/jobs/kinder-hearts-home-health/prn-home-health-hospice-aide-eastland?utm_source=github&utm_medium=caregiver-jobs-list) | Abilene, TX |  | Mar 13, 2025 |
 | Giving Home Health Care | [Home Health Aide (HHA) or Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Panhandle, Claude and 5 more, TX | $14-$20/hr | Dec 29 |
 | Silverado | [PRN Hospice Certified Home Health Aide (CHHA/CNA)](https://carejobs.now/jobs/silverado/prn-hospice-certified-home-health-aide-chha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX | $19 - $21/hour | Dec 23 |
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Cleburne, Harris County and 1 more, TX |  | Dec 16 |
@@ -82,6 +82,9 @@ Jump to: [Caregivers](#caregivers) (1,573), [Home health aides](#home-health-aid
 | VitalCaring | [Home Health Aide (HHA) - PRN - Beaumont](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn-beaumont?utm_source=github&utm_medium=caregiver-jobs-list) | Beaumont, TX |  | Aug 10 |
 | Angels Care Home Health | [Home Health Aide - Wichita Falls, TX](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-wichita-falls-tx?utm_source=github&utm_medium=caregiver-jobs-list) | Wichita Falls, TX |  | Dec 21 |
 | United Energy Workers Healthcare | [Home Health Aide](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Amarillo, TX | $15-$20/hr | Dec 1 |
+| Right at Home North Dallas | [Home Health Aide (HHA) (1 Year Experience Required)](https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX | $15-$16/hr | Nov 11 |
+| Right at Home San Antonio | [Home Health Aide](https://carejobs.now/jobs/right-at-home-san-antonio/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | N/a and San Antonio, TX |  | Nov 11 |
+| Always Best Care Boerne | [Home Health Aide](https://carejobs.now/jobs/always-best-care-boerne/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fredericksburg, TX | $14-$16/hr | Oct 29 |
 | Angels Care Home Health | [Home Health Aide - Conroe, TX](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-conroe-tx?utm_source=github&utm_medium=caregiver-jobs-list) | Conroe, TX |  | Oct 5 |
 | VitalCaring | [Hospice Aide - Full- Time](https://carejobs.now/jobs/vitalcaring/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Crockett, TX |  | Dec 30 |
 | Varco Hospice | [Home Health Aide](https://carejobs.now/jobs/varco-hospice/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Atascocita, TX |  | Dec 28 |
@@ -106,15 +109,12 @@ Jump to: [Caregivers](#caregivers) (1,573), [Home health aides](#home-health-aid
 | Angels Care Home Health | [Home Health Aide - Nacogdoches, TX](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-nacogdoches-tx?utm_source=github&utm_medium=caregiver-jobs-list) | Nacogdoches, TX |  | Nov 17 |
 | Interim HealthCare - Houston, TX (Bloomer) | [Home Health Aide (HHA) / Caregiver](https://carejobs.now/jobs/interim-healthcare-houston-tx-bloomer/home-health-aide-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kountze, Vidor and 11 more, TX | $12-$14/hr | Nov 16 |
 | VitalCaring | [Hospice Aide - PRN Flex](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Shenandoah, TX |  | Nov 13 |
-| Right at Home North Dallas | [Home Health Aide (HHA) (1 Year Experience Required)](https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX | $15-$16/hr | Nov 11 |
-| Right at Home San Antonio | [Home Health Aide](https://carejobs.now/jobs/right-at-home-san-antonio/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | N/a and San Antonio, TX |  | Nov 11 |
 | Right at Home San Antonio | [In Home Care Assistant](https://carejobs.now/jobs/right-at-home-san-antonio/in-home-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | San Antonio, TX | $12/hr | Nov 11 |
 | Right at Home Greater Galveston | [CNA, Home Health Aide and Caregivers in the Pearland/Friendswood / Webster area](https://carejobs.now/jobs/right-at-home-greater-galveston/cna-home-health-aide-and-caregivers-in-the-pearland-friendswood-webster-area?utm_source=github&utm_medium=caregiver-jobs-list) | Webster, TX |  | Nov 11 |
 | Right at Home Greater Galveston | [CNA/Home Health Aide (HHA)/Personal Care Assistant (PCA)](https://carejobs.now/jobs/right-at-home-greater-galveston/cna-home-health-aide-hha-personal-care-assistant-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Galveston, TX | $12-$14/hr | Nov 11 |
 | ComForCare | [Home care Aide. North Austin only!!](https://carejobs.now/jobs/comforcare/home-care-aide-north-austin-only?utm_source=github&utm_medium=caregiver-jobs-list) | Pflugerville, TX | $16-$22/hr | Nov 5 |
 | Brookdale Senior Living | [Full Time Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/full-time-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Austin, TX |  | Nov 3 |
 | Always Best Care Boerne | [Experienced Home Health Aide](https://carejobs.now/jobs/always-best-care-boerne/experienced-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bandera, TX | $14-$16/hr | Oct 29 |
-| Always Best Care Boerne | [Home Health Aide](https://carejobs.now/jobs/always-best-care-boerne/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fredericksburg, TX | $14-$16/hr | Oct 29 |
 | Right at Home Southeast San Antonio | [CNA / Home Health Aide – Karnes City 24/7 Weekday Care Team, No Weekends – Weekly Pay](https://carejobs.now/jobs/right-at-home-southeast-san-antonio/cna-home-health-aide-karnes-city-24-7-weekday-care-team-no-weekends-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Karnes City, TX | $12-$14/hr | Oct 29 |
 | Right at Home Southeast San Antonio | [Home Health Aide/In Home Caregiver in Beeville Weekly Pay!](https://carejobs.now/jobs/right-at-home-southeast-san-antonio/home-health-aide-in-home-caregiver-in-beeville-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Beeville, TX | $11-$14/hr | Oct 29 |
 

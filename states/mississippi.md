@@ -70,12 +70,12 @@ Jump to: [Caregivers](#caregivers) (107), [Home health aides](#home-health-aides
 |---|---|---|---|---|
 | VitalCaring | [Home Health Aide](https://carejobs.now/jobs/vitalcaring/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wiggins, MS |  | Dec 2 |
 | Humana | [Home Health Aide-Per Diem](https://carejobs.now/jobs/humana/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus and Amory, MS | $33,700-$52,600/yr | Oct 21 |
+| Right at Home Northeast MS | [Home Health Aide and/or Personal Care Assistant](https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Tupelo and Burnsville, MS | $11-$13/hr | Nov 14 |
 | Senior Helpers | [Home Health Aide](https://carejobs.now/jobs/senior-helpers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Dec 29 |
 | AFNB Home Care | [Home Health Aide - Full Time and Part Time](https://carejobs.now/jobs/afnb-home-care/home-health-aide-full-time-and-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Hattiesburg, MS | $11/hr | Dec 28 |
 | AFNB Home Care | [Home Care Aide- IDD](https://carejobs.now/jobs/afnb-home-care/home-care-aide-idd?utm_source=github&utm_medium=caregiver-jobs-list) | Lucedale, MS | $11/hr | Dec 18 |
 | AccentCare | [Home Health Aide](https://carejobs.now/jobs/accentcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Southaven, MS |  | Nov 18 |
 | Right at Home Northeast MS | [Home Health Aide and/or Personal Care Assistant 7a-7p and 7p-7a](https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant-7a-7p-and-7p-7a?utm_source=github&utm_medium=caregiver-jobs-list) | Corinth and Rienzi, MS | $11-$13/hr | Nov 17 |
-| Right at Home Northeast MS | [Home Health Aide and/or Personal Care Assistant](https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Tupelo and Burnsville, MS | $11-$13/hr | Nov 14 |
 | VitalCaring | [Hospice Aide](https://carejobs.now/jobs/vitalcaring/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Corinth, MS |  | Nov 1 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Morton, MS | $33,700-$56,900/yr | Oct 21 |
 | Senior Helpers of Central Mississippi | [Home Health Aide](https://carejobs.now/jobs/senior-helpers-of-central-mississippi/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Feb 28, 2026 |

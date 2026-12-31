@@ -17,10 +17,15 @@ Jump to: [Caregivers](#caregivers) (1,354), [Home health aides](#home-health-aid
 
 ## Caregivers
 
-**1,354 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.25 and $19.00, with $17.25 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/illinois?utm_source=github&utm_medium=caregiver-jobs-list).
+**1,354 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.25 and $19.00, with $17.25 in the middle. The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/illinois?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amada Senior Care NorthShore | [Caregiver Transfer Needed (Riverside, IL)](https://carejobs.now/jobs/amada-senior-care-northshore/caregiver-transfer-needed-riverside-il?utm_source=github&utm_medium=caregiver-jobs-list) | Riverside, IL | $16.50 - $18.00 per hour | Oct 29 |
+| Amada Senior Care NorthShore | [CNA / Caregiver - Home Health](https://carejobs.now/jobs/amada-senior-care-northshore/cna-caregiver-home-health?utm_source=github&utm_medium=caregiver-jobs-list) | Skokie, IL | $16.50 - $18.00 per hour | Oct 29 |
+| Amada Senior Care NorthShore | [Cna/Caregivers- Interviewing this week](https://carejobs.now/jobs/amada-senior-care-northshore/cna-caregivers-interviewing-this-week?utm_source=github&utm_medium=caregiver-jobs-list) | Highland Park, IL | $16.50 - $18.00 per hour | Oct 29 |
+| Amada Senior Care NorthShore | [Transfer Experience Required - Caregiver](https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Riverside, IL | $16.50 - $18.00 per hour | Oct 29 |
+| Amada Senior Care NorthShore | [Transfer Experience Required -- Caregiver / CNA](https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Glenview, IL | $16.50 - $18.00 per hour | Oct 29 |
 | Encore Senior Living | [CNA/Caregiver - PRN - Courtyard @ McHenry](https://carejobs.now/jobs/encore-senior-living/cna-caregiver-prn-courtyard-mchenry?utm_source=github&utm_medium=caregiver-jobs-list) | McHenry, IL | $20-$22/hr | Oct 14 |
 | Always Best Care Senior Services | [Become a Companion Caregiver in Mokena, IL – Flexible Schedules Available](https://carejobs.now/jobs/always-best-care-senior-services/become-a-companion-caregiver-in-mokena-il-flexible-schedules-available?utm_source=github&utm_medium=caregiver-jobs-list) | Mokena, IL | $19-$20/hr | Dec 24 |
 | Always Best Care Senior Services | [Become a Companion Caregiver in Wheaton, IL – Flexible Schedules Available](https://carejobs.now/jobs/always-best-care-senior-services/become-a-companion-caregiver-in-wheaton-il-flexible-schedules-available?utm_source=github&utm_medium=caregiver-jobs-list) | Wheaton, IL | $19-$20/hr | Dec 23 |

@@ -69,12 +69,12 @@ Jump to: [Caregivers](#caregivers) (82), [Home health aides](#home-health-aides)
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Humana | [Home Health Aide PRN](https://carejobs.now/jobs/humana/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $37,440-$52,600/yr | Dec 23 |
+| Giving Home Health Care | [Home Health Aide (HHA or CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, Nambe and 10 more, NM | $15-$20/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque and Las Cruces, NM |  | Dec 16 |
 | Addus HomeCare | [Home Health Aide Flex](https://carejobs.now/jobs/addus-homecare/home-health-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM | $17.00 per hour | Nov 5 |
 | La Vita Bella | [Home Health Aide](https://carejobs.now/jobs/la-vita-bella/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rio Rancho, NM | $16-$25/hr | Dec 15 |
 | Interim HealthCare CNM | [Home Health Aide](https://carejobs.now/jobs/interim-healthcare-cnm/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17.00 HR | Mar 11 |
 | Angels Above Home Care | [Home Health Aide (HHA) - PRN](https://carejobs.now/jobs/angels-above-home-care/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list) | New Mexico | $16.00-$18.00 per Hour | Dec 29 |
-| Giving Home Health Care | [Home Health Aide (HHA or CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, Nambe and 10 more, NM | $15-$20/hr | Dec 16 |
 | La Vita Bella Home Health and Hospice | [Home Health Aide](https://carejobs.now/jobs/la-vita-bella-home-health-and-hospice/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Los Lunas, Tijeras and 1 more, NM |  | Dec 15 |
 | La Vita Bella Home Health and Hospice | [Home Health Aide Evenings](https://carejobs.now/jobs/la-vita-bella-home-health-and-hospice/home-health-aide-evenings?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Dec 15 |
 | La Vita Bella Home Health and Hospice | [Home Health Aide - Weekends](https://carejobs.now/jobs/la-vita-bella-home-health-and-hospice/home-health-aide-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Dec 15 |

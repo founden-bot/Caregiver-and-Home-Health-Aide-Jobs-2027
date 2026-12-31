@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Assisting Hands Home C
 
 # Assisting Hands Home Care: caregiver and home health aide jobs (2027)
 
-**27 open caregiver and home health aide jobs at Assisting Hands Home Care on this list. Updated Dec 30, 2026.** [Assisting Hands Home Care on CareJobs.Now](https://carejobs.now/employers/assisting-hands-home-care?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**26 open caregiver and home health aide jobs at Assisting Hands Home Care on this list. Updated Dec 30, 2026.** [Assisting Hands Home Care on CareJobs.Now](https://carejobs.now/employers/assisting-hands-home-care?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -32,7 +32,6 @@ description: "Open caregiver and home health aide jobs at Assisting Hands Home C
 | [Home Care Aide](https://carejobs.now/jobs/assisting-hands-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | El Cerrito, CA | $14-$26/hr | Dec 28 |
 | [Weekend Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/weekend-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cumming, GA | $14.50-$20/hr | Dec 24 |
 | [Compassionate Caregivers Wanted - Rewarding Work - Weekends SAT & SUN](https://carejobs.now/jobs/assisting-hands-home-care/compassionate-caregivers-wanted-rewarding-work-weekends-sat-sun?utm_source=github&utm_medium=caregiver-jobs-list) | St. George, UT | $17-$20/hr | Dec 17 |
-| [Experienced CNA/HHA/Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/experienced-cna-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dade City and Pinellas Park, FL | $15-$18/hr | Dec 17 |
 | [MALE & Female Caregivers Wanted Evening Hours 4-9pm - Rewarding Work](https://carejobs.now/jobs/assisting-hands-home-care/male-female-caregivers-wanted-evening-hours-4-9pm-rewarding-work?utm_source=github&utm_medium=caregiver-jobs-list) | St. George, UT | $18-$20/hr | Dec 17 |
 | [MALE & Female Caregivers Wanted Morning Hours 8-11AM - Rewarding Work](https://carejobs.now/jobs/assisting-hands-home-care/male-female-caregivers-wanted-morning-hours-8-11am-rewarding-work?utm_source=github&utm_medium=caregiver-jobs-list) | St. George, UT | $18-$20/hr | Dec 17 |
 | [CNA HHA Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/cna-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norwood, MA | $15-$22/hr | Dec 11 |

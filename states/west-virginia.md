@@ -69,13 +69,13 @@ Jump to: [Caregivers](#caregivers) (138), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| SYNERGY HomeCare (Barboursville, WV) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-barboursville-wv/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Huntington, WV | $14.00-$16.00 per hour | Nov 11 |
 | VitalCaring | [Home Health Aide HHA](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Wheeling, WV |  | Oct 16 |
 | Village Caregiving | [Home Health Aide (HHA)](https://carejobs.now/jobs/village-caregiving/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Salem, WV |  | Dec 29 |
 | Village Caregiving | [Home Health Aide](https://carejobs.now/jobs/village-caregiving/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fairmont, Clarksburg and 1 more, WV |  | Dec 28 |
 | Always Best Care Senior Services | [Home Health Aide (HHA) / Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/home-health-aide-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chester, WV | $14-$18/hr | Dec 11 |
 | Maxim Healthcare Services | [HHA (Home Health Aide) - Part Time](https://carejobs.now/jobs/maxim-healthcare-services/hha-home-health-aide-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Culloden, WV | $13 - $18/hr | Dec 3 |
 | Home Helpers of Martinsburg | [Home Health Aide](https://carejobs.now/jobs/home-helpers-of-martinsburg/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Martinsburg, WV | $15-$18/hr | Nov 17 |
-| SYNERGY HomeCare (Barboursville, WV) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-barboursville-wv/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Huntington, WV | $14.00-$16.00 per hour | Nov 11 |
 | Right at Home Morgantown | [HHA](https://carejobs.now/jobs/right-at-home-morgantown/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Morgantown, WV | $14-$16/hr | Oct 29 |
 | Right at Home Morgantown | [Home Health Aide](https://carejobs.now/jobs/right-at-home-morgantown/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wheeling, WV | $14-$16/hr | Oct 29 |
 | Home Helpers of Martinsburg | [Home Care Aide](https://carejobs.now/jobs/home-helpers-of-martinsburg/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Shepherdstown, WV | $15-$18/hr | Oct 29 |

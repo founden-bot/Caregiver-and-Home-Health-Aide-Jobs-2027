@@ -1,11 +1,11 @@
 ---
 title: "Hospice Aide Jobs (2027)"
-description: "74 open jobs whose title says hospice aide, with the place and the pay each posting states. Updated every day."
+description: "73 open jobs whose title says hospice aide, with the place and the pay each posting states. Updated every day."
 ---
 
 # Hospice Aide Jobs (2027)
 
-**74 open jobs on this list whose title names this work, in 35 states. Updated Dec 30, 2026.**
+**73 open jobs on this list whose title names this work, in 35 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -22,7 +22,6 @@ description: "74 open jobs whose title says hospice aide, with the place and the
 | Anchor Health | [Hospice Home Health Aide](https://carejobs.now/jobs/anchor-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Walnut Creek, Pleasanton and 3 more, CA |  | Oct 29 |
 | Harmony Hospice | [Hospice Home Health Aide](https://carejobs.now/jobs/harmony-hospice/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Warwick and Westerly, RI | $23.5-$26/hr | Oct 2 |
 | Lorian Health | [Hospice Home Health Aide - Per Diem](https://carejobs.now/jobs/lorian-health/hospice-home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Elk Grove, CA |  | Mar 2, 2026 |
-| Kinder Hearts Home Health | [PRN Home Health / Hospice Aide Eastland](https://carejobs.now/jobs/kinder-hearts-home-health/prn-home-health-hospice-aide-eastland?utm_source=github&utm_medium=caregiver-jobs-list) | Abilene, TX |  | Mar 13, 2025 |
 | VitalCaring | [Hospice Aide - Full- Time](https://carejobs.now/jobs/vitalcaring/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Crockett, TX |  | Dec 30 |
 | Care Initiatives | [Hospice Aide-PRN](https://carejobs.now/jobs/care-initiatives/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, Council Bluffs and 2 more, IA |  | Dec 29 |
 | Compassus | [Hospice Aide Full-time](https://carejobs.now/jobs/compassus/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Vestavia Hills, Pell City and 1 more, AL |  | Dec 29 |

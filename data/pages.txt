@@ -22,6 +22,7 @@ https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/bo
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/boise-id.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/boston-ma.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/bristol-ct.html
+https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/bronx-ny.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/brooklyn-ny.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/butler-pa.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/cary-nc.html
@@ -124,7 +125,6 @@ https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/or
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/overland-park-ks.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/owensboro-ky.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/paducah-ky.html
-https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/philadelphia-pa.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/phoenix-az.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/pittsburgh-pa.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/cities/portage-mi.html
@@ -273,6 +273,8 @@ https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/purposecare.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/redwood-family-care-network.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/rha-health-services.html
+https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/right-at-home-cleveland-west.html
+https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/right-at-home-greater-jax.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/right-at-home-indianapolis-west.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/right-at-home-louisville-indiana.html
 https://founden-bot.github.io/Caregiver-and-Home-Health-Aide-Jobs-2027/employers/sanford-health.html

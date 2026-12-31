@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brooklyn](../cities/brooklyn-ny.md) (12), [New York](../cities/new-york-ny.md) (8), [Queens](../cities/queens-ny.md) (6)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (15), [New York](../cities/new-york-ny.md) (10), [Bronx](../cities/bronx-ny.md) (6), [Queens](../cities/queens-ny.md) (6)
 
 Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides) (377), [Direct support professionals](#direct-support-professionals) (374)
 
@@ -66,14 +66,16 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**377 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.63 and $22.00, with $20.33 in the middle. The 51 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
+**377 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.63 and $22.00, with $20.33 in the middle. The 60 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Sinai, Wellsville and 2 more, NY | $13-$28.20/hr | Dec 13 |
 | Elite Home Health Care | [Home Health Aide](https://carejobs.now/jobs/elite-home-health-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Staten Island and Brooklyn, NY | $19.65-$21/hr | Dec 21 |
+| Comfort Keepers | [Home Health Aide](https://carejobs.now/jobs/comfort-keepers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Dec 11 |
 | ComForCare | [Home Health Aide](https://carejobs.now/jobs/comforcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Queens and Staten Island, NY |  | Dec 11 |
 | Ideal Home Care Services | [Home Health Aide needed in Bayshore](https://carejobs.now/jobs/ideal-home-care-services/home-health-aide-needed-in-bayshore?utm_source=github&utm_medium=caregiver-jobs-list) | Islandia, NY | $19.75/hr | Nov 11 |
+| SYNERGY HomeCare (New York, NY) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-new-york-ny/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Nassau, NY | $19-$22/hr | Oct 29 |
 | Elite Healthcare Consultants | [Home Health Aide](https://carejobs.now/jobs/elite-healthcare-consultants/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Grahamsville, Gloversville and 6 more, NY | $18.65-$19/hr | Oct 29 |
 | Peregrine Senior Living | [Home Health Aide (HHA)/ Personal Care Aide (PCA)](https://carejobs.now/jobs/peregrine-senior-living/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Skaneateles, NY | $20-$21/hr | Oct 29 |
 | Affirmed Home Care | [Certified Home Health Aide HHA](https://carejobs.now/jobs/affirmed-home-care/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens Village, NY | $19.5-$21/hr | Sep 15 |
@@ -84,9 +86,17 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | UnitedHealth Group | [Home Health Aide - Buffalo, NY](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-buffalo-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Buffalo, NY | $18.65 to $24.23 per hour | Dec 10 |
 | Brightview Senior Living | [Home Health Aide- PT](https://carejobs.now/jobs/brightview-senior-living/home-health-aide-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Orangeburg, NY | $21.75 - $25.00 /Hr | Nov 24 |
 | Constant Care Health Services | [HHA](https://carejobs.now/jobs/constant-care-health-services/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY |  | Nov 11 |
+| Constant Care Health Services | [Home Health Aide (HHA)](https://carejobs.now/jobs/constant-care-health-services/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx and Brooklyn, NY | $19.10-$20/hr | Nov 11 |
+| Rockaway Home Care | [Home Health Aide (HHA) / Personal Care Aide (PCA)](https://carejobs.now/jobs/rockaway-home-care/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx, New York and 1 more, NY | $18-$22/hr | Nov 4 |
+| Right at Home Westchester | [Home Health Aide](https://carejobs.now/jobs/right-at-home-westchester/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Port Chester, NY | $20-$21/hr | Oct 29 |
+| Right at Home South Shore Long Island | [Valley Stream Home Health Aide HHA Personal Care Aide PCA](https://carejobs.now/jobs/right-at-home-south-shore-long-island/valley-stream-home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Valley Stream, NY | $20/hr | Oct 29 |
+| The Paramount at Somers Rehabilitation and Nursing Center | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-paramount-at-somers-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Somers, NY | $22.00 per hour | Oct 29 |
+| Four Seasons Home Health Care | [Home Health Aide (HHA) Multiple NYC Locations](https://carejobs.now/jobs/four-seasons-home-health-care/home-health-aide-hha-multiple-nyc-locations?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.65/hr | Oct 29 |
 | Castle Rock Home Care | [HHA / PCA Home Health Aide / Personal Care Aide Night shift](https://carejobs.now/jobs/castle-rock-home-care/hha-pca-home-health-aide-personal-care-aide-night-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx, NY |  | Oct 29 |
 | Glengariff Rehabilitation and Healthcare Center | [HHA (Home Health Aide)](https://carejobs.now/jobs/glengariff-rehabilitation-and-healthcare-center/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Cove, NY | up to $20/hour | Oct 29 |
+| Castle Rock Home Care | [HHA/Home Health Aide needed for Deaf/HARD of Hearing Manhattan](https://carejobs.now/jobs/castle-rock-home-care/hha-home-health-aide-needed-for-deaf-hard-of-hearing-manhattan?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Oct 21 |
 | Cypress Garden Center for Nursing and Rehabilitation | [Home Health Aide (HHA)](https://carejobs.now/jobs/cypress-garden-center-for-nursing-and-rehabilitation/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, NY | $18-$20/hr | Oct 18 |
+| The Phoenix Rehabilitation and Nursing Center | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-phoenix-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $18 per hour | Oct 29 |
 | Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Vestal and Syracuse, NY |  | Dec 29 |
 | Affirmed Home Care | [Home Health Aide](https://carejobs.now/jobs/affirmed-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | New Rochelle, Oyster Bay and 14 more, NY |  | Dec 29 |
 | Right at Home South Shore Long Island | [HHA PCA Overnight Caregiver](https://carejobs.now/jobs/right-at-home-south-shore-long-island/hha-pca-overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Babylon, NY | $20 per hour | Dec 29 |
@@ -115,7 +125,6 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Brightview Senior Living | [Home Health Aide- Memory Care](https://carejobs.now/jobs/brightview-senior-living/home-health-aide-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Tarrytown, NY | $22.50 - $25.75 /Hr | Dec 14 |
 | BAYADA Home Health Care | [Certified HHA (Home Health Aide) 4-12hr Day Shift](https://carejobs.now/jobs/bayada/certified-hha-home-health-aide-4-12hr-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Kisco and White Plains, NY | $20-25/hour | Dec 14 |
 | Brightview Senior Living | [Home Health Aide](https://carejobs.now/jobs/brightview-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Port Jefferson and Sayville, NY | $21.75-$25.75/hr | Dec 11 |
-| Comfort Keepers | [Home Health Aide](https://carejobs.now/jobs/comfort-keepers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Dec 11 |
 | Sunrise Senior Living | [HHA](https://carejobs.now/jobs/sunrise-senior-living/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Dix Hills and New York, NY |  | Dec 11 |
 | Trinity Health | [Home Health Aide - Hospice - Full Time Days](https://carejobs.now/jobs/trinity-health/home-health-aide-hospice-full-time-days?utm_source=github&utm_medium=caregiver-jobs-list) | Catskill, NY | $18.65 - $22.70/ hour | Dec 11 |
 | Always Compassionate Home Care | [Certified Home Health Aide -East End (Long Island)](https://carejobs.now/jobs/always-compassionate-home-care/certified-home-health-aide-east-end-long-island?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton Bays, NY |  | Dec 10 |

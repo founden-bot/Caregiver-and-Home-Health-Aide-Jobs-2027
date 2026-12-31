@@ -13,13 +13,13 @@ description: "21 open caregiver and home health aide jobs in Charlotte, North Ca
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Sunrise Senior Living | [FT Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [PT lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/pt-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [FT Lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 3 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $33,700-$56,900/yr | Oct 21 |
 | BrightStar Care Charlotte | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-charlotte/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$17/hr | May 25, 2023 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Senior Helpers | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
 | Touching Hearts at Home | [Home Caregiver](https://carejobs.now/jobs/touching-hearts-at-home/home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$19/hr | Dec 23 |

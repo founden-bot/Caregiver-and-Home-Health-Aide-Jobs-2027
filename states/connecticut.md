@@ -11,16 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fairfield](../cities/fairfield-ct.md) (7), [Stamford](../cities/stamford-ct.md) (7), [New Haven](../cities/new-haven-ct.md) (6), [Bristol](../cities/bristol-ct.md) (5)
+By city: [Fairfield](../cities/fairfield-ct.md) (8), [Stamford](../cities/stamford-ct.md) (7), [New Haven](../cities/new-haven-ct.md) (6), [Bristol](../cities/bristol-ct.md) (5)
 
 Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides) (36), [Direct support professionals](#direct-support-professionals) (179)
 
 ## Caregivers
 
-**256 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.63 and $20.97, with $19.25 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
+**256 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.63 and $20.97, with $19.25 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Assisted Living Services | [Personal Care Assistant (PCA) - Caregiver](https://carejobs.now/jobs/assisted-living-services/personal-care-assistant-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, Chaplin and 11 more, CT | $16.94-$22/hr | Oct 30 |
 | UniversaCare | [Now Hiring: Companion Caregiver – Make Every Day Meaningful](https://carejobs.now/jobs/universacare/now-hiring-companion-caregiver-make-every-day-meaningful?utm_source=github&utm_medium=caregiver-jobs-list) | Prospect, Waterbury and 7 more, CT | $16.94-$25/hr | Oct 29 |
 | ComForCare | [Caregiver CNA HHA PCA New Haven](https://carejobs.now/jobs/comforcare/caregiver-cna-hha-pca-new-haven?utm_source=github&utm_medium=caregiver-jobs-list) | New Haven, CT |  | Nov 11 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, CT |  | Dec 29 |
@@ -77,6 +78,7 @@ Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides
 | UnitedHealth Group | [Home Health Aide Per Diem](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Shelton, CT | $13.00 to $20.00 per hour | Oct 30 |
 | VITAS Healthcare | [Home Health Aide HHA/CNA](https://carejobs.now/jobs/vitas-healthcare/home-health-aide-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Middlebury, CT | $19 - $23 / Hour | Dec 4 |
 | Caring Hospice Services | [Certified Home Health Aide](https://carejobs.now/jobs/caring-hospice-services/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT |  | Nov 5 |
+| Right at Home Tolland | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Tolland, CT | $17-$19/hr | Oct 29 |
 | Masonicare | [CNA Home Health Aide (DAY SHIFT)](https://carejobs.now/jobs/masonicare/cna-home-health-aide-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Wallingford, Groton and 1 more, CT |  | Dec 29 |
 | SYNERGY HomeCare (Branford, CT) | [Urgently hiring Nurse assistant, Home Health Aide in Middletown](https://carejobs.now/jobs/synergy-homecare-branford-ct/urgently-hiring-nurse-assistant-home-health-aide-in-middletown?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown, CT | $17.59-$19.79 per hour | Dec 29 |
 | UnitedHealth Group | [HHA](https://carejobs.now/jobs/unitedhealth-group/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwich, CT | $13.00 to $20.00 per hour | Dec 28 |
@@ -94,7 +96,6 @@ Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides
 | UnitedHealth Group | [Home Health Aide - Danbury Area](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-danbury-area?utm_source=github&utm_medium=caregiver-jobs-list) | Shelton, CT | $13 to $20 per hour | Nov 10 |
 | Affinity Hospice Management | [Hospice Aid HHA](https://carejobs.now/jobs/affinity-hospice-management/hospice-aid-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, CT |  | Oct 29 |
 | Affinity Hospice Management | [Hospice Aide](https://carejobs.now/jobs/affinity-hospice-management/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hamden, CT |  | Oct 29 |
-| Right at Home Tolland | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Tolland, CT | $17-$19/hr | Oct 29 |
 | Professional Care Match | [Traveling CNAs HHAs PCAs for MA and Maine Live in and Local Hourly Shifts Caregiver Assignments](https://carejobs.now/jobs/professional-care-match/traveling-cnas-hhas-pcas-for-ma-and-maine-live-in-and-local-hourly-shifts-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Putnam, CT | $16.15-$30/hr | Oct 29 |
 | UniversaCare | [Join Our Team: HHA Caregivers Wanted!](https://carejobs.now/jobs/universacare/join-our-team-hha-caregivers-wanted?utm_source=github&utm_medium=caregiver-jobs-list) | Watertown, Prospect and 5 more, CT | $18-$23/hr | Oct 29 |
 | UniversaCare | [Join Our Team: Home Health Aide Wanted!](https://carejobs.now/jobs/universacare/join-our-team-home-health-aide-wanted?utm_source=github&utm_medium=caregiver-jobs-list) | Orange, CT | $18-$23/hr | Oct 29 |

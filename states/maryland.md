@@ -17,10 +17,11 @@ Jump to: [Caregivers](#caregivers) (296), [Home health aides](#home-health-aides
 
 ## Caregivers
 
-**296 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.50 and $19.00, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/maryland?utm_source=github&utm_medium=caregiver-jobs-list).
+**296 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.50 and $19.00, with $18.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/maryland?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Comfort Keepers | [CNA/Caregivers - Chestertown/Rock Hall](https://carejobs.now/jobs/comfort-keepers/cna-caregivers-chestertown-rock-hall?utm_source=github&utm_medium=caregiver-jobs-list) | Chestertown, MD | $17-$19/hr | Nov 21 |
 | Griswold Home Care for Howard County, Maryland | [Home Care Caregiver - Howard County](https://carejobs.now/jobs/griswold-home-care-for-howard-county-maryland/home-care-caregiver-howard-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Airy, MD | $18-$27/hr | Dec 29 |
 | Griswold Home Care | [Home Care Caregiver - Howard County](https://carejobs.now/jobs/griswold-home-care/home-care-caregiver-howard-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Airy, MD | $18-$27/hr | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Crofton, Southern PG/Northern Charles Counties and 1 more, MD |  | Dec 29 |

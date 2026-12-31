@@ -69,8 +69,8 @@ Jump to: [Caregivers](#caregivers) (103), [Home health aides](#home-health-aides
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Springdale, AR |  | Dec 16 |
-| AFNB Home Care | [Home Care Aide](https://carejobs.now/jobs/afnb-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hardy, AR | $10.50-$13/hr | Dec 24 |
 | Area Agency on Aging of Western Arkansas | [Home Health Aide](https://carejobs.now/jobs/area-agency-on-aging-of-western-arkansas/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Paris and Fort Smith, AR | $12.5/hr | Nov 17 |
+| AFNB Home Care | [Home Care Aide](https://carejobs.now/jobs/afnb-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hardy, AR | $10.50-$13/hr | Dec 24 |
 | AFNB Home Care | [Home Health Aide](https://carejobs.now/jobs/afnb-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | England, Searcy and 1 more, AR | $11-$12/hr | Nov 10 |
 | Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Barling and Springdale, AR |  | Nov 5 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hot Springs, AR | $33,700-$56,900/yr | Oct 21 |

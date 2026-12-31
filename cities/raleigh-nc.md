@@ -13,12 +13,12 @@ description: "11 open caregiver and home health aide jobs in Raleigh, North Caro
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Sunrise Senior Living | [FT Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [PT lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/pt-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [FT Lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 3 |
 | Caring Hands Home Health | [Home Health Aide](https://carejobs.now/jobs/caring-hands-home-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 6 |
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Sunrise Senior Living | [FT caregiver](https://carejobs.now/jobs/sunrise-senior-living/ft-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 20 |
 | TLC Operations | [Intermediate Care Facilities - Direct Support Professional](https://carejobs.now/jobs/tlc-operations/intermediate-care-facilities-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$15.72/hr | Nov 4 |

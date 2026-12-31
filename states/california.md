@@ -11,20 +11,22 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (10), [San Diego](../cities/san-diego-ca.md) (8), [Concord](../cities/concord-ca.md) (5), [Santa Rosa](../cities/santa-rosa-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (10), [San Diego](../cities/san-diego-ca.md) (8), [Concord](../cities/concord-ca.md) (6), [Santa Rosa](../cities/santa-rosa-ca.md) (5)
 
 Jump to: [Caregivers](#caregivers) (2,096), [Home health aides](#home-health-aides) (229), [Direct support professionals](#direct-support-professionals) (191)
 
 ## Caregivers
 
-**2,096 open in California. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.10 and $21.50, with $20.32 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/california?utm_source=github&utm_medium=caregiver-jobs-list).
+**2,096 open in California. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.10 and $21.50, with $20.32 in the middle. The 65 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/california?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| A Place at Home Encinitas | [CNA / Caregiver/ Patient Care Tech – 9:00AM–6:00PM – Leadership Growth Opportunity](https://carejobs.now/jobs/a-place-at-home-encinitas/cna-caregiver-patient-care-tech-9-00am-6-00pm-leadership-growth-opportunity?utm_source=github&utm_medium=caregiver-jobs-list) | Encinitas, CA | $19/hr | Oct 29 |
 | Integral Senior Living | [CARE GIVER - NOC SHIFT - Santa Barbara, CA](https://carejobs.now/jobs/integral-senior-living/care-giver-noc-shift-santa-barbara-ca?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Barbara, CA | $20-$22/hr | Oct 19 |
-| Maxim Healthcare Services | [PCA (Personal Care Assistant) - Fresno County](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-fresno-county?utm_source=github&utm_medium=caregiver-jobs-list) | Fresno, CA | $17.40 - $19 per hour | Dec 29 |
+| Maxim Healthcare Services | [Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Los Angeles, Whittier and 4 more, CA |  | Dec 16 |
 | Maxim Healthcare Services | [Caregiver - Part Time/Full Time](https://carejobs.now/jobs/maxim-healthcare-services/caregiver-part-time-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Los Angeles, CA | $20 - $23 / per hour | Dec 15 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant) - Lompoc](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-lompoc?utm_source=github&utm_medium=caregiver-jobs-list) | Lompoc, CA | $20 - $22/hour | Dec 9 |
+| Maxim Healthcare Services | [PCA (Personal Care Assistant) - Fresno County](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-fresno-county?utm_source=github&utm_medium=caregiver-jobs-list) | Fresno, CA | $17.40 - $19 per hour | Dec 29 |
 | Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Riverside, Thousand Oaks and 17 more, CA |  | Dec 29 |
 | Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Beverly Hills, Oceanside and 1 more, CA |  | Dec 29 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant)](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Corcoran, Oakhurst and 7 more, CA |  | Dec 30 |
@@ -34,16 +36,17 @@ Jump to: [Caregivers](#caregivers) (2,096), [Home health aides](#home-health-aid
 | Maxim Healthcare Services | [Caregiver/Personal Assistant - All Shifts - $18 - $22 / hr](https://carejobs.now/jobs/maxim-healthcare-services/caregiver-personal-assistant-all-shifts-18-22-hr?utm_source=github&utm_medium=caregiver-jobs-list) | Rancho Cucamonga and Chino, CA | $18 - $22 / hr | Dec 23 |
 | Maxim Healthcare Services | [Caregiver/Personal Care Assistant - All Shifts - $18-$22/hr](https://carejobs.now/jobs/maxim-healthcare-services/caregiver-personal-care-assistant-all-shifts-18-22-hr?utm_source=github&utm_medium=caregiver-jobs-list) | San Bernardino, Hesperia and 1 more, CA | $18 - $22 / hr | Dec 23 |
 | Maxim Healthcare Services | [In-Home Companion Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/in-home-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Antioch and Concord, CA | $20.34 - $21.50/hour | Dec 22 |
-| Maxim Healthcare Services | [PCA (Personal Care Assistant) - Caregiver - Direct Support](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-caregiver-direct-support?utm_source=github&utm_medium=caregiver-jobs-list) | Bakersfield, CA | $16.90 - $19.00 / HR | Dec 17 |
+| All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, Discovery Bay and 19 more, CA |  | Dec 17 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant) - Homecare - Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-homecare-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tehachapi, CA | $16.90 - $22.00 / HR | Dec 17 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant) - Homecare - Direct Support](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant-homecare-direct-support?utm_source=github&utm_medium=caregiver-jobs-list) | Wasco, CA | $16.90 - $21.00 / HR | Dec 17 |
-| Maxim Healthcare Services | [Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Los Angeles, Whittier and 4 more, CA |  | Dec 16 |
 | Maxim Healthcare Services | [Personal Care Assistant](https://carejobs.now/jobs/maxim-healthcare-services/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Cruz, CA | $23 - $25 per hour | Dec 15 |
 | Maxim Healthcare Services | [Personal Care Assistant (Weekly Pay)](https://carejobs.now/jobs/maxim-healthcare-services/personal-care-assistant-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Clara, CA | $23 - $25 per hour | Dec 10 |
 | Maxim Healthcare Services | [PCA Caregiver - 5 Cities Area](https://carejobs.now/jobs/maxim-healthcare-services/pca-caregiver-5-cities-area?utm_source=github&utm_medium=caregiver-jobs-list) | Arroyo Grande, CA | $20 - $22/hour | Dec 2 |
 | Maxim Healthcare Services | [Personal Care Assistant - San Luis Obispo](https://carejobs.now/jobs/maxim-healthcare-services/personal-care-assistant-san-luis-obispo?utm_source=github&utm_medium=caregiver-jobs-list) | San Luis Obispo, CA | $20 - $22/hour | Dec 2 |
 | Maxim Healthcare Services | [Caregiver/Personal Care Assistant](https://carejobs.now/jobs/maxim-healthcare-services/caregiver-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Palm Springs, Yucca Valley and 2 more, CA | $16.90 - $22.00 / per hour | Nov 30 |
 | ComForCare | [Caregiver / HHA](https://carejobs.now/jobs/comforcare/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Chula Vista, CA | $13-$20/hr | Oct 21 |
+| Right at Home Marin | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-marin/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | San Rafael, CA | $21-$30/hr | Oct 29 |
+| Right at Home Torrance | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-torrance/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lawndale, CA | $19-$21/hr | Nov 5 |
 | Qualicare, Orange County Central | [Certified Caregiver](https://carejobs.now/jobs/qualicare-orange-county-central/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Ana, CA | $19-$22/hr | Apr 20 |
 | ParkVista at Rancho Mission Viejo | [Caregiver Full Time](https://carejobs.now/jobs/parkvista-at-rancho-mission-viejo/caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | California | $21-$22.50/hr | Dec 30 |
 | Oakmont Senior Living | [Caregiver](https://carejobs.now/jobs/oakmont-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Stockton, Concord and 22 more, CA |  | Dec 30 |
@@ -95,6 +98,7 @@ Jump to: [Caregivers](#caregivers) (2,096), [Home health aides](#home-health-aid
 | Humana | [Home Health Aide PRN](https://carejobs.now/jobs/humana/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Alameda, CA | $37,440-$52,600/yr | Dec 23 |
 | Preferred Care at Home | [Home Health Aide (HHA)](https://carejobs.now/jobs/preferred-care-at-home/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sacramento and El Dorado Hills, CA |  | Dec 14 |
 | CommonSpirit Health | [Home Health Aide](https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Merced, CA | $17.24-$27.35/hr | Dec 14 |
+| Healthy At Home Caregivers | [Home Health Aide](https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rancho Santa Margarita and Irvine, CA |  | Dec 12 |
 | Lorian Health | [Home Health Aide - HHA](https://carejobs.now/jobs/lorian-health/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | San Diego, CA |  | Dec 11 |
 | Addus HomeCare | [Home Health Aide](https://carejobs.now/jobs/addus-homecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Redding, Palo Alto and 3 more, CA |  | Nov 5 |
 | Anchor Health | [Hospice Home Health Aide](https://carejobs.now/jobs/anchor-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Walnut Creek, Pleasanton and 3 more, CA |  | Oct 29 |
@@ -126,7 +130,6 @@ Jump to: [Caregivers](#caregivers) (2,096), [Home health aides](#home-health-aid
 | Aligned In-Home Care | [Home Care Aide](https://carejobs.now/jobs/aligned-in-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Vallejo, Petaluma and 1 more, CA | $19-$24/hr | Dec 14 |
 | Snowline Hospice of El Dorado | [Home Health Aide](https://carejobs.now/jobs/snowline-hospice-of-el-dorado/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | El Dorado, CA | $22-$30/hr | Dec 14 |
 | Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rancho Cucamonga and Petaluma, CA |  | Dec 13 |
-| Healthy At Home Caregivers | [Home Health Aide](https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rancho Santa Margarita and Irvine, CA |  | Dec 12 |
 | Healthy At Home Caregivers | [Home Health Aide/Auxiliar de atención domiciliaria (Spanish Speaking)](https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide-auxiliar-de-atencion-domiciliaria-spanish-speaking?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Ana, CA |  | Dec 12 |
 | Healthy At Home Caregivers | [Home Health Aide/Nhân viên cham sóc s?c kh?e t?i nhà (Vietnamese Speaking)](https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide-nhan-vien-cham-soc-s-c-kh-e-t-i-nha-vietnamese-speaking?utm_source=github&utm_medium=caregiver-jobs-list) | Garden Grove, CA |  | Dec 12 |
 | ComForCare | [Home Health Aide](https://carejobs.now/jobs/comforcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Calabasas, CA |  | Dec 11 |
