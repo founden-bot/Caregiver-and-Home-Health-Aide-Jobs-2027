@@ -1,50 +1,49 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Connecticut (2027)"
-description: "471 open caregiver and home health aide jobs in Connecticut, at Hartford HealthCare, ComForCare, Synergy HomeCare (Fairfield, CT) and others, with the pay each posting states. Updated every day."
+description: "455 open caregiver and home health aide jobs in Connecticut, at Hartford HealthCare, ComForCare, Synergy HomeCare (Fairfield, CT) and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Connecticut (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fairfield](../cities/fairfield-ct.md) (8), [Stamford](../cities/stamford-ct.md) (7), [New Haven](../cities/new-haven-ct.md) (6), [Bristol](../cities/bristol-ct.md) (5)
+By city: [Stamford](../cities/stamford-ct.md) (9), [Fairfield](../cities/fairfield-ct.md) (8), [New Haven](../cities/new-haven-ct.md) (7)
 
-Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides) (36), [Direct support professionals](#direct-support-professionals) (179)
+Jump to: [Caregivers](#caregivers) (255), [Home health aides](#home-health-aides) (37), [Direct support professionals](#direct-support-professionals) (163)
 
 ## Caregivers
 
-**256 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.63 and $20.97, with $19.25 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
+**255 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.63 and $20.97, with $19.25 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Assisted Living Services | [Personal Care Assistant (PCA) - Caregiver](https://carejobs.now/jobs/assisted-living-services/personal-care-assistant-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, Chaplin and 11 more, CT | $16.94-$22/hr | Oct 30 |
 | UniversaCare | [Now Hiring: Companion Caregiver – Make Every Day Meaningful](https://carejobs.now/jobs/universacare/now-hiring-companion-caregiver-make-every-day-meaningful?utm_source=github&utm_medium=caregiver-jobs-list) | Prospect, Waterbury and 7 more, CT | $16.94-$25/hr | Oct 29 |
 | ComForCare | [Caregiver CNA HHA PCA New Haven](https://carejobs.now/jobs/comforcare/caregiver-cna-hha-pca-new-haven?utm_source=github&utm_medium=caregiver-jobs-list) | New Haven, CT |  | Nov 11 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bethel, New Milford and 22 more, CT |  | Dec 30 |
+| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Stratford and New Haven, CT |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | South Windsor, Ellington and 3 more, CT |  | Dec 30 |
+| Endurance Holistic Care | [Caregiver](https://carejobs.now/jobs/endurance-holistic-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford and New Milford, CT | $18-$25/hr | Dec 30 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, Fairfield and 1 more, CT |  | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, CT |  | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bethel, New Milford and 22 more, CT |  | Dec 29 |
 | Athena Home Health & Hospice | [Overnight Companion](https://carejobs.now/jobs/athena-home-health-and-hospice/overnight-companion?utm_source=github&utm_medium=caregiver-jobs-list) | Glastonbury, Windsor Locks and 1 more, CT | $17/hr | Dec 29 |
 | ComForCare | [Part Time Caregiver](https://carejobs.now/jobs/comforcare/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hartford, CT | $15.50-$23/hr | Dec 29 |
 | Elara Caring | [Special Care Aide](https://carejobs.now/jobs/elara-caring/special-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | New Britain, CT |  | Dec 29 |
 | Elara Caring | [Special Care Aide SCA Fairfield](https://carejobs.now/jobs/elara-caring/special-care-aide-sca-fairfield?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, CT |  | Dec 29 |
 | Elara Caring | [Special Care Aide SCA Middlebury](https://carejobs.now/jobs/elara-caring/special-care-aide-sca-middlebury?utm_source=github&utm_medium=caregiver-jobs-list) | New Britain, CT |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Simsbury, CT |  | Dec 29 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfield, Wilton and 1 more, CT |  | Dec 29 |
-| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Stratford and New Haven, CT |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wallingford, Waterford and 1 more, CT |  | Dec 28 |
 | Companions and Homemakers | [Caregiver](https://carejobs.now/jobs/companions-and-homemakers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Higganum, Cobalt and 23 more, CT | $16.94-$21/hr | Dec 28 |
 | Caring Senior Service | [\* Caregivers Needed \*](https://carejobs.now/jobs/caring-senior-service/caregivers-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Hartford, CT |  | Dec 23 |
 | Preferred Care at Home of Central Fairfield | [Experienced Caregivers Needed - Redding, CT](https://carejobs.now/jobs/preferred-care-at-home-of-central-fairfield/experienced-caregivers-needed-redding-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Redding, CT | $19-$20/hr | Dec 23 |
 | Preferred Care at Home | [Experienced Caregivers Needed - Redding, CT](https://carejobs.now/jobs/preferred-care-at-home/experienced-caregivers-needed-redding-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Redding, CT | $19-$20/hr | Dec 23 |
-| Home Helpers Home Care (Enfield, CT) | [Caregiver Live In](https://carejobs.now/jobs/home-helpers-home-care-enfield-ct/caregiver-live-in?utm_source=github&utm_medium=caregiver-jobs-list) | Somers, CT | $210/day | Dec 23 |
 | Trinity Health | [Patient Care Aide FT Night Ortho Neuro](https://carejobs.now/jobs/trinity-health/patient-care-aide-ft-night-ortho-neuro?utm_source=github&utm_medium=caregiver-jobs-list) | Waterbury, CT | $18.05 - $25.60 per hour | Dec 23 |
 | Griswold Home Care | [Overnight Caregiver](https://carejobs.now/jobs/griswold-home-care/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bethel, CT | $20-$22/hr | Dec 22 |
 | Griswold Home Care | [Livein Caregiver](https://carejobs.now/jobs/griswold-home-care/livein-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bethel, CT |  | Dec 22 |
 | ComForCare | [Caregiver in Farmington](https://carejobs.now/jobs/comforcare/caregiver-in-farmington?utm_source=github&utm_medium=caregiver-jobs-list) | Avon and Farmington, CT | $18-$20/hr | Dec 22 |
-| ComForCare | [Caregiver in Glastonbury](https://carejobs.now/jobs/comforcare/caregiver-in-glastonbury?utm_source=github&utm_medium=caregiver-jobs-list) | Glastonbury, CT | $18-$20/hr | Dec 21 |
 | SYNERGY HomeCare (Branford, CT) | [Homecare Caregiver (CNA) (HHA) (PCA)](https://carejobs.now/jobs/synergy-homecare-branford-ct/homecare-caregiver-cna-hha-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton, CT |  | Dec 21 |
 | Assured Quality Homecare - Connecticut | [CNA / PCA Hourly Caregiver - Weekdays or Weekends (Part time / Full time)](https://carejobs.now/jobs/assured-quality-homecare-connecticut/cna-pca-hourly-caregiver-weekdays-or-weekends-part-time-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Norwich, CT | $18-$23/hr | Dec 18 |
 | Assured Quality Homecare (Norwich, CT) | [CNA / PCA Hourly Caregiver - Weekdays or Weekends (Part time / Full time)](https://carejobs.now/jobs/assured-quality-homecare-norwich-ct/cna-pca-hourly-caregiver-weekdays-or-weekends-part-time-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Norwich, CT | $18-$23/hr | Dec 18 |
@@ -64,29 +63,31 @@ Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides
 | Always Best Care of Greater Bristol | [Companion Caregiver](https://carejobs.now/jobs/always-best-care-of-greater-bristol/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, Litchfield and 2 more, CT | $17.50-$18.50/hr | Dec 12 |
 | TheKey | [Experienced Caregiver/Companion](https://carejobs.now/jobs/thekey/experienced-caregiver-companion?utm_source=github&utm_medium=caregiver-jobs-list) | Mansfield, Durham and 23 more, CT | $18-$20/hr | Dec 12 |
 | Always Best Care of Greater Bristol | [Home Based Caregiver](https://carejobs.now/jobs/always-best-care-of-greater-bristol/home-based-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Windsor Locks, CT | $18-$18.5/hr | Dec 11 |
+| Caregiver's Home Solutions | [Immediate Hiring for PCA , Caregivers , Norwalk , Fairfield Area](https://carejobs.now/jobs/caregivers-home-solutions/immediate-hiring-for-pca-caregivers-norwalk-fairfield-area?utm_source=github&utm_medium=caregiver-jobs-list) | Norwalk, CT |  | Dec 11 |
 
 ## Home health aides
 
-**36 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.74 and $21.00, with $20.50 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
+**37 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.74 and $21.00, with $20.50 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Norwalk, Fairfield and 4 more, CT | $13-$28.20/hr | Dec 13 |
-| Affirmed Home Care | [Home Health Aide](https://carejobs.now/jobs/affirmed-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, East Haven and 7 more, CT |  | Dec 29 |
+| Affirmed Home Care | [Home Health Aide](https://carejobs.now/jobs/affirmed-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, New Haven and 7 more, CT |  | Dec 29 |
 | Humana | [Home Health Aide PRN](https://carejobs.now/jobs/humana/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Old Saybrook, CT | $37,440-$52,600/yr | Dec 23 |
 | Masonicare | [CNA Home Health Aide (PER DIEM)](https://carejobs.now/jobs/masonicare/cna-home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | New Britain and Bridgeport, CT |  | Nov 23 |
 | UnitedHealth Group | [Home Health Aide Per Diem](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Shelton, CT | $13.00 to $20.00 per hour | Oct 30 |
 | VITAS Healthcare | [Home Health Aide HHA/CNA](https://carejobs.now/jobs/vitas-healthcare/home-health-aide-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Middlebury, CT | $19 - $23 / Hour | Dec 4 |
 | Caring Hospice Services | [Certified Home Health Aide](https://carejobs.now/jobs/caring-hospice-services/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT |  | Nov 5 |
 | Right at Home Tolland | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Tolland, CT | $17-$19/hr | Oct 29 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Milford, CT |  | Dec 31 |
+| Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | West Hartford, CT |  | Dec 30 |
 | Masonicare | [CNA Home Health Aide (DAY SHIFT)](https://carejobs.now/jobs/masonicare/cna-home-health-aide-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Wallingford, Groton and 1 more, CT |  | Dec 29 |
 | SYNERGY HomeCare (Branford, CT) | [Urgently hiring Nurse assistant, Home Health Aide in Middletown](https://carejobs.now/jobs/synergy-homecare-branford-ct/urgently-hiring-nurse-assistant-home-health-aide-in-middletown?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown, CT | $17.59-$19.79 per hour | Dec 29 |
 | UnitedHealth Group | [HHA](https://carejobs.now/jobs/unitedhealth-group/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwich, CT | $13.00 to $20.00 per hour | Dec 28 |
-| Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | West Hartford, CT |  | Dec 20 |
+| Home Helpers Home Care (Enfield, CT) | [Home Health Aide Live In](https://carejobs.now/jobs/home-helpers-home-care-enfield-ct/home-health-aide-live-in?utm_source=github&utm_medium=caregiver-jobs-list) | Somers, CT | $210/day | Dec 23 |
 | Hartford HealthCare | [Home Care Aide - CNA](https://carejobs.now/jobs/hartford-healthcare/home-care-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | East Hartford and Southington, CT |  | Dec 18 |
 | Hartford HealthCare | [Hospice Aide / Mansfield Hospice Gen](https://carejobs.now/jobs/hartford-healthcare/hospice-aide-mansfield-hospice-gen?utm_source=github&utm_medium=caregiver-jobs-list) | East Hartford, CT |  | Dec 14 |
 | Synergy HomeCare (Fairfield, CT) | [Home Health Aide or Certified Nursing Assistant](https://carejobs.now/jobs/synergy-homecare-fairfield-ct/home-health-aide-or-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Trumbull, CT | $18-$21/hr | Dec 14 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Milford, CT |  | Dec 13 |
 | Hartford HealthCare | [Hospice Aide / Hartford Hospice Gen](https://carejobs.now/jobs/hartford-healthcare/hospice-aide-hartford-hospice-gen?utm_source=github&utm_medium=caregiver-jobs-list) | East Hartford, CT |  | Dec 10 |
 | ComForCare | [Home Health Aide for the elderly](https://carejobs.now/jobs/comforcare/home-health-aide-for-the-elderly?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT | $18-$20/hr | Dec 8 |
 | Yale New Haven Health | [Home Health Aide](https://carejobs.now/jobs/yale-new-haven-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waterford, CT | $17-$23.24/hr | Dec 7 |
@@ -108,18 +109,19 @@ Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**179 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.97 and $20.39, with $20.39 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
+**163 open in Connecticut. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.32 and $20.39, with $20.39 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/connecticut?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Dungarvin | [Direct support professional (DSP)/ Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wethersfield, Waterbury and 2 more, CT |  | Dec 30 |
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Tolland, Putnam and 4 more, CT |  | Dec 30 |
+| Oak Hill | [Direct Support Professional - Overnight Shift](https://carejobs.now/jobs/oak-hill/direct-support-professional-overnight-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Coventry and Burlington, CT | $20.39/hour | Dec 30 |
 | Oak Hill | [Direct Support Professional -Full -Time - Day Shift](https://carejobs.now/jobs/oak-hill/direct-support-professional-full-time-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Enfield, Bloomfield and 5 more, CT | $20.39/hour | Dec 29 |
 | Oak Hill | [Direct Support Professional- Substitute](https://carejobs.now/jobs/oak-hill/direct-support-professional-substitute?utm_source=github&utm_medium=caregiver-jobs-list) | Andover and Middlebury, CT | $20.39/hour | Dec 29 |
-| Oak Hill | [Direct Support Professional - Substitute - 1455](https://carejobs.now/jobs/oak-hill/direct-support-professional-substitute-1455?utm_source=github&utm_medium=caregiver-jobs-list) | Glastonbury, CT | $20.39/hour | Dec 29 |
 | Keystone Human Services | [Intellectual Disability - Advanced Direct Support Professional](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-advanced-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Guilford and Waterford, CT | $22-$27.25/hr | Dec 29 |
-| Keystone Human Services | [Intellectual Disability - Direct Support Professional](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Southbury, Canton and 15 more, CT | $14-$20.75/hr | Dec 29 |
+| Keystone Human Services | [Intellectual Disability - Direct Support Professional](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Watertown, East Hartford and 15 more, CT | $14-$20.75/hr | Dec 29 |
 | Keystone Human Services | [Intellectual Disability - Direct Support Professional - Home Supports](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-direct-support-professional-home-supports?utm_source=github&utm_medium=caregiver-jobs-list) | Rocky Hill, Waterbury and 8 more, CT | $20.50 per hour | Dec 29 |
 | Supported Living Group | [Direct Support Professionals- Overnight - Killingly, CT](https://carejobs.now/jobs/supported-living-group/direct-support-professionals-overnight-killingly-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Killingly, CT | $17.5-$18/hr | Dec 29 |
-| Dungarvin | [Direct Support Professional (DSP) / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wethersfield, Waterbury and 2 more, CT |  | Dec 28 |
 | Marrakech | [Direct Care Workers Needed! 1st, 2nd, & 3rd Shifts!](https://carejobs.now/jobs/marrakech/direct-care-workers-needed-1st-2nd-3rd-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Wolcott, East Haven and 14 more, CT | $19.28 per hour | Dec 26 |
 | Gilead Community Services | [GILEAD - Residential Support Worker](https://carejobs.now/jobs/gilead-community-services/gilead-residential-support-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown and Clinton, CT | $18.89 per hour | Dec 23 |
 | Supported Living Group | [Direct Support Professionals - Colchester, CT](https://carejobs.now/jobs/supported-living-group/direct-support-professionals-colchester-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Colchester, CT | $17.5-$19/hr | Dec 23 |
@@ -128,18 +130,15 @@ Jump to: [Caregivers](#caregivers) (256), [Home health aides](#home-health-aides
 | Supported Living Group | [Direct Support Professionals - Ashford, CT](https://carejobs.now/jobs/supported-living-group/direct-support-professionals-ashford-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Ashford, CT | $17.5-$18/hr | Dec 21 |
 | Benhaven | [DSP Benhaven Residential: Hamden - Hamden, CT](https://carejobs.now/jobs/benhaven/dsp-benhaven-residential-hamden-hamden-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Hamden, CT | $19.83-$20.86/hr | Dec 18 |
 | Mosaic | [Direct Support Associate](https://carejobs.now/jobs/mosaic/direct-support-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Oakdale, West Hartford and 7 more, CT |  | Dec 16 |
-| Bristol Adult Resource Center | [Direct Support Professional - Residential Group Home - Part Time Weekday Mornings](https://carejobs.now/jobs/bristol-adult-resource-center/direct-support-professional-residential-group-home-part-time-weekday-mornings?utm_source=github&utm_medium=caregiver-jobs-list) | Bristol, CT | $20.45-$20.95/hr | Dec 15 |
 | Marrakech | [Direct Support Professional (DSP) – Entry-Level Human Services](https://carejobs.now/jobs/marrakech/direct-support-professional-dsp-entry-level-human-services?utm_source=github&utm_medium=caregiver-jobs-list) | Wolcott, East Haven and 14 more, CT | $19.28 per hour | Dec 15 |
 | Marrakech | [Direct Support Professional (DSP) – Human Services](https://carejobs.now/jobs/marrakech/direct-support-professional-dsp-human-services?utm_source=github&utm_medium=caregiver-jobs-list) | New Haven, West Haven and 12 more, CT | $19.28 per hour | Dec 15 |
-| Lumibility | [Direct Support Professional](https://carejobs.now/jobs/lumibility/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Wallingford and Branford, CT | $19.50/hour | Dec 4 |
 | Mosaic | [Direct Support Associate (Medication Certification REQUIRED)](https://carejobs.now/jobs/mosaic/direct-support-associate-medication-certification-required?utm_source=github&utm_medium=caregiver-jobs-list) | Bristol, CT |  | Dec 4 |
 | Mosaic | [Direct Support Associate (Part Time)](https://carejobs.now/jobs/mosaic/direct-support-associate-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | New Haven, Weathersfield and 4 more, CT |  | Dec 4 |
-| Bristol Adult Resource Center | [Direct Support Professional - Residential Group Home - Part Time Second Shift - 27 Hours](https://carejobs.now/jobs/bristol-adult-resource-center/direct-support-professional-residential-group-home-part-time-second-shift-27-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Bristol, CT | $20.45-$20.95/hr | Dec 3 |
 | Devereux Advanced Behavioral Health | [Direct Support Professional Step Program](https://carejobs.now/jobs/devereux-advanced-behavioral-health/direct-support-professional-step-program?utm_source=github&utm_medium=caregiver-jobs-list) | Washington, CT | $21.5-$23/hr | Dec 2 |
 | Hartford HealthCare | [Residential Support Worker](https://carejobs.now/jobs/hartford-healthcare/residential-support-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Meriden, CT |  | Nov 25 |
-| Bristol Adult Resource Center | [Direct Support Professional - RISE Day Program - Mon-Fri 9:00am-3:00pm - 30 hours](https://carejobs.now/jobs/bristol-adult-resource-center/direct-support-professional-rise-day-program-mon-fri-9-00am-3-00pm-30-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Bristol, CT | $19.72-$20.22/hr | Nov 20 |
 | Gilead Community Services | [Direct Support Professional, Part Time](https://carejobs.now/jobs/gilead-community-services/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Orange, CT | $20.39/hour | Nov 18 |
 | The Children's Center of Hamden | [Direct Care Worker - Extended Day Treatment Program](https://carejobs.now/jobs/the-childrens-center-of-hamden/direct-care-worker-extended-day-treatment-program?utm_source=github&utm_medium=caregiver-jobs-list) | Hamden, CT | $16.65-$19.77/hr | Nov 13 |
+| Lumibility | [Direct Support Professional](https://carejobs.now/jobs/lumibility/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Branford and Wallingford, CT | $19.50/hour | Nov 11 |
 | Golden Years Homemakers & Companions | [Autism Support Professional/ Direct Support professional](https://carejobs.now/jobs/golden-years-homemakers-and-companions/autism-support-professional-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Bristol, CT |  | Nov 11 |
 | AW Holdings | [Developmental Therapist (DT, DTA, DSP)](https://carejobs.now/jobs/aw-holdings/developmental-therapist-dt-dta-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT | $48000-$65000/yr | Oct 28 |
 | Benchmark Human Services-CT | [Developmental Therapist (DT, DTA, DSP)](https://carejobs.now/jobs/benchmark-human-services-ct/developmental-therapist-dt-dta-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT | $48000-$65000/yr | Oct 28 |

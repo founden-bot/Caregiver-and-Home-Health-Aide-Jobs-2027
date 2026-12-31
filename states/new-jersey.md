@@ -1,36 +1,34 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in New Jersey (2027)"
-description: "1,318 open caregiver and home health aide jobs in New Jersey, at Gardenview Home Care, Sunrise Senior Living, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "1,324 open caregiver and home health aide jobs in New Jersey, at ComForCare, Gardenview Home Care, Sunrise Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in New Jersey (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cherry Hill Township](../cities/cherry-hill-township-nj.md) (5), [Randolph Township](../cities/randolph-township-nj.md) (5)
+By city: [Cherry Hill Township](../cities/cherry-hill-township-nj.md) (6), [Brick Township](../cities/brick-township-nj.md) (5), [Randolph Township](../cities/randolph-township-nj.md) (5)
 
-Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides) (678), [Direct support professionals](#direct-support-professionals) (363)
+Jump to: [Caregivers](#caregivers) (278), [Home health aides](#home-health-aides) (683), [Direct support professionals](#direct-support-professionals) (363)
 
 ## Caregivers
 
-**277 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.00, with $19.50 in the middle. The 55 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
+**278 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.00, with $19.50 in the middle. The 53 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | East Brunswick Township, West Orange Township and 14 more, NJ |  | Dec 29 |
-| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Wayne Township, Fairfield Township and 1 more, NJ |  | Dec 29 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | East Brunswick Township, West Orange Township and 14 more, NJ |  | Dec 30 |
+| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Wayne Township, Fairfield Township and 1 more, NJ |  | Dec 30 |
 | Sunrise Senior Living | [Full-time Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/full-time-caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township and Franklin Lakes, NJ |  | Dec 4 |
 | Sunrise Senior Living | [Part-time Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/part-time-caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, Franklin Lakes and 3 more, NJ |  | Dec 4 |
 | Sunrise Senior Living | [Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, Morris Plains and 1 more, NJ |  | Dec 3 |
 | Sunrise Senior Living | [Overnight Caregiver (Fridays) - CHHA or CNA Required](https://carejobs.now/jobs/sunrise-senior-living/overnight-caregiver-fridays-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, NJ |  | Oct 15 |
 | Monarch Communities | [Caregiver (HHA/CNA)- Part Time & Per Diem](https://carejobs.now/jobs/monarch-communities/caregiver-hha-cna-part-time-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Watchung, NJ | $20-$23/hr | Dec 21 |
-| Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jamesburg, Toms River Township and 4 more, NJ |  | Dec 8 |
-| Monarch Communities | [Caregiver (HHA/CNA)- All Shifts Part Time & Per Diem](https://carejobs.now/jobs/monarch-communities/caregiver-hha-cna-all-shifts-part-time-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Mahwah Township, NJ | $20.31 - $21.31/hour | Dec 2 |
-| Eminence Home Care | [Live In Certified Home Health Aide](https://carejobs.now/jobs/eminence-home-care/live-in-certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Blairstown Township, NJ |  | Nov 30 |
+| Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jamesburg, Toms River Township and 3 more, NJ |  | Dec 8 |
 | Amada Senior Care Westfield Morristown | [Driving Live-In Certified Home Health Aide (CHHA / HHA) Needed](https://carejobs.now/jobs/amada-senior-care-westfield-morristown/driving-live-in-certified-home-health-aide-chha-hha-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington and Monroe Township, NJ | $180-$200/day | Nov 11 |
 | Gardenview Home Care | [Certified Caregiver](https://carejobs.now/jobs/gardenview-home-care/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Delran Township and Bordentown, NJ |  | Oct 29 |
 | Senior Helpers Burlington | [Caregiver - HHA](https://carejobs.now/jobs/senior-helpers-burlington/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington, NJ | $19/hr | Sep 10 |
@@ -39,22 +37,25 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Senior Helpers | [Caregiver - HHA](https://carejobs.now/jobs/senior-helpers/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington and Madison, NJ |  | Sep 10 |
 | Senior Helpers | [Companion Caregiver](https://carejobs.now/jobs/senior-helpers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Florence Township and Manalapan Township, NJ |  | Sep 3 |
 | BAYADA Home Health Care | [Homemaker-Home Health Aide (HHA)](https://carejobs.now/jobs/bayada/homemaker-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sussex and Hackettstown, NJ |  | Apr 9, 2024 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brick Township, Plainsboro Township and 4 more, NJ |  | Dec 30 |
+| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Barnegat Township and Marlboro Township, NJ |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Laurel Township, Willingboro Township and 23 more, NJ |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | South Plainfield, NJ |  | Dec 30 |
+| Endurance Holistic Care | [Caregiver](https://carejobs.now/jobs/endurance-holistic-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chester, Cherry Hill Township and 1 more, NJ | $18-$25/hr | Dec 30 |
+| SYNERGY HomeCare (Bloomfield, NJ) | [On Call Caregiver](https://carejobs.now/jobs/synergy-homecare-bloomfield-nj/on-call-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clifton, NJ |  | Dec 30 |
+| United Methodist Communities | [Live-In Home Health Aide CHHA](https://carejobs.now/jobs/united-methodist-communities/live-in-home-health-aide-chha?utm_source=github&utm_medium=caregiver-jobs-list) | Collingswood, NJ | $241-$257/day | Dec 30 |
 | LCS (Life Care Services) | [Caregiver](https://carejobs.now/jobs/lcs-life-care-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Florham Park, NJ |  | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Totowa and Madison, NJ |  | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brick Township, Plainsboro Township and 4 more, NJ |  | Dec 29 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lawrence Township, Gibbsboro and 23 more, NJ |  | Dec 29 |
-| Elara Caring | [Lead Caregiver Certified Home Health Aide CHHA](https://carejobs.now/jobs/elara-caring/lead-caregiver-certified-home-health-aide-chha?utm_source=github&utm_medium=caregiver-jobs-list) | South Orange, Cherry Hill Township and 1 more, NJ |  | Dec 29 |
+| Elara Caring | [Lead Caregiver Certified Home Health Aide CHHA](https://carejobs.now/jobs/elara-caring/lead-caregiver-certified-home-health-aide-chha?utm_source=github&utm_medium=caregiver-jobs-list) | South Orange, Cherry Hill Township and 1 more, NJ | $20/hr | Dec 29 |
 | Monarch Communities | [Care Manager (Full-Time and Per-Diem)](https://carejobs.now/jobs/monarch-communities/care-manager-full-time-and-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Princeton, NJ | $21-$22.50/hr | Dec 28 |
-| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Barnegat Township and Marlboro Township, NJ |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hackensack and Flemington, NJ |  | Dec 28 |
 | SYNERGY HomeCare (Matawan, NJ) | [Babysitter Caregiver](https://carejobs.now/jobs/synergy-homecare-matawan-nj/babysitter-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge Township, NJ | $19-$23/hr | Dec 28 |
 | Maya Home Care | [Male caregiver needed $20.00 Hr Friday - Sunday 12hr shift 9am-9pm](https://carejobs.now/jobs/maya-home-care/male-caregiver-needed-20-00-hr-friday-sunday-12hr-shift-9am-9pm?utm_source=github&utm_medium=caregiver-jobs-list) | Edison Township, NJ |  | Dec 26 |
 | Griswold Home Care | [Immediate Hiring! Caregivers, CHHAs & CNAs Needed](https://carejobs.now/jobs/griswold-home-care/immediate-hiring-caregivers-chhas-cnas-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Pine Hill and Cherry Hill Township, NJ | $19-$26/hr | Dec 24 |
-| Monarch Communities | [Care Manager Per-Diem](https://carejobs.now/jobs/monarch-communities/care-manager-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Colts Neck Township, NJ | $21.00 per hour | Dec 23 |
 | Monarch Communities | [Caregiver 7am-3pm & 3pm-11pm FULLTIME](https://carejobs.now/jobs/monarch-communities/caregiver-7am-3pm-3pm-11pm-fulltime?utm_source=github&utm_medium=caregiver-jobs-list) | Jackson Township, NJ | $24/hour | Dec 23 |
 | Haddon Home Care | [Companion Aides - Medford, NJ](https://carejobs.now/jobs/haddon-home-care/companion-aides-medford-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Medford Township, NJ | $18.5-$27.5/hr | Dec 23 |
 | Griswold Home Care | [Caregiver/CHHA/CNA IMMEDIATE Openings](https://carejobs.now/jobs/griswold-home-care/caregiver-chha-cna-immediate-openings?utm_source=github&utm_medium=caregiver-jobs-list) | Keansburg, NJ | $22.00 - $26.00 per hour | Dec 23 |
 | Right at Home Denville | [Caregiver CHHA Home Care Opportunities in Denville NJ](https://carejobs.now/jobs/right-at-home-denville/caregiver-chha-home-care-opportunities-in-denville-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Denville Township, NJ | $18-$20/hr | Dec 23 |
+| Monarch Communities | [Part Time Caregiver](https://carejobs.now/jobs/monarch-communities/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Haddonfield, NJ | $21/hour | Dec 22 |
 | ameriCARE Cherry Hill | [Caregiver](https://carejobs.now/jobs/americare-cherry-hill/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cherry Hill Township, NJ | $20-$23.5/hr | Dec 22 |
 | Artis Senior Living of Eatontown | [Caregiver (CHHA/CNA) - Full-Time](https://carejobs.now/jobs/artis-senior-living-of-eatontown/caregiver-chha-cna-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Eatontown, NJ | $20/hr | Dec 22 |
 | Senior Helpers | [Caregiver/CNA](https://carejobs.now/jobs/senior-helpers/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Bordentown, NJ |  | Dec 18 |
@@ -73,13 +74,10 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | ComForCare | [Caregiver/CHHA](https://carejobs.now/jobs/comforcare/caregiver-chha?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln Park and Dover, NJ | $18-$20/hr | Dec 9 |
 | United Methodist Communities | [Homemaker](https://carejobs.now/jobs/united-methodist-communities/homemaker?utm_source=github&utm_medium=caregiver-jobs-list) | Collingswood, NJ | $16.24-$17.55/hr | Dec 9 |
 | Actual Homecare | [Urgently Hiring Certified Caregiver for Paramus, NJ](https://carejobs.now/jobs/actual-homecare/urgently-hiring-certified-caregiver-for-paramus-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Paramus, NJ | $22-$24/hr | Dec 7 |
-| Brightview Senior Living | [Caregiver (CNA or CHHA) Memory Care](https://carejobs.now/jobs/brightview-senior-living/caregiver-cna-or-chha-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbury, Marlton and 2 more, NJ | $21.25-$25.25/hr | Dec 4 |
-| WelbeHealth | [Bilingual Caregiver (English / Spanish)](https://carejobs.now/jobs/welbehealth/bilingual-caregiver-english-spanish?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, NJ | $22-$25 per hour | Dec 4 |
-| Preferred Care at Home | [Immediate Openings for Caregivers](https://carejobs.now/jobs/preferred-care-at-home/immediate-openings-for-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Millburn Township, NJ |  | Dec 4 |
 
 ## Home health aides
 
-**678 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.70 and $20.50, with $19.50 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
+**683 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.75 and $20.50, with $19.50 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -87,7 +85,7 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | BrightSpring Health Services | [Home Health Aide - $3k Sign On](https://carejobs.now/jobs/brightspring-health-services/home-health-aide-3k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list) | Bayonne, NJ | $20.00 - $22.00 / Hour | Oct 19 |
 | Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Emerson, Wayne Township and 4 more, NJ |  | Dec 29 |
 | Hunterdon Health Care System | [Home Health Aide Certified](https://carejobs.now/jobs/hunterdon-health-care-system/home-health-aide-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Flemington, NJ | $20.50-$25.63/hr | Dec 22 |
-| BAYADA Home Health Care | [Home Health Aide](https://carejobs.now/jobs/bayada/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Laurel Township, NJ |  | Dec 21 |
+| BAYADA Home Health Care | [Home health aide](https://carejobs.now/jobs/bayada/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Livingston Township and Mount Laurel Township, NJ |  | Dec 21 |
 | BAYADA Home Health Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/bayada/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Laurel Township, Medford Township and 2 more, NJ |  | Dec 17 |
 | Preferred Care at Home | [Home Health Aide (HHA)](https://carejobs.now/jobs/preferred-care-at-home/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Hillsborough Township and Millburn Township, NJ |  | Dec 14 |
 | ComForCare | [Home Health Aide](https://carejobs.now/jobs/comforcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield Township and Jersey City, NJ |  | Dec 11 |
@@ -100,7 +98,7 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Suncrest Health Services | [Weekend Certified Nursing Assistant /Home Health Aide](https://carejobs.now/jobs/suncrest-health-services/weekend-certified-nursing-assistant-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Parsippany, NJ | $20-24 per hour | Dec 4 |
 | Gardenview Home Care | [Home Health Aide Needed](https://carejobs.now/jobs/gardenview-home-care/home-health-aide-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Jersey City, Plainsboro Township and 2 more, NJ | $17.5-$19/hr | Dec 3 |
 | Maya Home Care | [Home Health Aide](https://carejobs.now/jobs/maya-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bergenfield, NJ | $25/hr | Oct 29 |
-| Gardenview Home Care | [Home Health Aide](https://carejobs.now/jobs/gardenview-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Ocean Township, Hamilton Township and 8 more, NJ |  | Oct 29 |
+| Gardenview Home Care | [Home Health Aide](https://carejobs.now/jobs/gardenview-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waretown, Ocean Township and 8 more, NJ |  | Oct 29 |
 | Gardenview Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/gardenview-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Penns Grove, NJ |  | Oct 29 |
 | Gardenview Home Care | [Home Health Aide Wildwood](https://carejobs.now/jobs/gardenview-home-care/home-health-aide-wildwood?utm_source=github&utm_medium=caregiver-jobs-list) | West Wildwood, NJ |  | Oct 29 |
 | ComForCare | [Part Time Home Health Aide](https://carejobs.now/jobs/comforcare/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Somerset, NJ | $19-$20/hr | Oct 26 |
@@ -110,6 +108,10 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | WelbeHealth | [Home Health Aide](https://carejobs.now/jobs/welbehealth/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, NJ | $22-$25 per hour | Dec 23 |
 | Comfort Keepers | [Home Health Aide/Caregiver needed Parlin, Perth Amboy](https://carejobs.now/jobs/comfort-keepers/home-health-aide-caregiver-needed-parlin-perth-amboy?utm_source=github&utm_medium=caregiver-jobs-list) | Perth Amboy, NJ |  | Nov 12 |
 | ComForCare | [Home Health Aide Caregiver - LIVE IN](https://carejobs.now/jobs/comforcare/home-health-aide-caregiver-live-in?utm_source=github&utm_medium=caregiver-jobs-list) | Harrington Park, NJ | $18/hr | Sep 9 |
+| Discovery Senior Living | [Home Health Aide-HHA (Senior Living) - Ocean Grove, NJ](https://carejobs.now/jobs/discovery-senior-living/home-health-aide-hha-senior-living-ocean-grove-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Ocean Grove, NJ | $18-$21/hr | Dec 30 |
+| Amada Senior Care Westfield Morristown | [Hourly (CHHA / HHA) Certified Home Health Aides Needed (M-F overnights)](https://carejobs.now/jobs/amada-senior-care-westfield-morristown/hourly-chha-hha-certified-home-health-aides-needed-m-f-overnights?utm_source=github&utm_medium=caregiver-jobs-list) | Flemington, NJ | $19-$20/hr | Dec 30 |
+| Marquis Health Consulting Services | [Certified Home Health Aide](https://carejobs.now/jobs/marquis-health-consulting-services/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Moorestown Township, NJ | $16-$23/hr | Dec 30 |
+| Right at Home Hillsborough | [Hiring Certified Home Health Aides (HHAs). Apply Today!](https://carejobs.now/jobs/right-at-home-hillsborough/hiring-certified-home-health-aides-hhas-apply-today?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgewater Township, NJ | $20-$22/hr | Dec 30 |
 | Haddon Home Care | [Certified Home Health Aide (CHHA) / Flexible 1-Hour Shifts - Haddon Township, NJ](https://carejobs.now/jobs/haddon-home-care/certified-home-health-aide-chha-flexible-1-hour-shifts-haddon-township-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Haddon Township, NJ | $22-$37/hr | Dec 29 |
 | Haddon Home Care | [Certified Home Health Aide (CHHA) / Flexible 1-Hour Shifts - Willingboro, NJ](https://carejobs.now/jobs/haddon-home-care/certified-home-health-aide-chha-flexible-1-hour-shifts-willingboro-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Willingboro Township, NJ | $22-$37/hr | Dec 29 |
 | Haddon Home Care | [Certified Home Health Aide (CHHA) / Flexible 1-Hour Shifts - Sicklerville, NJ](https://carejobs.now/jobs/haddon-home-care/certified-home-health-aide-chha-flexible-1-hour-shifts-sicklerville-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Sicklerville, NJ | $22-$37/hr | Dec 29 |
@@ -124,8 +126,8 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Griswold Home Care | [Home Health Aide- Mornings](https://carejobs.now/jobs/griswold-home-care/home-health-aide-mornings?utm_source=github&utm_medium=caregiver-jobs-list) | Cape May, NJ | $18.25-$25.25/hr | Dec 24 |
 | Griswold Home Care for Cape May & Atlantic Counties | [Home Health Aide- Mornings & Days](https://carejobs.now/jobs/griswold-home-care-for-cape-may-and-atlantic-counties/home-health-aide-mornings-days?utm_source=github&utm_medium=caregiver-jobs-list) | Ventnor City, NJ | $18.25-$25.25/hr | Dec 24 |
 | Griswold Home Care | [Home Health Aide- Mornings & Days](https://carejobs.now/jobs/griswold-home-care/home-health-aide-mornings-days?utm_source=github&utm_medium=caregiver-jobs-list) | Ventnor City, NJ | $18.25-$25.25/hr | Dec 24 |
+| Trustaff | [Home Health Aide](https://carejobs.now/jobs/trustaff/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Teaneck Township, NJ | $1,185/week | Dec 24 |
 | Right at Home Hillsborough | [Reliable Certified Home Health Aides to Start ASAP! Driver Preferred/Reliable Transportation!](https://carejobs.now/jobs/right-at-home-hillsborough/reliable-certified-home-health-aides-to-start-asap-driver-preferred-reliable?utm_source=github&utm_medium=caregiver-jobs-list) | Somerville, NJ | $20-$22/hr | Dec 24 |
-| Right at Home Hillsborough | [Seeking Highly Experienced Certified HHA-Must Have Strong Caregiving Skills](https://carejobs.now/jobs/right-at-home-hillsborough/seeking-highly-experienced-certified-hha-must-have-strong-caregiving-skills?utm_source=github&utm_medium=caregiver-jobs-list) | Hillsborough Township, NJ | $20-$23/hr | Dec 24 |
 | Right at Home Ocean County | [HHA – Be the Reason a Senior Smiles Today! (Flexible Day & Afternoon Shifts)](https://carejobs.now/jobs/right-at-home-ocean-county/hha-be-the-reason-a-senior-smiles-today-flexible-day-afternoon-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Jackson Township, NJ | $19-$24/hr | Dec 24 |
 | Right at Home Ocean County | [Home Health Aide (HHA) – Days, Evenings or Weekends? Pick What Fits YOUR Life (Barnegat)](https://carejobs.now/jobs/right-at-home-ocean-county/home-health-aide-hha-days-evenings-or-weekends-pick-what-fits-your-life-barnegat?utm_source=github&utm_medium=caregiver-jobs-list) | Barnegat Township, NJ | $19-$24/hr | Dec 24 |
 | Seniornest | [Home Health Aide (CHHA) / CNA – Live-in & Hourly – Immediate Hire](https://carejobs.now/jobs/seniornest/home-health-aide-chha-cna-live-in-hourly-immediate-hire?utm_source=github&utm_medium=caregiver-jobs-list) | Bloomingdale, NJ | $21-$23/hr | Dec 22 |
@@ -141,20 +143,21 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Trinity Health | [Home Health Aide](https://carejobs.now/jobs/trinity-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Pennsauken Township and LIFE at Lourdes, NJ |  | Dec 18 |
 | Allegro Senior Living | [CNA / CHHA / Caregiver – Assisted Living & Memory Care / Harrington Park, NJ](https://carejobs.now/jobs/allegro-senior-living/cna-chha-caregiver-assisted-living-memory-care-harrington-park-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Harrington Park, Dumont and 4 more, NJ | $20-$21/hr | Dec 17 |
 | Capital Health | [Certified Home Health Aide Per Diem-Assisted Living Program-Trenton](https://carejobs.now/jobs/capital-health/certified-home-health-aide-per-diem-assisted-living-program-trenton?utm_source=github&utm_medium=caregiver-jobs-list) | Trenton, NJ | $17.50 - $21.47/hour | Dec 17 |
-| Capital Health | [Certified Home Health Aide PT-Assisted Living Program-Trenton](https://carejobs.now/jobs/capital-health/certified-home-health-aide-pt-assisted-living-program-trenton?utm_source=github&utm_medium=caregiver-jobs-list) | Trenton, NJ | $17.50 - $21.47/hour | Dec 17 |
-| Gardenview Home Care | [Certified Home Health Aide Needed in Burlington!](https://carejobs.now/jobs/gardenview-home-care/certified-home-health-aide-needed-in-burlington?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington, NJ | $17.5-$19/hr | Dec 17 |
-| Gardenview Home Care | [Certified Home Health Aide Needed in Monmouth!](https://carejobs.now/jobs/gardenview-home-care/certified-home-health-aide-needed-in-monmouth?utm_source=github&utm_medium=caregiver-jobs-list) | Ocean County, NJ | $17.5-$19/hr | Dec 17 |
-| Right at Home Hillsborough | [Looking for a Reliable and Caring Certified Home Health Aide For A Male Client in Clinton, NJ](https://carejobs.now/jobs/right-at-home-hillsborough/looking-for-a-reliable-and-caring-certified-home-health-aide-for-a-male-client-in-clinton?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton, NJ | $24-$25/hr | Dec 17 |
 
 ## Direct support professionals
 
-**363 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.50, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
+**363 open in New Jersey. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.50, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cinnaminson Township, Alloway Township and 8 more, NJ |  | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cherry Hill Township, Mays Landing and 23 more, NJ |  | Dec 29 |
-| Sevita | [Life Skills Trainer](https://carejobs.now/jobs/sevita/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) | Medford Township, Medford Lakes and 1 more, NJ |  | Dec 29 |
+| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cinnaminson Township, Alloway Township and 8 more, NJ |  | Dec 31 |
+| Merakey | [Direct Support Professional - PRN](https://carejobs.now/jobs/merakey/direct-support-professional-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Marlton, NJ |  | Dec 31 |
+| Dungarvin | [Direct support professional (DSP)/ Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Piscataway Township, Howell Township and 3 more, NJ |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cherry Hill Township, Mays Landing and 23 more, NJ |  | Dec 30 |
+| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Scotch Plains Township, Westfield and 18 more, NJ |  | Dec 30 |
+| The Arc of Ocean County | [Direct Support Professional: Part Time - Various Shifts Available](https://carejobs.now/jobs/the-arc-of-ocean-county/direct-support-professional-part-time-various-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | Brick Township, NJ | $20.70-$24.70 per hour | Dec 30 |
+| The Arc of Ocean County | [Full Time Direct Support Professional: Overnight (11pm-9am)](https://carejobs.now/jobs/the-arc-of-ocean-county/full-time-direct-support-professional-overnight-11pm-9am?utm_source=github&utm_medium=caregiver-jobs-list) | Toms River Township, NJ | $20.70 per hour | Dec 30 |
+| Sevita | [Life Skills Trainer](https://carejobs.now/jobs/sevita/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) | Medford Township and Medford Lakes, NJ |  | Dec 29 |
 | Alay Home Care | [Direct Support Professional (DSP) Spanish](https://carejobs.now/jobs/alay-home-care/direct-support-professional-dsp-spanish?utm_source=github&utm_medium=caregiver-jobs-list) | Bayonne, NJ | $21.4-$30/hr | Dec 29 |
 | Community Options | [Direct Support Professional (DSP)](https://carejobs.now/jobs/community-options/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Livingston Township and Moorestown Township, NJ | $12.50-$18/hr | Dec 29 |
 | Keystone Human Services | [Intellectual Disability - Direct Support Professional](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Linden, Bound Brook and 1 more, NJ | $14-$20.75/hr | Dec 29 |
@@ -162,16 +165,12 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Kindly Direct Care | [Direct Support Professional DSP - 2051260](https://carejobs.now/jobs/kindly-direct-care/direct-support-professional-dsp-2051260?utm_source=github&utm_medium=caregiver-jobs-list) | Somerville, Bridgewater Township and 1 more, NJ | $18-$21/hr | Dec 29 |
 | Kindly Direct Care | [DSP for Adult with Developmental Disabilities - 2051298](https://carejobs.now/jobs/kindly-direct-care/dsp-for-adult-with-developmental-disabilities-2051298?utm_source=github&utm_medium=caregiver-jobs-list) | Berlin, Cherry Hill Township and 1 more, NJ | $18-$21/hr | Dec 29 |
 | The Arc of Ocean County | [3pm-11pm Direct Support Professional - Brick, NJ](https://carejobs.now/jobs/the-arc-of-ocean-county/3pm-11pm-direct-support-professional-brick-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Brick Township, NJ |  | Dec 29 |
-| The Arc of Ocean County | [Direct Support Professional (7am-3pm) - Experience Required](https://carejobs.now/jobs/the-arc-of-ocean-county/direct-support-professional-7am-3pm-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | Toms River Township, NJ | $20.70 per hour | Dec 29 |
-| Dungarvin | [Direct Support Professional (DSP) / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Piscataway Township, Howell Township and 3 more, NJ |  | Dec 28 |
 | Community Access Unlimited | [Direct Support Professional (DSP), Float – Full-Time](https://carejobs.now/jobs/community-access-unlimited/direct-support-professional-dsp-float-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | New Jersey | $21.57 per hour | Dec 28 |
-| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Scotch Plains Township, Westfield and 18 more, NJ |  | Dec 28 |
 | Ameriwell Care | [Direct Support Professional (DSP) – Middletown, NJ](https://carejobs.now/jobs/ameriwell-care/direct-support-professional-dsp-middletown-nj?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown Township, NJ | $23-$25/hr | Dec 27 |
 | Community Access Unlimited | [Direct Support Professional (DSP) – Full-Time](https://carejobs.now/jobs/community-access-unlimited/direct-support-professional-dsp-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | New Jersey | $21.57 per hour | Dec 26 |
 | Alay Home Care | [Direct Support Professional](https://carejobs.now/jobs/alay-home-care/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Ringwood, Livingston Township and 5 more, NJ | $21.4-$30/hr | Dec 24 |
-| AW Holdings | [Direct Support Professional, DSP](https://carejobs.now/jobs/aw-holdings/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Swedesboro and Vineland, NJ | $15-$25/hr | Dec 23 |
 | Alay Home Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/alay-home-care/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Morris County, Paramus and 3 more, NJ | $21.4-$30/hr | Dec 22 |
-| Merakey | [Direct Support Professional - PRN](https://carejobs.now/jobs/merakey/direct-support-professional-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Marlton, NJ |  | Dec 19 |
+| Royal Community Support | [Direct Support Professionals](https://carejobs.now/jobs/royal-community-support/direct-support-professionals?utm_source=github&utm_medium=caregiver-jobs-list) | N/a, Tenafly and 12 more, NJ | $24-$37/hr | Dec 18 |
 | Devereux Advanced Behavioral Health | [Direct Support Professional](https://carejobs.now/jobs/devereux-advanced-behavioral-health/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Egg Harbor Township, Mount Royal and 23 more, NJ |  | Dec 17 |
 | Bancroft | [Direct Support Professional (1st shift full time)](https://carejobs.now/jobs/bancroft/direct-support-professional-1st-shift-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Woodstown, Swedesboro and 2 more, NJ | $19.61-$23.47/hr | Dec 16 |
 | Bancroft | [Direct Support Professional (2nd shift full time)](https://carejobs.now/jobs/bancroft/direct-support-professional-2nd-shift-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Pilesgrove Township, Monroeville and 7 more, NJ | $19.06-$20/hr | Dec 16 |
@@ -191,5 +190,4 @@ Jump to: [Caregivers](#caregivers) (277), [Home health aides](#home-health-aides
 | Ameriwell Care | [Direct Support Professional (DSP) – Consistent Daytime Hours + 401(k)](https://carejobs.now/jobs/ameriwell-care/direct-support-professional-dsp-consistent-daytime-hours-401-k?utm_source=github&utm_medium=caregiver-jobs-list) | Boonton, NJ | $22-$25/hr | Nov 21 |
 | ASG Home Care | [Overnight DSP](https://carejobs.now/jobs/asg-home-care/overnight-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Buena, NJ | $18-$24/hr | Nov 19 |
 | Guided Steps | [DSP](https://carejobs.now/jobs/guided-steps/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Atlantic County, Edison Township and 1 more, NJ | $20-$26/hr | Nov 18 |
-| The Arc of Ocean County | [Overnight Direct Support Professional (DSP) - Awake Group Home Staff / 11 - 9](https://carejobs.now/jobs/the-arc-of-ocean-county/overnight-direct-support-professional-dsp-awake-group-home-staff-11-9?utm_source=github&utm_medium=caregiver-jobs-list) | Toms River Township, NJ | up to $24.70 per hour | Nov 18 |
 

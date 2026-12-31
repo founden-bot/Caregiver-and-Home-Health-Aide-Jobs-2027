@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Brightview Senior Livi
 
 # Brightview Senior Living: caregiver and home health aide jobs (2027)
 
-**8 open caregiver and home health aide jobs at Brightview Senior Living on this list. Updated Dec 30, 2026.** [Brightview Senior Living on CareJobs.Now](https://carejobs.now/employers/brightview-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**7 open caregiver and home health aide jobs at Brightview Senior Living on this list. Updated Dec 31, 2026.** [Brightview Senior Living on CareJobs.Now](https://carejobs.now/employers/brightview-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -20,4 +20,3 @@ description: "Open caregiver and home health aide jobs at Brightview Senior Livi
 | [Home Health Aide- Memory Care](https://carejobs.now/jobs/brightview-senior-living/home-health-aide-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Tarrytown, NY | $22.50 - $25.75 /Hr | Dec 14 |
 | [Entry Level Caregiver](https://carejobs.now/jobs/brightview-senior-living/entry-level-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cockeysville, MD | $19.00 - $21.75 /Hr | Dec 11 |
 | [Home Health Aide](https://carejobs.now/jobs/brightview-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Port Jefferson and Sayville, NY | $21.75-$25.75/hr | Dec 11 |
-| [Caregiver (CNA or CHHA) Memory Care](https://carejobs.now/jobs/brightview-senior-living/caregiver-cna-or-chha-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbury, Marlton and 2 more, NJ | $21.25-$25.25/hr | Dec 4 |

@@ -1,50 +1,50 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Oklahoma (2027)"
-description: "121 open caregiver and home health aide jobs in Oklahoma, at Angels Care Home Health, Home Helpers Home Care, Elara Caring and others, with the pay each posting states. Updated every day."
+description: "122 open caregiver and home health aide jobs in Oklahoma, at Angels Care Home Health, Home Helpers Home Care, Elara Caring and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Oklahoma (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Tulsa](../cities/tulsa-ok.md) (15), [Oklahoma City](../cities/oklahoma-city-ok.md) (14), [Norman](../cities/norman-ok.md) (6)
 
-Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides) (36), [Direct support professionals](#direct-support-professionals) (9)
+Jump to: [Caregivers](#caregivers) (77), [Home health aides](#home-health-aides) (36), [Direct support professionals](#direct-support-professionals) (9)
 
 ## Caregivers
 
-**76 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $14.50 and $15.63, with $14.88 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
+**77 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $14.50 and $15.50, with $14.75 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Enid, Oklahoma City and 12 more, OK |  | Dec 29 |
-| Sevita | [Caregiver Part-Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Edmond, Tulsa and 1 more, OK |  | Dec 29 |
-| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 29 |
+| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norman and Oklahoma City, OK |  | Dec 30 |
+| Sevita | [Caregiver Part Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Edmond, Tulsa and 1 more, OK |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Enid, Oklahoma City and 12 more, OK |  | Dec 30 |
+| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 30 |
+| Elara Caring | [Caregiver Personal Care Aide PCA](https://carejobs.now/jobs/elara-caring/caregiver-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Turley, Enid and 23 more, OK |  | Dec 30 |
+| Home Helpers Home Care | [Immediate Hire Caregiver for Client in Hanna OK](https://carejobs.now/jobs/home-helpers-home-care/immediate-hire-caregiver-for-client-in-hanna-ok?utm_source=github&utm_medium=caregiver-jobs-list) | Hanna, OK | $13-$15/hr | Dec 30 |
 | ComForCare | [CNA Caregiver - In-Home Senior Care](https://carejobs.now/jobs/comforcare/cna-caregiver-in-home-senior-care?utm_source=github&utm_medium=caregiver-jobs-list) | Glenpool, OK |  | Dec 29 |
 | ComForCare | [In Home Caregiver](https://carejobs.now/jobs/comforcare/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 29 |
 | ComForCare | [Personal Care Assistant - Senior Care - 12hr Shifts 8a - 8p](https://carejobs.now/jobs/comforcare/personal-care-assistant-senior-care-12hr-shifts-8a-8p?utm_source=github&utm_medium=caregiver-jobs-list) | Edmond, OK |  | Dec 29 |
 | Elara Caring | [Special Care Aide](https://carejobs.now/jobs/elara-caring/special-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sallisaw, Shawnee and 2 more, OK |  | Dec 29 |
 | Elara Caring | [Special Care Aide SCA](https://carejobs.now/jobs/elara-caring/special-care-aide-sca?utm_source=github&utm_medium=caregiver-jobs-list) | Tecumseh, Ardmore and 2 more, OK |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 29 |
-| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norman and Oklahoma City, OK |  | Dec 28 |
-| Elara Caring | [Caregiver Personal Care Aide PCA](https://carejobs.now/jobs/elara-caring/caregiver-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Broken Arrow, Altus and 23 more, OK |  | Dec 28 |
 | Home Helpers Home Care | [Chelsea Area Caregiver](https://carejobs.now/jobs/home-helpers-home-care/chelsea-area-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chelsea, OK | $12-$18/hr | Dec 23 |
 | Saint Francis Health System | [Patient Companion I](https://carejobs.now/jobs/saint-francis-health-system/patient-companion-i?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 23 |
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Catoosa, Owasso and 4 more, OK |  | Dec 17 |
-| Home Helpers Home Care | [In Home Caregiver - Now Offering Daily Pay](https://carejobs.now/jobs/home-helpers-home-care/in-home-caregiver-now-offering-daily-pay?utm_source=github&utm_medium=caregiver-jobs-list) | McAlester, Miami and 2 more, OK |  | Dec 16 |
 | Right at Home Far North Texas | [Long Term Care Aide](https://carejobs.now/jobs/right-at-home-far-north-texas/long-term-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Durant, OK |  | Dec 15 |
 | Comfort Keepers | [CNA Caregiver / Make Everyday Matter/ Weekly Pay](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-make-everyday-matter-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Oklahoma City and Enid, OK |  | Dec 7 |
 | All Ways Caring HomeCare | [Caregiver Certified](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Sapulpa, OK | $13-$27.53/hr | Dec 5 |
 | Comfort Keepers | [PRN CNA Caregiver - Flexible, As-Needed Shifts/ Weekly Pay](https://carejobs.now/jobs/comfort-keepers/prn-cna-caregiver-flexible-as-needed-shifts-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Yukon, Lawton and 2 more, OK |  | Nov 19 |
 | Right at Home Norman | [Certified Nurse Aides (CNA) and/or Personal Care Assistants (PCA)](https://carejobs.now/jobs/right-at-home-norman/certified-nurse-aides-cna-and-or-personal-care-assistants-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Norman, OK | $11.00 - $15.00/hour | Nov 11 |
 | Best Care Options Home Care | [Personal Care Assistant (PCA)](https://carejobs.now/jobs/best-care-options-home-care/personal-care-assistant-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Oklahoma City, OK | $14.5-$16.5/hr | Nov 11 |
-| Live Well Home Care | [Caregiver](https://carejobs.now/jobs/live-well-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Loyal, OK | $16-$20/hr | Nov 6 |
 | Companion Health Services | [In-Home Caregiver / CNA](https://carejobs.now/jobs/companion-health-services/in-home-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Edmond, Guthrie and 1 more, OK | $14.5-$15.5/hr | Nov 5 |
 | Comfort Keepers | [CNA Caregiver - Dementia Care/ Tulsa, OK/ 12-Hour Shifts / Weekly Pay](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-dementia-care-tulsa-ok-12-hour-shifts-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Sand Springs, OK |  | Nov 4 |
+| Live Well Home Care | [Caregiver](https://carejobs.now/jobs/live-well-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Loyal, OK | $16-$24/hr | Oct 29 |
 | Seniors Helping Seniors Central Oklahoma | [Caregiver](https://carejobs.now/jobs/seniors-helping-seniors-central-oklahoma/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Yukon and Norman, OK | $12-$17/hr | Oct 29 |
 | Seniors Helping Seniors Central Oklahoma | [Caregiver - Part-time Companion Care](https://carejobs.now/jobs/seniors-helping-seniors-central-oklahoma/caregiver-part-time-companion-care?utm_source=github&utm_medium=caregiver-jobs-list) | Norman, OK |  | Oct 29 |
 | Seniors Helping Seniors Central Oklahoma | [Compassionate Caregiver with Dementia Experience](https://carejobs.now/jobs/seniors-helping-seniors-central-oklahoma/compassionate-caregiver-with-dementia-experience?utm_source=github&utm_medium=caregiver-jobs-list) | Noble, OK |  | Oct 29 |
@@ -63,7 +63,7 @@ Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides)
 
 ## Home health aides
 
-**36 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.75 and $19.40, with $18.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
+**36 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.75 and $19.40, with $18.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides)
 | Shanadoa Home Health | [Home Health Aide (HHA)](https://carejobs.now/jobs/shanadoa-home-health/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Bartlesville and surrounding areas and Owasso, OK |  | Nov 5, 2025 |
 | Angels Care Home Health | [Home Health Aide - Clinton, OK](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-clinton-ok?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton, OK |  | Oct 6 |
 | Angels Care Home Health | [Home Health Aide - McAlester, OK](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-mcalester-ok?utm_source=github&utm_medium=caregiver-jobs-list) | McAlester, OK |  | Oct 6 |
-| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Vinita, OK |  | Dec 28 |
+| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Vinita, OK |  | Dec 31 |
 | Interim Healthcare - OKC, OK | [Home Health Aide (HHA) / CNA / Per Visit](https://carejobs.now/jobs/interim-healthcare-okc-ok/home-health-aide-hha-cna-per-visit?utm_source=github&utm_medium=caregiver-jobs-list) | Oklahoma City, OK | $17/visit | Dec 23 |
 | Interim Healthcare - OKC, OK | [Home Health Aide (HHA) / CNA](https://carejobs.now/jobs/interim-healthcare-okc-ok/home-health-aide-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Moore and Arcadia, OK | $17/hr | Dec 23 |
 | Angels Care Home Health | [Home Health Aide - Tahlequah, OK](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-tahlequah-ok?utm_source=github&utm_medium=caregiver-jobs-list) | Tahlequah, OK |  | Dec 21 |
@@ -98,7 +98,7 @@ Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides)
 
 ## Direct support professionals
 
-**9 open in Oklahoma. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open in Oklahoma. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

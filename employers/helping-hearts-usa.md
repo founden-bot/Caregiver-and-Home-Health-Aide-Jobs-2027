@@ -5,18 +5,18 @@ description: "Open caregiver and home health aide jobs at Helping Hearts USA, wi
 
 # Helping Hearts USA: caregiver and home health aide jobs (2027)
 
-**12 open caregiver and home health aide jobs at Helping Hearts USA on this list. Updated Dec 30, 2026.** [Helping Hearts USA on CareJobs.Now](https://carejobs.now/employers/helping-hearts-usa?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**12 open caregiver and home health aide jobs at Helping Hearts USA on this list. Updated Dec 31, 2026.** [Helping Hearts USA on CareJobs.Now](https://carejobs.now/employers/helping-hearts-usa?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Caregiver Shelbyville Assignment Lewisburg Area](https://carejobs.now/jobs/helping-hearts-usa/caregiver-shelbyville-assignment-lewisburg-area?utm_source=github&utm_medium=caregiver-jobs-list) | Lewisburg, TN | $17-$21/hr | Dec 30 |
+| [Caregiver Shelbyville Assignment Manchester Area](https://carejobs.now/jobs/helping-hearts-usa/caregiver-shelbyville-assignment-manchester-area?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, TN | $17-$21/hr | Dec 30 |
+| [Caregiver Shelbyville Assignment Tullahoma Area](https://carejobs.now/jobs/helping-hearts-usa/caregiver-shelbyville-assignment-tullahoma-area?utm_source=github&utm_medium=caregiver-jobs-list) | Tullahoma, TN | $17-$21/hr | Dec 30 |
 | [Experienced Private Duty Caregiver or CNA](https://carejobs.now/jobs/helping-hearts-usa/experienced-private-duty-caregiver-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Helena, Jefferson County and 9 more, AL | $14-$16/hr | Dec 28 |
-| [Experienced Caregiver](https://carejobs.now/jobs/helping-hearts-usa/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Nashville, TN | $16-$20/hr | Dec 27 |
-| [Experienced In Home Caregiver](https://carejobs.now/jobs/helping-hearts-usa/experienced-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Nashville, Nunnelly and 1 more, TN | $16-$20/hr | Dec 27 |
-| [Experienced Personal Care Assistant](https://carejobs.now/jobs/helping-hearts-usa/experienced-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Hendersonville, TN | $16-$20/hr | Dec 27 |
 | [Experienced Private Duty Caregiver](https://carejobs.now/jobs/helping-hearts-usa/experienced-private-duty-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hoover and Calera, AL | $14-$20/hr | Dec 27 |
 | [Advanced Caregiver and CNA Weekly Pay](https://carejobs.now/jobs/helping-hearts-usa/advanced-caregiver-and-cna-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Leeds, AL | $14-$16/hr | Dec 23 |
 | [CNA or Home Health Aide in Green Hills](https://carejobs.now/jobs/helping-hearts-usa/cna-or-home-health-aide-in-green-hills?utm_source=github&utm_medium=caregiver-jobs-list) | Nashville, TN | $18/hr | Dec 13 |

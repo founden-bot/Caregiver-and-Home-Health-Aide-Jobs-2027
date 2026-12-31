@@ -1,13 +1,13 @@
 ---
 title: "Hospice Aide Jobs (2027)"
-description: "73 open jobs whose title says hospice aide, with the place and the pay each posting states. Updated every day."
+description: "71 open jobs whose title says hospice aide, with the place and the pay each posting states. Updated every day."
 ---
 
 # Hospice Aide Jobs (2027)
 
-**73 open jobs on this list whose title names this work, in 35 states. Updated Dec 30, 2026.**
+**71 open jobs on this list whose title names this work, in 34 states. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Hospice aide jobs, all of them with filters](https://carejobs.now/occupations/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) · [All caregiver and home health aide jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -16,19 +16,21 @@ description: "73 open jobs whose title says hospice aide, with the place and the
 | TriHealth | [Hospice Aide I](https://carejobs.now/jobs/trihealth/hospice-aide-i?utm_source=github&utm_medium=caregiver-jobs-list) | Cincinnati, OH |  | Dec 17 |
 | Cleveland Clinic | [Hospice Home Health Aide](https://carejobs.now/jobs/cleveland-clinic/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Independence, OH |  | Dec 16 |
 | Alivia Care | [Hospice Aide (Inpatient/7PM-7AM)](https://carejobs.now/jobs/alivia-care/hospice-aide-inpatient-7pm-7am?utm_source=github&utm_medium=caregiver-jobs-list) | Jacksonville, FL |  | Dec 11 |
-| VitalCaring | [Hospice Aide - PRN - Mobile County](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-mobile-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mobile, AL |  | Nov 18 |
 | VNA Health Group | [Hospice Home Health Aide](https://carejobs.now/jobs/vna-health-group/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Toms River Township, NJ | $16.00 - $24.00/hour | Nov 10 |
 | Franciscan Health | [Hospice Home Health Aide](https://carejobs.now/jobs/franciscan-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, IN |  | Nov 6 |
 | Anchor Health | [Hospice Home Health Aide](https://carejobs.now/jobs/anchor-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Walnut Creek, Pleasanton and 3 more, CA |  | Oct 29 |
 | Harmony Hospice | [Hospice Home Health Aide](https://carejobs.now/jobs/harmony-hospice/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Warwick and Westerly, RI | $23.5-$26/hr | Oct 2 |
 | Lorian Health | [Hospice Home Health Aide - Per Diem](https://carejobs.now/jobs/lorian-health/hospice-home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Elk Grove, CA |  | Mar 2, 2026 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Payson and Bullhead City, AZ |  | Dec 31 |
+| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Southside, Florence and 1 more, AL |  | Dec 31 |
+| Luminary Hospice | [Hospice Aide](https://carejobs.now/jobs/luminary-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Lafayette and 1 more, IN |  | Dec 30 |
+| TriHealth | [Hospice Aide I - Central Field Team](https://carejobs.now/jobs/trihealth/hospice-aide-i-central-field-team?utm_source=github&utm_medium=caregiver-jobs-list) | Blue Ash, OH |  | Dec 30 |
 | VitalCaring | [Hospice Aide - Full- Time](https://carejobs.now/jobs/vitalcaring/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Crockett, TX |  | Dec 30 |
-| Care Initiatives | [Hospice Aide-PRN](https://carejobs.now/jobs/care-initiatives/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, Council Bluffs and 2 more, IA |  | Dec 29 |
+| Care Initiatives | [Hospice Aide-PRN](https://carejobs.now/jobs/care-initiatives/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield and Council Bluffs, IA |  | Dec 29 |
 | Compassus | [Hospice Aide Full-time](https://carejobs.now/jobs/compassus/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Vestavia Hills, Pell City and 1 more, AL |  | Dec 29 |
 | GBMC HealthCare | [Hospice Aide](https://carejobs.now/jobs/gbmc-healthcare/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Gilchrist Hunt Valley, MD | $17.24 - $23.91/hour | Dec 29 |
 | GBMC HealthCare | [Hospice of Washington Co. - Hospice Aide](https://carejobs.now/jobs/gbmc-healthcare/hospice-of-washington-co-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hospice of Washington County Ship To and HWC-Franklin, MD | $17.24 - $23.91/hour | Dec 29 |
 | Compassus | [Hospice Aide - Youngstown, OH](https://carejobs.now/jobs/compassus/hospice-aide-youngstown-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Youngstown, OH | $16.06 - $22.48 / hour | Dec 28 |
-| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Southside, Florence and 1 more, AL |  | Dec 28 |
 | TriHealth | [Hospice Aide - Central Inpatient Hospice](https://carejobs.now/jobs/trihealth/hospice-aide-central-inpatient-hospice?utm_source=github&utm_medium=caregiver-jobs-list) | Blue Ash, OH |  | Dec 28 |
 | Carpenter Health Network | [Hospice Aide](https://carejobs.now/jobs/carpenter-health-network/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, LA |  | Dec 24 |
 | UnitedHealth Group | [C..N.A. - Hospice Aide](https://carejobs.now/jobs/unitedhealth-group/c-n-a-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Union City, Gallatin and 1 more, TN | $14-$23.85/hr | Dec 24 |
@@ -43,9 +45,7 @@ description: "73 open jobs whose title says hospice aide, with the place and the
 | Compassus | [Hospice Aide (Union S-SVC)](https://carejobs.now/jobs/compassus/hospice-aide-union-s-svc?utm_source=github&utm_medium=caregiver-jobs-list) | Lorain, OH |  | Dec 21 |
 | Compassus | [Hospice Aide- Hill Country](https://carejobs.now/jobs/compassus/hospice-aide-hill-country?utm_source=github&utm_medium=caregiver-jobs-list) | Round Rock, TX |  | Dec 18 |
 | TriHealth | [Hospice Aide I - Central Inpatient Unit](https://carejobs.now/jobs/trihealth/hospice-aide-i-central-inpatient-unit?utm_source=github&utm_medium=caregiver-jobs-list) | Blue Ash, OH |  | Dec 18 |
-| TriHealth | [Hospice Aide II - Central Inpatient Unit](https://carejobs.now/jobs/trihealth/hospice-aide-ii-central-inpatient-unit?utm_source=github&utm_medium=caregiver-jobs-list) | Blue Ash, OH |  | Dec 18 |
 | Hospice of Michigan | [Hospice Aide](https://carejobs.now/jobs/hospice-of-michigan/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Ann Arbor, Traverse City and 3 more, MI |  | Dec 17 |
-| Luminary Hospice | [Hospice Aide](https://carejobs.now/jobs/luminary-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette and Warsaw, IN |  | Dec 16 |
 | Compassus | [Hospice Aide - Branson, MO](https://carejobs.now/jobs/compassus/hospice-aide-branson-mo?utm_source=github&utm_medium=caregiver-jobs-list) | Branson, MO |  | Dec 15 |
 | Continuum Hospice | [Hospice Aide](https://carejobs.now/jobs/continuum-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Petaluma, CA | $27.00 - $29.00 per hour | Dec 15 |
 | Continuum Hospice | [Hospice Aide $2,500 Sign-On Bonus](https://carejobs.now/jobs/continuum-hospice/hospice-aide-2-500-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | San Jose, CA | $27.00 - $29.00 per hour | Dec 15 |
@@ -53,14 +53,12 @@ description: "73 open jobs whose title says hospice aide, with the place and the
 | Elara Caring | [Hospice Aide](https://carejobs.now/jobs/elara-caring/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa and Shawnee, OK |  | Dec 14 |
 | Hartford HealthCare | [Hospice Aide / Mansfield Hospice Gen](https://carejobs.now/jobs/hartford-healthcare/hospice-aide-mansfield-hospice-gen?utm_source=github&utm_medium=caregiver-jobs-list) | East Hartford, CT |  | Dec 14 |
 | McLeod Health | [Hospice Aide - Hospice Homecare (Sumter and Manning areas)](https://carejobs.now/jobs/mcleod-health/hospice-aide-hospice-homecare-sumter-and-manning-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Manning, SC |  | Dec 14 |
-| UnitedHealth Group | [Hospice Aide](https://carejobs.now/jobs/unitedhealth-group/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Alexandria, LA | $14-$26.35/hr | Dec 14 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bullhead City, AZ |  | Dec 13 |
+| UnitedHealth Group | [Hospice Aide](https://carejobs.now/jobs/unitedhealth-group/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Worth and Houston, TX | $16.75-$26.35/hr | Dec 14 |
 | Hartford HealthCare | [Hospice Aide / Hartford Hospice Gen](https://carejobs.now/jobs/hartford-healthcare/hospice-aide-hartford-hospice-gen?utm_source=github&utm_medium=caregiver-jobs-list) | East Hartford, CT |  | Dec 10 |
 | Huntsville Hospital Health System | [Hospice Aide Inpatient Weekend - Hospice Family Care - PT - 1st Shift](https://carejobs.now/jobs/hh-health-system/hospice-aide-inpatient-weekend-hospice-family-care-pt-1st-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, AL |  | Dec 10 |
 | Sarah Bush Lincoln | [Hospice Aide (Field)](https://carejobs.now/jobs/sarah-bush-lincoln/hospice-aide-field?utm_source=github&utm_medium=caregiver-jobs-list) | Mattoon, IL | $18.68 - $28.95/hour | Dec 10 |
 | VitalCaring | [Hospice Aide - PRN](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Hammond, LA |  | Dec 10 |
 | Compassus | [Hospice Aide - 5 days/week](https://carejobs.now/jobs/compassus/hospice-aide-5-days-week?utm_source=github&utm_medium=caregiver-jobs-list) | Racine, WI |  | Dec 9 |
-| Northwell Health | [Hospice Aide, Certified Home Health Aide - INN](https://carejobs.now/jobs/northwell-health/hospice-aide-certified-home-health-aide-inn?utm_source=github&utm_medium=caregiver-jobs-list) | Melville, NY | $25940-$37660/yr | Dec 9 |
 | Trinity Health | [Hospice Aide-Mason City](https://carejobs.now/jobs/trinity-health/hospice-aide-mason-city?utm_source=github&utm_medium=caregiver-jobs-list) | Mason City, IA |  | Dec 9 |
 | Hospice of Michigan | [Hospice Aide - Centrica Rose Arbor Place](https://carejobs.now/jobs/hospice-of-michigan/hospice-aide-centrica-rose-arbor-place?utm_source=github&utm_medium=caregiver-jobs-list) | Kalamazoo, MI |  | Dec 8 |
 | CommonSpirit Health | [Hospice Home Health Aide](https://carejobs.now/jobs/commonspirit-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE | $17.24-$24.35/hr | Dec 1 |

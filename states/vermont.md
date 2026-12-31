@@ -1,31 +1,31 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Vermont (2027)"
-description: "68 open caregiver and home health aide jobs in Vermont, at BAYADA Home Health Care, Hands at Home Care Services, Live Well Home Care and others, with the pay each posting states. Updated every day."
+description: "71 open caregiver and home health aide jobs in Vermont, at BAYADA Home Health Care, Hands at Home Care Services, Live Well Home Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Vermont (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bennington](../cities/bennington-vt.md) (6)
 
-Jump to: [Caregivers](#caregivers) (53), [Direct support professionals](#direct-support-professionals) (15)
+Jump to: [Caregivers](#caregivers) (55), [Direct support professionals](#direct-support-professionals) (16)
 
 ## Caregivers
 
-**53 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.00 and $26.00, with $25.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/vermont?utm_source=github&utm_medium=caregiver-jobs-list).
+**55 open in Vermont. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.04 and $26.00, with $25.00 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/vermont?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bennington, VT |  | Dec 29 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bennington, VT |  | Dec 31 |
+| BAYADA Home Health Care | [Caregiver - PCA/HHA, $26/hr](https://carejobs.now/jobs/bayada/caregiver-pca-hha-26-hr?utm_source=github&utm_medium=caregiver-jobs-list) | Barre, Johnson and 1 more, VT | $26.00 per hour | Dec 30 |
+| BAYADA Home Health Care | [Caregiver/HHA $27/hr](https://carejobs.now/jobs/bayada/caregiver-hha-27-hr?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington, VT | $27.00 per hour | Dec 30 |
+| Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Townshend, Lyndon and 7 more, VT | $17-$28/hr | Dec 30 |
 | BAYADA Home Health Care | [Personal Care Assistant (PCA) - Overnight, $27/Hr](https://carejobs.now/jobs/bayada/personal-care-assistant-pca-overnight-27-hr?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, VT | $27.00 per hour | Dec 28 |
-| BAYADA Home Health Care | [Caregiver/HHA $26 Hr - Weekends Only](https://carejobs.now/jobs/bayada/caregiver-hha-26-hr-weekends-only?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield, VT | $26/hour | Dec 28 |
-| BAYADA Home Health Care | [Caregiver - PCA/HHA, $26/hr](https://carejobs.now/jobs/bayada/caregiver-pca-hha-26-hr?utm_source=github&utm_medium=caregiver-jobs-list) | Johnson, St. Johnsbury and 1 more, VT | $26.00 per hour | Dec 28 |
-| Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Townshend, Lyndon and 7 more, VT | $17-$28/hr | Dec 28 |
 | Griswold Home Care | [Experienced Live-In Caregiver / Northern Vermont](https://carejobs.now/jobs/griswold-home-care/experienced-live-in-caregiver-northern-vermont?utm_source=github&utm_medium=caregiver-jobs-list) | Williston, VT |  | Dec 21 |
 | Griswold Home Care | [Experienced Caregiver / Northern Vermont and Surrounding Areas](https://carejobs.now/jobs/griswold-home-care/experienced-caregiver-northern-vermont-and-surrounding-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Williston, VT | $21-$25/hr | Dec 21 |
 | Benchmark Senior Living | [LNA/Experienced Caregivers Night Shift Part Time](https://carejobs.now/jobs/benchmark-senior-living/lna-experienced-caregivers-night-shift-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Shelburne, VT | up to $26.50/hr | Dec 17 |
@@ -53,10 +53,11 @@ Jump to: [Caregivers](#caregivers) (53), [Direct support professionals](#direct-
 
 ## Direct support professionals
 
-**15 open in Vermont. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/vermont?utm_source=github&utm_medium=caregiver-jobs-list).
+**16 open in Vermont. Updated Dec 31, 2026.** The 4 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/vermont?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Morrisville, Hyde Park and 2 more, VT |  | Dec 30 |
 | United Counseling Service of Bennington County | [Direct Support Professional - Residential, SSGH (Full time, day shift and every other weekend)](https://carejobs.now/jobs/united-counseling-service-of-bennington-county/direct-support-professional-residential-ssgh-full-time-day-shift-and-every-other-weekend?utm_source=github&utm_medium=caregiver-jobs-list) | Bennington, VT | $21.19/hr | Dec 22 |
 | United Counseling Service of Bennington County | [Direct Support Professional - Residential (Full-time, 2nd shift)](https://carejobs.now/jobs/united-counseling-service-of-bennington-county/direct-support-professional-residential-full-time-2nd-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Bennington, VT | $21.19/hr | Dec 9 |
 | United Counseling Service of Bennington County | [Direct Support Professional - Residential, Union (24 hrs. per week 2-8pm and alternate weekends)](https://carejobs.now/jobs/united-counseling-service-of-bennington-county/direct-support-professional-residential-union-24-hrs-per-week-2-8pm-and-alternate-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Bennington, VT | $21.19/hr | Nov 12 |

@@ -1,26 +1,25 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Omaha, NE (2027)"
-description: "22 open caregiver and home health aide jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
+description: "20 open caregiver and home health aide jobs in Omaha, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Omaha, NE (2027)
 
-**22 open caregiver and home health aide jobs in Omaha, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nebraska: [caregivers](https://carejobs.now/occupations/caregiver/nebraska?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/nebraska?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
+**20 open caregiver and home health aide jobs in Omaha, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nebraska: [caregivers](https://carejobs.now/occupations/caregiver/nebraska?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/nebraska?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Mosaic | [Direct Support Professional](https://carejobs.now/jobs/mosaic/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
+| Mosaic | [Direct Support Professional](https://carejobs.now/jobs/mosaic/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Angels Care Home Health | [Home Health Aide - Omaha, NE](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-omaha-ne?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 22 |
 | Alora Supports | [Direct Support Professional Lincoln](https://carejobs.now/jobs/alora-supports/direct-support-professional-lincoln?utm_source=github&utm_medium=caregiver-jobs-list) | $17-$21/hr | Dec 21 |
 | Alora Supports | [Direct Support Professional Omaha](https://carejobs.now/jobs/alora-supports/direct-support-professional-omaha?utm_source=github&utm_medium=caregiver-jobs-list) | $17-$21/hr | Dec 21 |
 | CommonSpirit Health | [Home Health Aide](https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $17.24-$27.35/hr | Dec 14 |
 | TheKey | [In Home Caregiver](https://carejobs.now/jobs/thekey/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 3 |
 | A Place at Home Omaha | [In Home Caregiver 24/7 Client All Shifts Available](https://carejobs.now/jobs/a-place-at-home-omaha/in-home-caregiver-24-7-client-all-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | $17/hr | Nov 14 |
-| Amanacare | [Caregiver Companion](https://carejobs.now/jobs/amanacare/caregiver-companion?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 14 |
 | Immanuel | [Hospice Home Health Aide (CNA) - FT](https://carejobs.now/jobs/immanuel/hospice-home-health-aide-cna-ft?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 14 |
 | Comfort Keepers | [CNA / Caregiver – Flexible Pick Up Shifts](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-flexible-pick-up-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$18/hr | Nov 13 |
 | Comfort Keepers | [CNA / Caregivers Needed - Part Time!](https://carejobs.now/jobs/comfort-keepers/cna-caregivers-needed-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | $16/hr | Nov 13 |
@@ -33,5 +32,4 @@ description: "22 open caregiver and home health aide jobs in Omaha, Nebraska, wi
 | Right at Home Omaha Metro | [Caregiver](https://carejobs.now/jobs/right-at-home-omaha-metro/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $17/hr | Nov 11 |
 | Right at Home Omaha Metro | [Caregiver Position in Southwest Omaha!](https://carejobs.now/jobs/right-at-home-omaha-metro/caregiver-position-in-southwest-omaha?utm_source=github&utm_medium=caregiver-jobs-list) | $17-$18/hr | Nov 11 |
 | Right at Home Omaha Metro | [Caregiver/CNA Day Shifts - Weekly Pay!](https://carejobs.now/jobs/right-at-home-omaha-metro/caregiver-cna-day-shifts-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | $17/hr | Nov 11 |
-| Modani Care | [Personal Care Assistant](https://carejobs.now/jobs/modani-care/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 1 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $33,700-$56,900/yr | Oct 21 |

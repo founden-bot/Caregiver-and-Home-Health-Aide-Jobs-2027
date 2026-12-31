@@ -7,13 +7,13 @@ description: "9 open caregiver and home health aide jobs in District of Columbia
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (8)
 
-**9 open in District of Columbia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.45 and $21.18, with $20.80 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/district-of-columbia?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open in District of Columbia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.45 and $21.18, with $20.80 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/district-of-columbia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

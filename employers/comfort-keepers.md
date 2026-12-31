@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Comfort Keepers, with 
 
 # Comfort Keepers: caregiver and home health aide jobs (2027)
 
-**35 open caregiver and home health aide jobs at Comfort Keepers on this list. Updated Dec 30, 2026.** [Comfort Keepers on CareJobs.Now](https://carejobs.now/employers/comfort-keepers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**35 open caregiver and home health aide jobs at Comfort Keepers on this list. Updated Dec 31, 2026.** [Comfort Keepers on CareJobs.Now](https://carejobs.now/employers/comfort-keepers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -18,15 +18,15 @@ description: "Open caregiver and home health aide jobs at Comfort Keepers, with 
 | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valdosta, GA |  | Dec 8 |
 | [CNA/Caregivers - Chestertown/Rock Hall](https://carejobs.now/jobs/comfort-keepers/cna-caregivers-chestertown-rock-hall?utm_source=github&utm_medium=caregiver-jobs-list) | Chestertown, MD | $17-$19/hr | Nov 21 |
 | [Home Health Aide/Caregiver needed Parlin, Perth Amboy](https://carejobs.now/jobs/comfort-keepers/home-health-aide-caregiver-needed-parlin-perth-amboy?utm_source=github&utm_medium=caregiver-jobs-list) | Perth Amboy, NJ |  | Nov 12 |
-| [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Elk Grove, Sacramento and 9 more, CA |  | Dec 29 |
-| [1:1 In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/1-1-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Manitowoc, Sheboygan and 3 more, WI | $17-$18/hr | Dec 28 |
-| [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Foley, Huntsville and 2 more, AL |  | Dec 28 |
+| [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Poinciana, Plant City and 4 more, FL |  | Dec 29 |
 | [Caregiver / Dog Lover – Chandler, AZ](https://carejobs.now/jobs/comfort-keepers/caregiver-dog-lover-chandler-az?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler, AZ |  | Dec 18 |
 | [Direct Care Professional](https://carejobs.now/jobs/comfort-keepers/direct-care-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus and Shelby, NC | $13-$18/hr | Dec 17 |
 | [Direct Support Professional](https://carejobs.now/jobs/comfort-keepers/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Lakeland, Celebration and 3 more, FL | $17-$18.50/hr | Dec 15 |
 | [Home Care Aide](https://carejobs.now/jobs/comfort-keepers/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Cecil Township, Bethel Park and 23 more, PA | $17-$20/hr | Dec 15 |
 | [CNA Caregiver / Make Everyday Matter/ Weekly Pay](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-make-everyday-matter-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Oklahoma City and Enid, OK |  | Dec 7 |
 | [Caregiver - Moriarty, Mcintosh, Estancia - NM](https://carejobs.now/jobs/comfort-keepers/caregiver-moriarty-mcintosh-estancia-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Torreon, NM |  | Dec 1 |
+| [Caregiver/Home Health Aide](https://carejobs.now/jobs/comfort-keepers/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Daphne and Foley, AL | $12.50-$20/hr | Dec 1 |
+| [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage, AK |  | Nov 21 |
 | [Experienced Caregiver](https://carejobs.now/jobs/comfort-keepers/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Baton Rouge, LA | $13-$18/hr | Nov 21 |
 | [PRN CNA Caregiver - Flexible, As-Needed Shifts/ Weekly Pay](https://carejobs.now/jobs/comfort-keepers/prn-cna-caregiver-flexible-as-needed-shifts-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Yukon, Lawton and 2 more, OK |  | Nov 19 |
 | [CNA / Caregiver – Flexible Pick Up Shifts](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-flexible-pick-up-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $16-$18/hr | Nov 13 |

@@ -1,43 +1,47 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in New York (2027)"
-description: "1,139 open caregiver and home health aide jobs in New York, at Affirmed Home Care, Always Compassionate Home Care, Elite Home Health Care and others, with the pay each posting states. Updated every day."
+description: "1,147 open caregiver and home health aide jobs in New York, at Elite Home Health Care, Monarch Communities, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in New York (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brooklyn](../cities/brooklyn-ny.md) (15), [New York](../cities/new-york-ny.md) (10), [Bronx](../cities/bronx-ny.md) (6), [Queens](../cities/queens-ny.md) (6)
+By city: [Brooklyn](../cities/brooklyn-ny.md) (14), [New York](../cities/new-york-ny.md) (10), [Bronx](../cities/bronx-ny.md) (6), [Queens](../cities/queens-ny.md) (6), [Staten Island](../cities/staten-island-ny.md) (6)
 
-Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides) (377), [Direct support professionals](#direct-support-professionals) (374)
+Jump to: [Caregivers](#caregivers) (390), [Home health aides](#home-health-aides) (380), [Direct support professionals](#direct-support-professionals) (377)
 
 ## Caregivers
 
-**388 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.83 and $20.50, with $20.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
+**390 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $20.50, with $20.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Touching Hearts at Home of the Capital District | [In Home Companion Caregiver - Part Time](https://carejobs.now/jobs/touching-hearts-at-home-of-the-capital-district/in-home-companion-caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Latham and Clifton Park, NY | $18.8/hr | Dec 2 |
 | UniversaCare | [Now Hiring: Companion Caregiver – Make Every Day Meaningful](https://carejobs.now/jobs/universacare/now-hiring-companion-caregiver-make-every-day-meaningful?utm_source=github&utm_medium=caregiver-jobs-list) | Ossining, Katonah and 15 more, NY | $16.94-$25/hr | Oct 29 |
-| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Vestal, Clinton and 2 more, NY |  | Dec 30 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, Niskayuna and 2 more, NY |  | Dec 31 |
+| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Vestal, Clinton and 1 more, NY |  | Dec 30 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, Somers and 23 more, NY |  | Dec 30 |
+| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, NY |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Staten Island, NY |  | Dec 30 |
+| Elite Home Health Care | [Live-In Caregiver (Certified HHA/PCA)](https://carejobs.now/jobs/elite-home-health-care/live-in-caregiver-certified-hha-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.65-$21/hr | Dec 30 |
+| Elite Home Health Care | [Live-in HHA - SPANISH SPEAKING](https://carejobs.now/jobs/elite-home-health-care/live-in-hha-spanish-speaking?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.65-$21/hr | Dec 30 |
+| Endurance Holistic Care | [Caregiver](https://carejobs.now/jobs/endurance-holistic-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Putnam Valley, Mount Vernon and 3 more, NY | $18-$25/hr | Dec 30 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant)](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Port Washington, East Meadow and 1 more, NY |  | Dec 30 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Niskayuna, Manlius and 2 more, NY |  | Dec 29 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Huntington Station, West Babylon and 8 more, NY |  | Dec 30 |
+| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | East Setauket, Mount Vernon and 2 more, NY |  | Dec 30 |
+| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | East Amherst and Hicksville, NY |  | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, Somers and 23 more, NY |  | Dec 29 |
 | Access To Home Care Services | [Personal Care Aide (PCA) Home Health Aide (HHA)](https://carejobs.now/jobs/access-to-home-care-services/personal-care-aide-pca-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn and Syracuse, NY | $18.65-$20/hr | Dec 29 |
 | Elite Home Health Care | [Caregiver](https://carejobs.now/jobs/elite-home-health-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Springville, Yonkers and 20 more, NY | $18-$20/hr | Dec 29 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Huntington Station, West Babylon and 8 more, NY |  | Dec 29 |
-| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | East Setauket, Mount Vernon and 2 more, NY |  | Dec 29 |
-| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Dec 29 |
 | Monarch Communities | [Care Manager (Full-Time and Per-Diem)](https://carejobs.now/jobs/monarch-communities/care-manager-full-time-and-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, NY | $21-$22.50/hr | Dec 28 |
-| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, NY |  | Dec 28 |
 | Senior Helpers | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Hicksville, NY |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Binghamton, Ithaca and 3 more, NY |  | Dec 28 |
 | Peregrine Senior Living | [Resident Care Aide (Full Time 7am-3pm)](https://carejobs.now/jobs/peregrine-senior-living/resident-care-aide-full-time-7am-3pm?utm_source=github&utm_medium=caregiver-jobs-list) | Colonie, NY | $16-$17/hr | Dec 28 |
+| Rochester Regional Health | [Job Posting Title Caregiver (Certified Home Health Aide), ElderONE (Full-Time, Evening/Nights) - Rochester, NY](https://carejobs.now/jobs/rochester-regional-health/job-posting-title-caregiver-certified-home-health-aide-elderone-full-time-evening-nights?utm_source=github&utm_medium=caregiver-jobs-list) | Rochester, NY |  | Dec 28 |
 | Brookdale Senior Living | [Clare Bridge Caregiver @ Memory Care](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | North Tonawanda, NY |  | Dec 27 |
 | Hamister Group | [Personal Care Aide - Heather Heights](https://carejobs.now/jobs/hamister-group/personal-care-aide-heather-heights?utm_source=github&utm_medium=caregiver-jobs-list) | Pittsford, NY | $16.5-$20.5/hr | Dec 25 |
 | Hamister Group | [Personal Care Aide - HSNNY](https://carejobs.now/jobs/hamister-group/personal-care-aide-hsnny?utm_source=github&utm_medium=caregiver-jobs-list) | Massena, Ogdensburg and 3 more, NY |  | Dec 24 |
@@ -48,25 +52,21 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Monarch Communities | [Caregiver (HHA/CNA)- Part Time & Per Diem](https://carejobs.now/jobs/monarch-communities/caregiver-hha-cna-part-time-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | New Rochelle, NY | $20-$23/hr | Dec 21 |
 | Episcopal Church Home | [Resident Care Assistant - Per Diem](https://carejobs.now/jobs/episcopal-church-home/resident-care-assistant-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | East Henrietta, NY | $18.35 - $20.35 Hourly | Dec 21 |
 | Always Compassionate Home Care | [Live in Home Health Aide/Personal Care Aide](https://carejobs.now/jobs/always-compassionate-home-care/live-in-home-health-aide-personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Nassau County, NY |  | Dec 21 |
-| Elite Home Health Care | [Caregiver/HHA&PCA Certified](https://carejobs.now/jobs/elite-home-health-care/caregiver-hha-pca-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgeport, Oswego and 13 more, NY | $18-$21/hr | Dec 21 |
-| Elite Home Health Care | [Caregiver- Spanish Speaking](https://carejobs.now/jobs/elite-home-health-care/caregiver-spanish-speaking?utm_source=github&utm_medium=caregiver-jobs-list) | Syracuse and Buffalo, NY | $18-$20/hr | Dec 21 |
 | Trinity Health | [Resident Assistant- Glen at Hiland Meadows - Per Diem](https://carejobs.now/jobs/trinity-health/resident-assistant-glen-at-hiland-meadows-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Queensbury, NY | $18.10 - $22.15 per hour | Dec 21 |
 | Elara Caring | [Personal Care Aide PCA - Willing to Train - Hempstead](https://carejobs.now/jobs/elara-caring/personal-care-aide-pca-willing-to-train-hempstead?utm_source=github&utm_medium=caregiver-jobs-list) | Hempstead, NY | $19.10 per hour | Dec 18 |
 | Elara Caring | [Personal Care Aide PCA - Willing to Train- Queens](https://carejobs.now/jobs/elara-caring/personal-care-aide-pca-willing-to-train-queens?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, NY | $19.10 per hour | Dec 18 |
 | Griswold Home Care | [Experienced Caregiver](https://carejobs.now/jobs/griswold-home-care/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bronxville, NY |  | Dec 17 |
 | Atria Senior Living | [Caregiver](https://carejobs.now/jobs/atria-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, Bay Shore and 13 more, NY | $15-$30/hr | Dec 17 |
 | Atria Senior Living | [Memory Care Caregiver](https://carejobs.now/jobs/atria-senior-living/memory-care-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Levittown, East Northport and 4 more, NY | $14.50-$30/hr | Dec 17 |
-| Rochester Regional Health | [Companion (Per Diem, Day/Evening) - Newark, NY](https://carejobs.now/jobs/rochester-regional-health/companion-per-diem-day-evening-newark-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, NY |  | Dec 16 |
 | Maxim Healthcare Services | [CERTIFIED PCA (Personal Care Aide)](https://carejobs.now/jobs/maxim-healthcare-services/certified-pca-personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hicksville, NY |  | Dec 15 |
 | Maxim Healthcare Services | [CERTIFIED PCA (Personal Care Assistant)](https://carejobs.now/jobs/maxim-healthcare-services/certified-pca-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | East Northport, NY |  | Dec 15 |
 | Trinity Health | [Resident Assistant II - Hawthorne Ridge - Part Time Nights](https://carejobs.now/jobs/trinity-health/resident-assistant-ii-hawthorne-ridge-part-time-nights?utm_source=github&utm_medium=caregiver-jobs-list) | East Greenbush, NY | $16.70 - $20.36 per hour | Dec 15 |
 | Monarch Communities | [Care Manager HHA Weekend Warriors](https://carejobs.now/jobs/monarch-communities/care-manager-hha-weekend-warriors?utm_source=github&utm_medium=caregiver-jobs-list) | Melville, NY | $22/hour | Dec 14 |
 | Trinity Health | [Resident Assistant- Glen at Hiland Meadows - Every Other Weekend Nights](https://carejobs.now/jobs/trinity-health/resident-assistant-glen-at-hiland-meadows-every-other-weekend-nights?utm_source=github&utm_medium=caregiver-jobs-list) | Queensbury, NY | $17.50 - $19.20/hour | Dec 11 |
-| Always Compassionate Home Care | [Certified Personal Care Aide](https://carejobs.now/jobs/always-compassionate-home-care/certified-personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Patchogue, NY |  | Dec 10 |
 
 ## Home health aides
 
-**377 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.63 and $22.00, with $20.33 in the middle. The 60 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
+**380 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.65 and $22.00, with $20.33 in the middle. The 60 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,8 +77,8 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Ideal Home Care Services | [Home Health Aide needed in Bayshore](https://carejobs.now/jobs/ideal-home-care-services/home-health-aide-needed-in-bayshore?utm_source=github&utm_medium=caregiver-jobs-list) | Islandia, NY | $19.75/hr | Nov 11 |
 | SYNERGY HomeCare (New York, NY) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-new-york-ny/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Nassau, NY | $19-$22/hr | Oct 29 |
 | Elite Healthcare Consultants | [Home Health Aide](https://carejobs.now/jobs/elite-healthcare-consultants/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Grahamsville, Gloversville and 6 more, NY | $18.65-$19/hr | Oct 29 |
+| Affirmed Home Care | [Certified Home Health Aide HHA](https://carejobs.now/jobs/affirmed-home-care/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens Village, NY | $20/hr | Oct 29 |
 | Peregrine Senior Living | [Home Health Aide (HHA)/ Personal Care Aide (PCA)](https://carejobs.now/jobs/peregrine-senior-living/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Skaneateles, NY | $20-$21/hr | Oct 29 |
-| Affirmed Home Care | [Certified Home Health Aide HHA](https://carejobs.now/jobs/affirmed-home-care/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens Village, NY | $19.5-$21/hr | Sep 15 |
 | Affirmed Home Care | [Home Health Aide Short Hours and Long Hours](https://carejobs.now/jobs/affirmed-home-care/home-health-aide-short-hours-and-long-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.65-$21/hr | Sep 14 |
 | East End Home Care | [Home Health Aide Needed in Greenport, Long Island](https://carejobs.now/jobs/east-end-home-care/home-health-aide-needed-in-greenport-long-island?utm_source=github&utm_medium=caregiver-jobs-list) | Greenport, NY |  | Aug 26 |
 | Visiting Nurse Services Westchester | [Home Health Aide](https://carejobs.now/jobs/visiting-nurse-services-westchester/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Congers, White Plains and 1 more, NY | $20-$23/hr | Dec 22 |
@@ -97,6 +97,11 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Castle Rock Home Care | [HHA/Home Health Aide needed for Deaf/HARD of Hearing Manhattan](https://carejobs.now/jobs/castle-rock-home-care/hha-home-health-aide-needed-for-deaf-hard-of-hearing-manhattan?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Oct 21 |
 | Cypress Garden Center for Nursing and Rehabilitation | [Home Health Aide (HHA)](https://carejobs.now/jobs/cypress-garden-center-for-nursing-and-rehabilitation/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, NY | $18-$20/hr | Oct 18 |
 | The Phoenix Rehabilitation and Nursing Center | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-phoenix-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $18 per hour | Oct 29 |
+| Always Compassionate Home Care | [Home Health Aide- Glen Cove](https://carejobs.now/jobs/always-compassionate-home-care/home-health-aide-glen-cove?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Cove, NY |  | Dec 30 |
+| Always Compassionate Home Care | [Home Health Aide/ Personal Care Aide- Babylon](https://carejobs.now/jobs/always-compassionate-home-care/home-health-aide-personal-care-aide-babylon?utm_source=github&utm_medium=caregiver-jobs-list) | Babylon, NY |  | Dec 30 |
+| Always Compassionate Home Care | [Home Health Aide/ Personal Care Aide- Brentwood](https://carejobs.now/jobs/always-compassionate-home-care/home-health-aide-personal-care-aide-brentwood?utm_source=github&utm_medium=caregiver-jobs-list) | Brentwood, NY |  | Dec 30 |
+| EOM Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/eom-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Smithtown, East Northport and 4 more, NY |  | Dec 30 |
+| Hospice & Palliative Care Buffalo | [Home Health Aide (HHA) and/or Certified Nurse Assistant (CNA)](https://carejobs.now/jobs/hospice-and-palliative-care-buffalo/home-health-aide-hha-and-or-certified-nurse-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Buffalo, NY | $21.25/hr | Dec 30 |
 | Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Vestal and Syracuse, NY |  | Dec 29 |
 | Affirmed Home Care | [Home Health Aide](https://carejobs.now/jobs/affirmed-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | New Rochelle, Oyster Bay and 14 more, NY |  | Dec 29 |
 | Right at Home South Shore Long Island | [HHA PCA Overnight Caregiver](https://carejobs.now/jobs/right-at-home-south-shore-long-island/hha-pca-overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Babylon, NY | $20 per hour | Dec 29 |
@@ -107,8 +112,6 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Affirmed Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/affirmed-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Valhalla and Brewster, NY | $21/hr | Dec 23 |
 | BAYADA Home Health Care | [Home Health Aide 12 Hours Hamptons](https://carejobs.now/jobs/bayada/home-health-aide-12-hours-hamptons?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton Bays, NY | $22-25/hr | Dec 22 |
 | Visiting Nurse Services Westchester | [Home Health Aide- Floater](https://carejobs.now/jobs/visiting-nurse-services-westchester/home-health-aide-floater?utm_source=github&utm_medium=caregiver-jobs-list) | White Plains, NY | $20-$23/hr | Dec 22 |
-| Always Compassionate Home Care | [Home Health Aide- Hempstead](https://carejobs.now/jobs/always-compassionate-home-care/home-health-aide-hempstead?utm_source=github&utm_medium=caregiver-jobs-list) | Hempstead, NY |  | Dec 21 |
-| Always Compassionate Home Care | [Home Health Aide- School/Pediatrics- Nassau County](https://carejobs.now/jobs/always-compassionate-home-care/home-health-aide-school-pediatrics-nassau-county?utm_source=github&utm_medium=caregiver-jobs-list) | Hicksville, NY |  | Dec 21 |
 | East End Home Care | [Home Health Aide Needed; Eastern Suffolk County Long Island](https://carejobs.now/jobs/east-end-home-care/home-health-aide-needed-eastern-suffolk-county-long-island?utm_source=github&utm_medium=caregiver-jobs-list) | Southold, NY | $20/hr | Dec 19 |
 | AHRC New York City | [Home Health Aide (HHA) Per-Diem - New York City](https://carejobs.now/jobs/ahrc-new-york-city/home-health-aide-hha-per-diem-new-york-city?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY | $20 per hour | Dec 18 |
 | Elara Caring | [Home Health Aide HHA - Willing to Train- Medford](https://carejobs.now/jobs/elara-caring/home-health-aide-hha-willing-to-train-medford?utm_source=github&utm_medium=caregiver-jobs-list) | Medford, NY | $19.10 per hour | Dec 18 |
@@ -127,26 +130,30 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | Brightview Senior Living | [Home Health Aide](https://carejobs.now/jobs/brightview-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Port Jefferson and Sayville, NY | $21.75-$25.75/hr | Dec 11 |
 | Sunrise Senior Living | [HHA](https://carejobs.now/jobs/sunrise-senior-living/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Dix Hills and New York, NY |  | Dec 11 |
 | Trinity Health | [Home Health Aide - Hospice - Full Time Days](https://carejobs.now/jobs/trinity-health/home-health-aide-hospice-full-time-days?utm_source=github&utm_medium=caregiver-jobs-list) | Catskill, NY | $18.65 - $22.70/ hour | Dec 11 |
-| Always Compassionate Home Care | [Certified Home Health Aide -East End (Long Island)](https://carejobs.now/jobs/always-compassionate-home-care/certified-home-health-aide-east-end-long-island?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton Bays, NY |  | Dec 10 |
-| Northwell Health | [Hospice Aide, Certified Home Health Aide - INN](https://carejobs.now/jobs/northwell-health/hospice-aide-certified-home-health-aide-inn?utm_source=github&utm_medium=caregiver-jobs-list) | Melville, NY | $25940-$37660/yr | Dec 9 |
-| Affirmed Home Care | [Russian-Speaking Home Health Aide (HHA) – Bilingual English/Russian](https://carejobs.now/jobs/affirmed-home-care/russian-speaking-home-health-aide-hha-bilingual-english-russian?utm_source=github&utm_medium=caregiver-jobs-list) | Manhattan, NY | $19.65-$20.00 Per Hour | Dec 9 |
 
 ## Direct support professionals
 
-**374 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.00 and $20.77, with $19.54 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
+**377 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $20.81, with $19.54 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-york?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The New York Foundling | [DSP - Per Diem - Queens Cluster \#18 (173rd St., 156th St.)](https://carejobs.now/jobs/the-new-york-foundling/dsp-per-diem-queens-cluster-18-173rd-st-156th-st?utm_source=github&utm_medium=caregiver-jobs-list) | New York | $19.54/hour | Oct 19 |
 | Springbrook | [Per Diem DSP](https://carejobs.now/jobs/springbrook/per-diem-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Norwich, Oneonta and 2 more, NY | $20/hr | Oct 7 |
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Port Washington, Woodbourne and 4 more, NY |  | Dec 30 |
+| Achieve Ny | [Direct Support Professional – Residential](https://carejobs.now/jobs/achieve-ny/direct-support-professional-residential?utm_source=github&utm_medium=caregiver-jobs-list) | Chittenango, Cortland and 4 more, NY | $22-$23/hr | Dec 30 |
+| Hillside Children's Center | [Direct Support Professional I](https://carejobs.now/jobs/hillside-childrens-center/direct-support-professional-i?utm_source=github&utm_medium=caregiver-jobs-list) | Orchard Park, Pittsford and 4 more, NY |  | Dec 30 |
+| Cardinal McCloskey Community Services | [Direct Support Professional- West Nyack IRA](https://carejobs.now/jobs/cardinal-mccloskey-community-services/direct-support-professional-west-nyack-ira?utm_source=github&utm_medium=caregiver-jobs-list) | West Nyack, NY | $17.46-$17.96/hr | Dec 30 |
+| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Syracuse and Binghamton, NY |  | Dec 30 |
+| Community Options | [Direct Support Professional (Floater)](https://carejobs.now/jobs/community-options/direct-support-professional-floater?utm_source=github&utm_medium=caregiver-jobs-list) | Queens Village, NY | $17.68-$19.80/hr | Dec 30 |
+| Community Options | [Direct Support Professional (Part-Time)](https://carejobs.now/jobs/community-options/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY | $12.50-$20/hr | Dec 30 |
+| HASC Center | [RHYTHM / OMH Division / CFASS Provider (DSP) \# 868dp46k7 CFSS](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-cfass-provider-dsp-868dp46k7-cfss?utm_source=github&utm_medium=caregiver-jobs-list) | Inwood, NY | $40/hour | Dec 30 |
+| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \# 86879t6p3](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-86879t6p3?utm_source=github&utm_medium=caregiver-jobs-list) | Staten Island, NY | $30/hour | Dec 30 |
+| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \#8687drhar](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-8687drhar?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $30/hour | Dec 30 |
 | ADAPT Community Network | [Habilitation Specialist - Manhattan (Mon-Fri, 8am-3:30pm)](https://carejobs.now/jobs/adapt-community-network/habilitation-specialist-manhattan-mon-fri-8am-3-30pm?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY | $27.25/hour | Dec 29 |
 | Epilepsy-Pralid | [Residential Direct Support Professional - Slocum (Ontario)](https://carejobs.now/jobs/epilepsy-pralid/residential-direct-support-professional-slocum-ontario?utm_source=github&utm_medium=caregiver-jobs-list) | Ontario, NY | $20.50/hr-$26.00/hr | Dec 29 |
 | Springbrook | [Part Time DSP Home and Community Based](https://carejobs.now/jobs/springbrook/part-time-dsp-home-and-community-based?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, Norwich and 13 more, NY | $17/hour | Dec 29 |
-| Community Options | [Direct Support Professional (Part-time)](https://carejobs.now/jobs/community-options/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY | $12.50-$20/hr | Dec 29 |
 | Hillside Children's Center | [Direct Support Professional I - Overnights](https://carejobs.now/jobs/hillside-childrens-center/direct-support-professional-i-overnights?utm_source=github&utm_medium=caregiver-jobs-list) | Clarence and Fairport, NY |  | Dec 28 |
 | Achieve Ny | [Direct Support Professional – Overnight](https://carejobs.now/jobs/achieve-ny/direct-support-professional-overnight?utm_source=github&utm_medium=caregiver-jobs-list) | Oneida, Madison and 2 more, NY | $22-$23/hr | Dec 28 |
-| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Syracuse and Binghamton, NY |  | Dec 28 |
-| Community Options | [Senior Direct Support Professional](https://carejobs.now/jobs/community-options/senior-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY |  | Dec 28 |
 | Access: Supports for Living | [Direct Support Professional 1 - Middletown, NY](https://carejobs.now/jobs/access-supports-for-living/direct-support-professional-1-middletown-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown, NY |  | Dec 27 |
 | Access: Supports for Living | [Direct Support Professional - Columbia/Greene County](https://carejobs.now/jobs/access-supports-for-living/direct-support-professional-columbia-greene-county?utm_source=github&utm_medium=caregiver-jobs-list) | Coxsackie, NY |  | Dec 27 |
 | Access: Supports for Living | [Direct Support Professional - Newburgh, NY](https://carejobs.now/jobs/access-supports-for-living/direct-support-professional-newburgh-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Newburgh, NY |  | Dec 27 |
@@ -156,10 +163,6 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | AHRC New York City | [DSP Hiring Event - Staten Island](https://carejobs.now/jobs/ahrc-new-york-city/dsp-hiring-event-staten-island?utm_source=github&utm_medium=caregiver-jobs-list) | Staten Island, NY | $20-$20.36 per hour | Dec 23 |
 | InTandem | [Direct Support Professional - Day Hab - Allegany](https://carejobs.now/jobs/intandem/direct-support-professional-day-hab-allegany?utm_source=github&utm_medium=caregiver-jobs-list) | Allegany, NY | $17 per hour | Dec 23 |
 | Center for Disability Services | [Senior Direct Support Professional-Adult Day Program](https://carejobs.now/jobs/center-for-disability-services/senior-direct-support-professional-adult-day-program?utm_source=github&utm_medium=caregiver-jobs-list) | Albany and Glenville, NY | $19.62 - $24.29/hour | Dec 23 |
-| HASC Center | [RHYTHM / OMH Division / CFASS Provider (DSP) \# 868dp46k7 CFSS](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-cfass-provider-dsp-868dp46k7-cfss?utm_source=github&utm_medium=caregiver-jobs-list) | Inwood, NY | $40/hour | Dec 23 |
-| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \#8687drhar](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-8687drhar?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $30/hour | Dec 23 |
-| HASC Center | [RHYTHM / OMH Division / Respite Provider (DSP) \# 868bhxhtx](https://carejobs.now/jobs/hasc-center/rhythm-omh-division-respite-provider-dsp-868bhxhtx?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $30/hour | Dec 23 |
-| Achieve Ny | [Direct Support Professional – Residential](https://carejobs.now/jobs/achieve-ny/direct-support-professional-residential?utm_source=github&utm_medium=caregiver-jobs-list) | Cortland, Owego and 3 more, NY | $22-$23/hr | Dec 22 |
 | Family Service League | [Residential Support Specialist](https://carejobs.now/jobs/family-service-league/residential-support-specialist?utm_source=github&utm_medium=caregiver-jobs-list) | Smithtown, Port Jefferson and 3 more, NY |  | Dec 22 |
 | Epilepsy-Pralid | [Community Services Direct Support Professional-Broome](https://carejobs.now/jobs/epilepsy-pralid/community-services-direct-support-professional-broome?utm_source=github&utm_medium=caregiver-jobs-list) | Endicott, NY | $19.00 - $24.00 /hr | Dec 22 |
 | InTandem | [Direct Support Professional - Olean/Allegany - Various Schedules](https://carejobs.now/jobs/intandem/direct-support-professional-olean-allegany-various-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Olean and Allegany, NY |  | Dec 22 |
@@ -176,7 +179,4 @@ Jump to: [Caregivers](#caregivers) (388), [Home health aides](#home-health-aides
 | The Arc Ontario | [Direct Support Professional - JET](https://carejobs.now/jobs/the-arc-ontario/direct-support-professional-jet?utm_source=github&utm_medium=caregiver-jobs-list) | Canandaigua, NY | $18.54-$19.75/hr | Dec 16 |
 | The Arc Jefferson-St. Lawrence | [Residential Direct Support Professional](https://carejobs.now/jobs/the-arc-jefferson-st-lawrence/residential-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Gouverneur, Canton and 1 more, NY | $19-$23.05/hr | Dec 15 |
 | Cardinal McCloskey Community Services | [Direct Support Professional- Locust IRA](https://carejobs.now/jobs/cardinal-mccloskey-community-services/direct-support-professional-locust-ira?utm_source=github&utm_medium=caregiver-jobs-list) | Ossining, NY | $17.46-$17.96/hr | Dec 15 |
-| The Arc Jefferson-St. Lawrence | [Universal Direct Support Professional](https://carejobs.now/jobs/the-arc-jefferson-st-lawrence/universal-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Watertown, Adams and 2 more, NY | $19.26-$23.38/hr | Dec 13 |
-| The New York Foundling | [DSP - Schenck Court](https://carejobs.now/jobs/the-new-york-foundling/dsp-schenck-court?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.54/hour | Dec 12 |
-| Hillside Children's Center | [Direct Support Professional III](https://carejobs.now/jobs/hillside-childrens-center/direct-support-professional-iii?utm_source=github&utm_medium=caregiver-jobs-list) | West Seneca, Pittsford and 1 more, NY |  | Dec 11 |
 

@@ -7,7 +7,7 @@ description: "62 open caregiver and home health aide jobs in Maine, at Katahdin 
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Caregivers](#caregivers) (27), [Home health aides](#home-health-aides)
 
 ## Caregivers
 
-**27 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.62 and $20.44, with $19.75 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/maine?utm_source=github&utm_medium=caregiver-jobs-list).
+**27 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.62 and $20.44, with $19.75 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/maine?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Oakland, Brunswick and 1 more, ME |  | Dec 30 |
 | Bridge Senior Living | [3rd Shift Care Associate (PSS) - Scarborough, ME](https://carejobs.now/jobs/bridge-senior-living/3rd-shift-care-associate-pss-scarborough-me?utm_source=github&utm_medium=caregiver-jobs-list) | Scarborough, ME | $18-$19.93/hr | Dec 29 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Oakland, Brunswick and 1 more, ME |  | Dec 29 |
 | Arcadia New England Home Care | [Personal Care Aide (PSS or CNA)](https://carejobs.now/jobs/arcadia-new-england-home-care/personal-care-aide-pss-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Saco, Biddeford and 7 more, ME | $18-$19/hr | Dec 29 |
 | Professional Care Match | [Hourly Caregiver](https://carejobs.now/jobs/professional-care-match/hourly-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | York, ME | $18-$22/hr | Dec 29 |
 | Extended Family of Maine | [Caregiver](https://carejobs.now/jobs/extended-family-of-maine/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wells, Kittery and 9 more, ME | $17-$20/hr | Dec 18 |
@@ -46,23 +46,23 @@ Jump to: [Caregivers](#caregivers) (27), [Home health aides](#home-health-aides)
 
 ## Home health aides
 
-**5 open in Maine. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/maine?utm_source=github&utm_medium=caregiver-jobs-list).
+**5 open in Maine. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/maine?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Northern Light Health | [Home Health Aide/CNA](https://carejobs.now/jobs/northern-light-health/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | South Portland, Presque Isle and 2 more, ME |  | Oct 29 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Scarborough, ME |  | Dec 13 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Scarborough, ME |  | Dec 31 |
 | Affinity Hospice Management | [Hospice Aid HHA](https://carejobs.now/jobs/affinity-hospice-management/hospice-aid-hha?utm_source=github&utm_medium=caregiver-jobs-list) | South Portland, ME |  | Oct 29 |
 | Affinity Hospice Management | [Hospice Aide](https://carejobs.now/jobs/affinity-hospice-management/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Orono, Bridgton and 3 more, ME |  | Oct 29 |
 | Northern Light Health | [Home Health Aide/CNA - Aroostook House of Comfort](https://carejobs.now/jobs/northern-light-health/home-health-aide-cna-aroostook-house-of-comfort?utm_source=github&utm_medium=caregiver-jobs-list) | Presque Isle, ME |  | Jul 24 |
 
 ## Direct support professionals
 
-**30 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.38 and $21.50, with $20.08 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/maine?utm_source=github&utm_medium=caregiver-jobs-list).
+**30 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.38 and $21.50, with $20.08 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/maine?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Winthrop, Westbrook and 10 more, ME |  | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Winthrop, Westbrook and 10 more, ME |  | Dec 30 |
 | Katahdin Friends | [Full-Time DSP - (Lincoln)](https://carejobs.now/jobs/katahdin-friends/full-time-dsp-lincoln?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, ME | $19.63-$20.52/hr | Dec 23 |
 | Katahdin Friends | [Full-Time DSP (Lincoln/Mattawamkeag)](https://carejobs.now/jobs/katahdin-friends/full-time-dsp-lincoln-mattawamkeag?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, ME | $19.63-$20.52/hr | Dec 23 |
 | Katahdin Friends | [Part-Time DSP (Lincoln/Howland)](https://carejobs.now/jobs/katahdin-friends/part-time-dsp-lincoln-howland?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, ME | $19.63-$20.52/hr | Dec 23 |
@@ -75,13 +75,13 @@ Jump to: [Caregivers](#caregivers) (27), [Home health aides](#home-health-aides)
 | Family First Developmental Disability Solutions | [DSP Wanted !! Damariscotta Area - 24 hours/week - $22 /Hour](https://carejobs.now/jobs/family-first-developmental-disability-solutions/dsp-wanted-damariscotta-area-24-hours-week-22-hour?utm_source=github&utm_medium=caregiver-jobs-list) | Damariscotta, ME | $22-$25/hr | Oct 20 |
 | UCP of Maine | [Direct Support Professional ( DSP ) Day Position](https://carejobs.now/jobs/ucp-of-maine/direct-support-professional-dsp-day-position?utm_source=github&utm_medium=caregiver-jobs-list) | Brewer, ME | $16.89-$18.65/hr | Oct 20 |
 | UCP of Maine | [Direct Support Professional ( DSP ) Overnights](https://carejobs.now/jobs/ucp-of-maine/direct-support-professional-dsp-overnights?utm_source=github&utm_medium=caregiver-jobs-list) | Brewer, ME | $16.89-$18.65/hr | Oct 20 |
+| Independence Association | [Direct Support Professional - Community Living](https://carejobs.now/jobs/independence-association/direct-support-professional-community-living?utm_source=github&utm_medium=caregiver-jobs-list) | Brunswick, ME | $18.25-$20.75/hr | Oct 19 |
+| The Opportunity Alliance | [Mental Health Direct Care Professionals - Residential](https://carejobs.now/jobs/the-opportunity-alliance/mental-health-direct-care-professionals-residential?utm_source=github&utm_medium=caregiver-jobs-list) | Portland and South Portland, ME | $21.50/hour | Oct 19 |
 | The Opportunity Alliance | [Relief Mental Health Direct Care Professionals (RST) - Ray House - per diem](https://carejobs.now/jobs/the-opportunity-alliance/relief-mental-health-direct-care-professionals-rst-ray-house-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | South Portland, ME | $21.50/hour | Oct 19 |
 | Morrison Center | [Per Diem Direct Support Professional, Scarborough, Maine](https://carejobs.now/jobs/morrison-center/per-diem-direct-support-professional-scarborough-maine?utm_source=github&utm_medium=caregiver-jobs-list) | Scarborough, ME | $20-$27/hr | Oct 14 |
-| Independence Association | [Direct Support Professional - Community Living](https://carejobs.now/jobs/independence-association/direct-support-professional-community-living?utm_source=github&utm_medium=caregiver-jobs-list) | Brunswick, ME | $18.25-$20.75/hr | Oct 12 |
 | Independence Association | [Direct Support Professional - Community Based - Full Time](https://carejobs.now/jobs/independence-association/direct-support-professional-community-based-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Brunswick, ME | $18.25-$20.75/hr | Oct 12 |
 | Independence Association | [Direct Support Professional - Residential](https://carejobs.now/jobs/independence-association/direct-support-professional-residential?utm_source=github&utm_medium=caregiver-jobs-list) | Brunswick, ME | $16-$19/hr | Oct 12 |
 | The Opportunity Alliance | [Full-Time, Mental Health Direct Care Professionals (RST) - The Bridge](https://carejobs.now/jobs/the-opportunity-alliance/full-time-mental-health-direct-care-professionals-rst-the-bridge?utm_source=github&utm_medium=caregiver-jobs-list) | Portland, ME | $21.50/hour | Sep 15 |
-| The Opportunity Alliance | [Mental Health Direct Care Professionals - Residential](https://carejobs.now/jobs/the-opportunity-alliance/mental-health-direct-care-professionals-residential?utm_source=github&utm_medium=caregiver-jobs-list) | Portland and South Portland, ME | $21.50/hour | Sep 15 |
 | Pine Tree Society | [Direct Support Professional](https://carejobs.now/jobs/pine-tree-society/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn and Scarborough, ME | $17.5-$20.5/hr | Jun 11 |
 | LEAP Life Enrichment Advancing People | [Direct Support Professional - Part Time](https://carejobs.now/jobs/leap-life-enrichment-advancing-people/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, ME | $17-$19/hr | Nov 6, 2024 |
 | LEAP Life Enrichment Advancing People | [Direct Support Professional - Relief](https://carejobs.now/jobs/leap-life-enrichment-advancing-people/direct-support-professional-relief?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, ME | $17-$19/hr | Sep 21, 2023 |

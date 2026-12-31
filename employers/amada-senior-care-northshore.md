@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Amada Senior Care Nort
 
 # Amada Senior Care NorthShore: caregiver and home health aide jobs (2027)
 
-**13 open caregiver and home health aide jobs at Amada Senior Care NorthShore on this list. Updated Dec 30, 2026.** [Amada Senior Care NorthShore on CareJobs.Now](https://carejobs.now/employers/amada-senior-care-northshore?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**13 open caregiver and home health aide jobs at Amada Senior Care NorthShore on this list. Updated Dec 31, 2026.** [Amada Senior Care NorthShore on CareJobs.Now](https://carejobs.now/employers/amada-senior-care-northshore?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -21,8 +21,8 @@ description: "Open caregiver and home health aide jobs at Amada Senior Care Nort
 | [LIVE-IN Caregiver/HHA/CNA](https://carejobs.now/jobs/amada-senior-care-northshore/live-in-caregiver-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Chicago, IL | $16.50 - $18.00 per hour | Oct 29 |
 | [Transfer Experience Required - Caregiver](https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Riverside, IL | $16.50 - $18.00 per hour | Oct 29 |
 | [Transfer Experience Required -- Caregiver / CNA](https://carejobs.now/jobs/amada-senior-care-northshore/transfer-experience-required-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Glenview, IL | $16.50 - $18.00 per hour | Oct 29 |
-| [Calling Top Female Caregivers To Join Our Team](https://carejobs.now/jobs/amada-senior-care-northshore/calling-top-female-caregivers-to-join-our-team?utm_source=github&utm_medium=caregiver-jobs-list) | West Chicago, Elmhurst and 2 more, IL | $18.00 - $20.00 per hour | Dec 29 |
-| [Caregivers - Pick Your Hours](https://carejobs.now/jobs/amada-senior-care-northshore/caregivers-pick-your-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Deerfield, Winnetka and 18 more, IL |  | Dec 29 |
-| [Female Caregivers - Hiring Now](https://carejobs.now/jobs/amada-senior-care-northshore/female-caregivers-hiring-now?utm_source=github&utm_medium=caregiver-jobs-list) | Skokie, IL | $18.00 - $20.00 per hour | Dec 29 |
+| [3 Hour Shifts - Caregiver](https://carejobs.now/jobs/amada-senior-care-northshore/3-hour-shifts-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Skokie, IL | $16.50 - $18.00 per hour | Dec 30 |
+| [7AM-7PM Caregiver - Amada Senior Care Northshore](https://carejobs.now/jobs/amada-senior-care-northshore/7am-7pm-caregiver-amada-senior-care-northshore?utm_source=github&utm_medium=caregiver-jobs-list) | Lake Bluff, IL | $16.50 - $18.00 per hour | Dec 30 |
+| [7PM-10PM CAREGIVER](https://carejobs.now/jobs/amada-senior-care-northshore/7pm-10pm-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hinsdale, IL | $16.50 - $18.00 per hour | Dec 30 |
 | [Home Health Aide - Hiring Now](https://carejobs.now/jobs/amada-senior-care-northshore/home-health-aide-hiring-now?utm_source=github&utm_medium=caregiver-jobs-list) | Oak Brook, IL | $18.00 - $20.00 per hour | Dec 11 |
 | [Home Health Aide-Driver needed](https://carejobs.now/jobs/amada-senior-care-northshore/home-health-aide-driver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Skokie, IL | $16.50 - $18.00 per hour | Nov 9 |

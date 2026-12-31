@@ -5,16 +5,15 @@ description: "Open caregiver and home health aide jobs at VitalCaring, with the 
 
 # VitalCaring: caregiver and home health aide jobs (2027)
 
-**11 open caregiver and home health aide jobs at VitalCaring on this list. Updated Dec 30, 2026.** [VitalCaring on CareJobs.Now](https://carejobs.now/employers/vitalcaring?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**10 open caregiver and home health aide jobs at VitalCaring on this list. Updated Dec 31, 2026.** [VitalCaring on CareJobs.Now](https://carejobs.now/employers/vitalcaring?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Home Health Aide](https://carejobs.now/jobs/vitalcaring/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wiggins, MS |  | Dec 2 |
-| [Hospice Aide - PRN - Mobile County](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-mobile-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mobile, AL |  | Nov 18 |
 | [Home Health Aide HHA](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Steubenville, OH |  | Oct 16 |
 | [Home Health Aide, HHA - PRN](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Joplin and Springfield, MO |  | Sep 9 |
 | [Home Health Aide (HHA) - PRN - Beaumont](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn-beaumont?utm_source=github&utm_medium=caregiver-jobs-list) | Beaumont, TX |  | Aug 10 |

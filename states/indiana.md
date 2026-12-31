@@ -1,55 +1,54 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Indiana (2027)"
-description: "497 open caregiver and home health aide jobs in Indiana, at Dungarvin, Right At Home Indianapolis West, Village Caregiving and others, with the pay each posting states. Updated every day."
+description: "496 open caregiver and home health aide jobs in Indiana, at Dungarvin, Right At Home Indianapolis West, Village Caregiving and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Indiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (17), [Fort Wayne](../cities/fort-wayne-in.md) (10), [South Bend](../cities/south-bend-in.md) (9), [Valparaiso](../cities/valparaiso-in.md) (9), [Lafayette](../cities/lafayette-in.md) (7), [Fishers](../cities/fishers-in.md) (5), [Richmond](../cities/richmond-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (18), [South Bend](../cities/south-bend-in.md) (11), [Fort Wayne](../cities/fort-wayne-in.md) (8), [Valparaiso](../cities/valparaiso-in.md) (8), [Lafayette](../cities/lafayette-in.md) (7), [Greenwood](../cities/greenwood-in.md) (5)
 
-Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides) (134), [Direct support professionals](#direct-support-professionals) (78)
+Jump to: [Caregivers](#caregivers) (286), [Home health aides](#home-health-aides) (133), [Direct support professionals](#direct-support-professionals) (77)
 
 ## Caregivers
 
-**285 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $16.50, with $16.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**286 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.50 and $16.50, with $16.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Community Home Health Care & CIHC | [Caregiver HHA/CNA](https://carejobs.now/jobs/community-home-health-care-and-cihc/caregiver-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, IN |  | Dec 4 |
-| Dungarvin | [Caregiver](https://carejobs.now/jobs/dungarvin/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, South Bend and 1 more, IN |  | Dec 30 |
-| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brownsburg and Plainfield, IN |  | Dec 30 |
+| Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Seymour, Linton and 5 more, IN |  | Dec 30 |
+| Village Caregiving | [Caregiver Weekends](https://carejobs.now/jobs/village-caregiving/caregiver-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Bloomington, IN | $16-$18/hr | Dec 30 |
+| Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Batesville and 21 more, IN |  | Dec 30 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Wabash and 19 more, IN |  | Dec 30 |
+| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mishawaka, IN |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Muncie and 17 more, IN |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| CorsoCare | [Caregiver](https://carejobs.now/jobs/corsocare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Zionsville and 4 more, IN |  | Dec 30 |
+| Elara Caring | [Lead Caregiver - PRN/On-Call](https://carejobs.now/jobs/elara-caring/lead-caregiver-prn-on-call?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, IN |  | Dec 30 |
+| Firefly Home Care | [Part-time Caregiver](https://carejobs.now/jobs/firefly-home-care/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Foraker, IN | $15-$19/hr | Dec 30 |
 | Maxim Healthcare Services | [PCA (Personal Care Assistant)](https://carejobs.now/jobs/maxim-healthcare-services/pca-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Boonville, IN |  | Dec 30 |
-| Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rising Sun, Madison and 7 more, IN |  | Dec 29 |
-| Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Batesville, Fort Wayne and 20 more, IN |  | Dec 29 |
-| Village Caregiving | [Home Caregiver](https://carejobs.now/jobs/village-caregiving/home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | North Vernon, IN | $14-$20/hr | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Wabash and 19 more, IN |  | Dec 29 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, New Albany and 18 more, IN |  | Dec 29 |
+| Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Fishers and Lawrenceburg, IN | $12-$21.50/hr | Dec 30 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Carmel, IN |  | Dec 30 |
+| Dungarvin | [Caregiver](https://carejobs.now/jobs/dungarvin/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, South Bend and 1 more, IN |  | Dec 29 |
 | Comfort Keepers | [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Portage, La Porte and 1 more, IN |  | Dec 29 |
 | Assisting Hands Home Care | [Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Plainfield, IN |  | Dec 29 |
 | Assisting Hands Home Care | [In Home Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Portage, IN | $14-$25/hr | Dec 29 |
-| CorsoCare | [Caregiver](https://carejobs.now/jobs/corsocare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, Fishers and 4 more, IN |  | Dec 29 |
-| Elara Caring | [Lead Caregiver - PRN/On-Call](https://carejobs.now/jobs/elara-caring/lead-caregiver-prn-on-call?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, IN |  | Dec 29 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Carmel, IN |  | Dec 29 |
 | Assisting Hands Home Care | [Experienced Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Merrillville, IN | $14-$20/hr | Dec 28 |
 | Theracare | [PCA - Personal Care Assistant](https://carejobs.now/jobs/theracare/pca-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Warsaw and Tipton, IN | $14.25-$16/hr | Dec 28 |
 | Senior Helpers | [Caregiver/CNA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Michigan City and Merrillville, IN |  | Dec 28 |
-| Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mishawaka, IN |  | Dec 28 |
 | Right at Home Indianapolis Southeast, IN | [CareGiver Wanted For The Franklin IN Area](https://carejobs.now/jobs/right-at-home-indianapolis-southeast-in/caregiver-wanted-for-the-franklin-in-area?utm_source=github&utm_medium=caregiver-jobs-list) | Franklin, IN | $16/hr | Dec 28 |
 | Right at Home Indianapolis Southeast, IN | [Personal Care Attendant needed for the Trafalgar location](https://carejobs.now/jobs/right-at-home-indianapolis-southeast-in/personal-care-attendant-needed-for-the-trafalgar-location?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN | $16/hr | Dec 28 |
-| Dungarvin | [Administrative Coordinator (Disabilities Caregiver)](https://carejobs.now/jobs/dungarvin/administrative-coordinator-disabilities-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Portage, La Porte and 16 more, IN |  | Dec 28 |
-| Elara Caring | [Caregiver Personal Care Aide PCA](https://carejobs.now/jobs/elara-caring/caregiver-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, Plainfield and 3 more, IN |  | Dec 28 |
 | Franciscan Health | [Personal Care Attendant PACE](https://carejobs.now/jobs/franciscan-health/personal-care-attendant-pace?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwood, Lafayette and 1 more, IN |  | Dec 28 |
-| Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Lawrenceburg and Fishers, IN | $12-$21.50/hr | Dec 28 |
 | Right At Home Indianapolis West | [Caregivers/ HHA/CNA Wanted! Weekly Pay](https://carejobs.now/jobs/right-at-home-indianapolis-west/caregivers-hha-cna-wanted-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Cumberland, Clermont and 4 more, IN |  | Dec 28 |
 | Sunrise Senior Living | [Care Manager FT Day shift](https://carejobs.now/jobs/sunrise-senior-living/care-manager-ft-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Carmel, IN |  | Dec 28 |
 | Sunrise Senior Living | [Care Manager PT evening shift](https://carejobs.now/jobs/sunrise-senior-living/care-manager-pt-evening-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Carmel, IN |  | Dec 28 |
+| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brownsburg and Plainfield, IN |  | Dec 25 |
 | Homewatch CareGivers | [Caregiver](https://carejobs.now/jobs/homewatch-caregivers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brownsburg, IN |  | Dec 24 |
 | Senior Helpers | [Part - Time Caregiver](https://carejobs.now/jobs/senior-helpers/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN | $15-$24/hr | Dec 23 |
 | Right At Home Indianapolis West | [Immediate Hire!!! Male Caregiver Needed](https://carejobs.now/jobs/right-at-home-indianapolis-west/immediate-hire-male-caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN |  | Dec 23 |
@@ -58,6 +57,7 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 | Firefly Home Care | [Caregiver Needed](https://carejobs.now/jobs/firefly-home-care/caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN | $15-$19/hr | Dec 22 |
 | Firefly Home Care | [Urgently Hiring Caregivers-Days, Evenings, Overnights Available](https://carejobs.now/jobs/firefly-home-care/urgently-hiring-caregivers-days-evenings-overnights-available?utm_source=github&utm_medium=caregiver-jobs-list) | Middlebury, IN | $15-$19/hr | Dec 22 |
 | Dungarvin | [Caregiver Float - $1500 Sign-on Bonus](https://carejobs.now/jobs/dungarvin/caregiver-float-1500-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Flora and Logansport, IN |  | Dec 21 |
+| Dungarvin | [Lead Caregiver](https://carejobs.now/jobs/dungarvin/lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, IN |  | Dec 21 |
 | Hendricks Regional Health | [Resident Assistant Cypress Manor Full Time](https://carejobs.now/jobs/hendricks-regional-health/resident-assistant-cypress-manor-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Danville, IN |  | Dec 18 |
 | Right at Home - Louisville/Indiana | [Now Hiring: New Albany, IN / Part-Time Caregivers - New Albany, IN](https://carejobs.now/jobs/right-at-home-louisville-indiana/now-hiring-new-albany-in-part-time-caregivers-new-albany-in?utm_source=github&utm_medium=caregiver-jobs-list) | New Albany, IN | $15.5-$16.5/hr | Dec 18 |
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Avon and Indianapolis, IN |  | Dec 17 |
@@ -65,7 +65,7 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**134 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $17.00, with $16.50 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**133 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.00 and $17.00, with $16.50 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -81,19 +81,20 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 | Trilogy Health Services | [Certified Home Health Aide (HHA)](https://carejobs.now/jobs/trilogy-health-services/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Monticello, Delphi and 16 more, IN |  | Dec 16 |
 | The Wyndmoor of Castleton | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-wyndmoor-of-castleton/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN | $17-$18/hr | Oct 29 |
 | Benchmark Human Services-IN | [Home Health Aide (HHA) / Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/benchmark-human-services-in/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso and Kendallville, IN | $16/hr | Oct 23 |
+| PurposeCare | [Home Health Aide](https://carejobs.now/jobs/purposecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Jeffersonville, Lafayette and 3 more, IN |  | Dec 31 |
+| Luminary Hospice | [Hospice Aide](https://carejobs.now/jobs/luminary-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Lafayette and 1 more, IN |  | Dec 30 |
+| Senior Home Companions | [1 on 1 In Home CNA, HHA, or Caregiver - Flexible Schedules](https://carejobs.now/jobs/senior-home-companions/1-on-1-in-home-cna-hha-or-caregiver-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwood and Franklin, IN |  | Dec 30 |
 | PurposeCare | [On Call Home Health Aide-Madison and Delaware Counties, Indiana](https://carejobs.now/jobs/purposecare/on-call-home-health-aide-madison-and-delaware-counties-indiana?utm_source=github&utm_medium=caregiver-jobs-list) | Anderson, IN |  | Dec 30 |
 | Assisting Hands Home Care | [Home Care Aide](https://carejobs.now/jobs/assisting-hands-home-care/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Highland, IN | $14-$26/hr | Dec 28 |
 | Village Caregiving | [Home Health Aide](https://carejobs.now/jobs/village-caregiving/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Madison, IN |  | Dec 28 |
 | Vertical Home Health | [Home Health Aide](https://carejobs.now/jobs/vertical-home-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Noblesville, Greenwood and 15 more, IN |  | Dec 28 |
 | PurposeCare | [Home Health Aide- Greenwood](https://carejobs.now/jobs/purposecare/home-health-aide-greenwood?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwood, IN |  | Dec 26 |
-| PurposeCare | [Home Health Aide](https://carejobs.now/jobs/purposecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, South Bend and 3 more, IN |  | Dec 23 |
 | Luminary Hospice | [PRN Hospice Aide](https://carejobs.now/jobs/luminary-hospice/prn-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend and Lafayette, IN |  | Dec 22 |
 | Right At Home Indianapolis West | [NOW HIRING: CNA / HHA / Caregivers / Fishers Indiana / Flexible Shifts !](https://carejobs.now/jobs/right-at-home-indianapolis-west/now-hiring-cna-hha-caregivers-fishers-indiana-flexible-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Fishers, IN |  | Dec 22 |
 | Right At Home Indianapolis West | [NOW HIRING! CNA / HHA / Caregivers / North Indiana / Flexible Shifts!](https://carejobs.now/jobs/right-at-home-indianapolis-west/now-hiring-cna-hha-caregivers-north-indiana-flexible-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Noblesville, IN |  | Dec 22 |
 | Elara Caring | [Certified Home Health Aide](https://carejobs.now/jobs/elara-caring/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Mishawaka, IN |  | Dec 21 |
 | Trinity Health | [Home Health Aide](https://carejobs.now/jobs/trinity-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Mishawaka, IN |  | Dec 18 |
 | Right At Home Indianapolis West | [Now Hiring! CNA / HHA / Caregivers / North Indianapolis / Flexible Schedules](https://carejobs.now/jobs/right-at-home-indianapolis-west/now-hiring-cna-hha-caregivers-north-indianapolis-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN |  | Dec 17 |
-| Luminary Hospice | [Hospice Aide](https://carejobs.now/jobs/luminary-hospice/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette and Warsaw, IN |  | Dec 16 |
 | Village Caregiving | [HHA/CNA/Caregiver Monrovia Weekends](https://carejobs.now/jobs/village-caregiving/hha-cna-caregiver-monrovia-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Monrovia, IN | $17-$19/hr | Dec 16 |
 | Village Caregiving | [HHA/CNA/Caregiver Overnights West Side](https://carejobs.now/jobs/village-caregiving/hha-cna-caregiver-overnights-west-side?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN | $16-$18/hr | Dec 15 |
 | CommonSpirit Health | [Home Health Aide](https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus, IN | $17.24-$27.35/hr | Dec 14 |
@@ -116,17 +117,15 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**78 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.25 and $18.05, with $17.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**77 open in Indiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.25 and $18.05, with $17.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Franklin and 4 more, IN |  | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, Indianapolis and 23 more, IN |  | Dec 29 |
+| Dungarvin | [Direct support professional (DSP)/ Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Jeffersonville, Seymour and 23 more, IN |  | Dec 30 |
+| Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Franklin and 4 more, IN |  | Dec 29 |
 | Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, New Haven and 1 more, IN |  | Dec 29 |
-| Dungarvin | [Direct Support Professional (DSP) / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN |  | Dec 28 |
 | Dungarvin | [Direct Support Professional / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Shelbyville, IN |  | Dec 28 |
-| AW Holdings | [Direct Support Professional, DSP](https://carejobs.now/jobs/aw-holdings/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Columbus and 8 more, IN | $15-$25/hr | Dec 23 |
-| Benchmark Human Services-IN | [Direct Support Professional, DSP](https://carejobs.now/jobs/benchmark-human-services-in/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Columbus and 8 more, IN | $15-$18/hr | Dec 23 |
 | Mosaic | [TEMPORARY Direct Support Professional](https://carejobs.now/jobs/mosaic/temporary-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Elkhart and 1 more, IN |  | Dec 23 |
 | AW Holdings | [DSP Career Coach](https://carejobs.now/jobs/aw-holdings/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond and Fort Wayne, IN | $15-$16/hr | Dec 18 |
 | Benchmark Human Services-IN | [DSP Career Coach](https://carejobs.now/jobs/benchmark-human-services-in/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond and Fort Wayne, IN | $15-$16/hr | Dec 18 |
@@ -149,9 +148,11 @@ Jump to: [Caregivers](#caregivers) (285), [Home health aides](#home-health-aides
 | The Arc of LaGrange County | [Direct Support Professional Caregiver Paid training](https://carejobs.now/jobs/the-arc-of-lagrange-county/direct-support-professional-caregiver-paid-training?utm_source=github&utm_medium=caregiver-jobs-list) | Howe, IN | $17-$19/hr | Nov 11 |
 | Logan Community Resources | [Direct Support Professional (DSP) - Life Enrichment & Employment Pathways](https://carejobs.now/jobs/logan-community-resources/direct-support-professional-dsp-life-enrichment-employment-pathways?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN |  | Oct 28 |
 | Logan Community Resources | [Residential Direct Support Professional (DSP)](https://carejobs.now/jobs/logan-community-resources/residential-direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN | $15.00 per hour | Oct 27 |
+| AW Holdings | [Direct Support Professional, DSP](https://carejobs.now/jobs/aw-holdings/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Marion and 8 more, IN | $15-$25/hr | Oct 20 |
 | Opportunity Enterprises | [Direct Support Professional (DSP)- Respite](https://carejobs.now/jobs/opportunity-enterprises/direct-support-professional-dsp-respite?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso, IN | $18.5/hr | Oct 20 |
 | Opportunities for Positive Growth | [Direct Support Professional - Mon-Fri 3p-6p](https://carejobs.now/jobs/opportunities-for-positive-growth/direct-support-professional-mon-fri-3p-6p?utm_source=github&utm_medium=caregiver-jobs-list) | Kokomo, IN | $17/hr | Oct 20 |
 | Logan Community Resources | [Direct Support Professional (DSP) - Wellness](https://carejobs.now/jobs/logan-community-resources/direct-support-professional-dsp-wellness?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN |  | Oct 19 |
+| Benchmark Human Services-IN | [Direct Support Professional, DSP](https://carejobs.now/jobs/benchmark-human-services-in/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Marion and 8 more, IN | $15-$18/hr | Oct 19 |
 | Circle City ABA | [Direct Support Professional](https://carejobs.now/jobs/circle-city-aba/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Fishers, Indianapolis and 6 more, IN | $20/hr | Oct 7 |
 | Supportive Community Innovations | [Direct Support Professional (Caregiver)](https://carejobs.now/jobs/supportive-community-innovations/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Vincennes and 1 more, IN | $17/hr | Oct 7 |
 | Opportunities for Positive Growth | [Direct Support Professional - PT Day shift 8a-3p Sun-Wed](https://carejobs.now/jobs/opportunities-for-positive-growth/direct-support-professional-pt-day-shift-8a-3p-sun-wed?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, IN | $17/hr | Sep 24 |

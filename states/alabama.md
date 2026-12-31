@@ -1,23 +1,23 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Alabama (2027)"
-description: "344 open caregiver and home health aide jobs in Alabama, at Huntsville Hospital Health System, Helping Hearts USA, A Touch of Love Home Care and others, with the pay each posting states. Updated every day."
+description: "343 open caregiver and home health aide jobs in Alabama, at Huntsville Hospital Health System, Helping Hearts USA, A Touch of Love Home Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntsville](../cities/huntsville-al.md) (22), [Birmingham](../cities/birmingham-al.md) (6)
+By city: [Huntsville](../cities/huntsville-al.md) (21), [Birmingham](../cities/birmingham-al.md) (5)
 
-Jump to: [Caregivers](#caregivers) (317), [Home health aides](#home-health-aides) (27)
+Jump to: [Caregivers](#caregivers) (317), [Home health aides](#home-health-aides) (26)
 
 ## Caregivers
 
-**317 open in Alabama. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $14.00 and $15.00, with $14.00 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
+**317 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $14.00 and $15.00, with $14.00 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -44,11 +44,10 @@ Jump to: [Caregivers](#caregivers) (317), [Home health aides](#home-health-aides
 | Huntsville Hospital Health System | [Patient Care Aide II - HK - Patient Care Services - PRN - Shift Varies](https://carejobs.now/jobs/hh-health-system/patient-care-aide-ii-hk-patient-care-services-prn-shift-varies?utm_source=github&utm_medium=caregiver-jobs-list) | Sheffield, AL |  | Oct 19 |
 | Huntsville Hospital Health System | [Patient Care Aide, Marshall Medical Centers South, ICU, PRN, Days](https://carejobs.now/jobs/hh-health-system/patient-care-aide-marshall-medical-centers-south-icu-prn-days?utm_source=github&utm_medium=caregiver-jobs-list) | Boaz, AL |  | Oct 19 |
 | Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Homewood, AL |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, Guntersville and 4 more, AL |  | Dec 29 |
-| Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Holly Pond, Baileyton and 1 more, AL |  | Dec 29 |
+| Phoenix Senior Living | [Resident Care Associate](https://carejobs.now/jobs/phoenix-senior-living/resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Priceville, Hoover and 2 more, AL |  | Dec 30 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, Guntersville and 4 more, AL |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Calera and Chelsea, AL |  | Dec 30 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Birmingham, AL |  | Dec 29 |
-| Phoenix Senior Living | [Resident Care Associate](https://carejobs.now/jobs/phoenix-senior-living/resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Birmingham, Priceville and 3 more, AL |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Foley, Huntsville and 2 more, AL |  | Dec 28 |
 | Helping Hearts USA | [Experienced Private Duty Caregiver or CNA](https://carejobs.now/jobs/helping-hearts-usa/experienced-private-duty-caregiver-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Helena, Jefferson County and 9 more, AL | $14-$16/hr | Dec 28 |
 | Right at Home Mobile | [Caregiver Immediate Need](https://carejobs.now/jobs/right-at-home-mobile/caregiver-immediate-need?utm_source=github&utm_medium=caregiver-jobs-list) | Fruitdale and Robertsdale, AL | $13-$15 per hour | Dec 28 |
 | Helping Hearts USA | [Experienced Private Duty Caregiver](https://carejobs.now/jobs/helping-hearts-usa/experienced-private-duty-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hoover and Calera, AL | $14-$20/hr | Dec 27 |
@@ -58,8 +57,8 @@ Jump to: [Caregivers](#caregivers) (317), [Home health aides](#home-health-aides
 | Interim HealthCare - Birmingham, AL | [Caregiver](https://carejobs.now/jobs/interim-healthcare-birmingham-al/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, AL | $14-$16/hr | Dec 22 |
 | SYNERGY HomeCare (Daphne, AL) | [Caregiver - Escambia County, Alabama](https://carejobs.now/jobs/synergy-homecare-daphne-al/caregiver-escambia-county-alabama?utm_source=github&utm_medium=caregiver-jobs-list) | N/a, AL | $13.5-$15/hr | Dec 22 |
 | Right at Home Birmingham | [Caregiver All Shifts Needed](https://carejobs.now/jobs/right-at-home-birmingham/caregiver-all-shifts-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Chelsea and Bessemer, AL | $13-$15/hr | Dec 17 |
-| Right at Home Birmingham | [Caregiver Needed](https://carejobs.now/jobs/right-at-home-birmingham/caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Montevallo, Westover and 1 more, AL | $13-$15/hr | Dec 17 |
 | Right at Home Birmingham | [Caregiver Quick Start](https://carejobs.now/jobs/right-at-home-birmingham/caregiver-quick-start?utm_source=github&utm_medium=caregiver-jobs-list) | Remlap, AL | $13-$15 per hour | Dec 17 |
+| Right at Home Birmingham | [In Home Caregiver](https://carejobs.now/jobs/right-at-home-birmingham/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Columbiana and Mount Olive, AL | $13-$15 per hour | Dec 17 |
 | Right at Home Cullman | [Caregiver Needed](https://carejobs.now/jobs/right-at-home-cullman/caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Garden City, AL | $13-$15 per hour | Dec 17 |
 | Right at Home Huntsville | [Caregiver](https://carejobs.now/jobs/right-at-home-huntsville/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | New Hope, Albertville and 1 more, AL | $13-$15 per hour | Dec 17 |
 | Right at Home Huntsville | [Caregiver Immediate Work](https://carejobs.now/jobs/right-at-home-huntsville/caregiver-immediate-work?utm_source=github&utm_medium=caregiver-jobs-list) | Toney, Gurley and 2 more, AL | $13-$15 per hour | Dec 17 |
@@ -83,20 +82,20 @@ Jump to: [Caregivers](#caregivers) (317), [Home health aides](#home-health-aides
 | Right at Home Tuscaloosa | [Caregiver Immediate Work](https://carejobs.now/jobs/right-at-home-tuscaloosa/caregiver-immediate-work?utm_source=github&utm_medium=caregiver-jobs-list) | Coker and Eutaw, AL | $13-$15/hr | Dec 2 |
 | Right at Home Tuscaloosa | [Caregiver Needed](https://carejobs.now/jobs/right-at-home-tuscaloosa/caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Buhl, AL | $13-$15 per hour | Dec 2 |
 | Preferred Care at Home | [Certified Nursing Assistants (CNA) and Experienced Caregivers Needed for Assignments](https://carejobs.now/jobs/preferred-care-at-home/certified-nursing-assistants-cna-and-experienced-caregivers-needed-for-assignments?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, AL | $13-$15/hr | Dec 1 |
+| Comfort Keepers | [Caregiver/Home Health Aide](https://carejobs.now/jobs/comfort-keepers/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Daphne and Foley, AL | $12.50-$20/hr | Dec 1 |
 
 ## Home health aides
 
-**27 open in Alabama. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $14.50 and $15.00, with $14.50 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
+**26 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $14.50 and $15.00, with $14.50 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Trussville, AL | $13-$28.20/hr | Dec 13 |
-| VitalCaring | [Hospice Aide - PRN - Mobile County](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-mobile-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mobile, AL |  | Nov 18 |
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Troy and Mobile, AL |  | Dec 16 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA)](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville and Arab, AL | $13-$20/hr | Dec 16 |
+| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Southside, Florence and 1 more, AL |  | Dec 31 |
+| Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Homewood and Huntsville, AL |  | Dec 30 |
 | Compassus | [Hospice Aide Full-time](https://carejobs.now/jobs/compassus/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Vestavia Hills, Pell City and 1 more, AL |  | Dec 29 |
-| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Southside, Florence and 1 more, AL |  | Dec 28 |
-| Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville and Homewood, AL |  | Dec 20 |
 | Huntsville Hospital Health System | [Hospice Aide Inpatient Weekend - Hospice Family Care - PT - 1st Shift](https://carejobs.now/jobs/hh-health-system/hospice-aide-inpatient-weekend-hospice-family-care-pt-1st-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, AL |  | Dec 10 |
 | Brookdale Senior Living | [WEEKEND Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/weekend-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Decatur, AL |  | Dec 6 |
 | Interim HealthCare of Dothan, AL | [- Home Health Aide (HHA)/Patient Care Aide (PCA)](https://carejobs.now/jobs/interim-healthcare-of-dothan-al/home-health-aide-hha-patient-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Ozark, AL | $14.9/hr | Nov 30 |

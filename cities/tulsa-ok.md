@@ -5,9 +5,9 @@ description: "15 open caregiver and home health aide jobs in Tulsa, Oklahoma, wi
 
 # Caregiver, Home Health Aide and DSP Jobs in Tulsa, OK (2027)
 
-**15 open caregiver and home health aide jobs in Tulsa, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [caregivers](https://carejobs.now/occupations/caregiver/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
+**15 open caregiver and home health aide jobs in Tulsa, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [caregivers](https://carejobs.now/occupations/caregiver/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All caregiver and home health aide jobs](../README.md)
 
@@ -15,10 +15,10 @@ description: "15 open caregiver and home health aide jobs in Tulsa, Oklahoma, wi
 |---|---|---|---|
 | VitalCaring | [Home Health Aide](https://carejobs.now/jobs/vitalcaring/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 2 |
 | Shanadoa Home Health | [Home Health Aide (HHA) Sign on bonus included.](https://carejobs.now/jobs/shanadoa-home-health/home-health-aide-hha-sign-on-bonus-included?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jun 25 |
+| Sevita | [Caregiver Part Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
+| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | ComForCare | [In Home Caregiver](https://carejobs.now/jobs/comforcare/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
-| Sevita | [Caregiver Part-Time](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
-| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Saint Francis Health System | [Patient Companion I](https://carejobs.now/jobs/saint-francis-health-system/patient-companion-i?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 23 |
 | Hands of Heartland | [Direct Support Professional](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 15 |
 | Elara Caring | [Hospice Aide](https://carejobs.now/jobs/elara-caring/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 14 |

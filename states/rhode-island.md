@@ -1,23 +1,23 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Rhode Island (2027)"
-description: "28 open caregiver and home health aide jobs in Rhode Island, at Care New England, J Arthur Trudeau Memorial Center, West Bay RI and others, with the pay each posting states. Updated every day."
+description: "27 open caregiver and home health aide jobs in Rhode Island, at Care New England, J Arthur Trudeau Memorial Center, West Bay RI and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Rhode Island (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Warwick](../cities/warwick-ri.md) (11)
 
-Jump to: [Home health aides](#home-health-aides) (9), [Direct support professionals](#direct-support-professionals) (19)
+Jump to: [Home health aides](#home-health-aides) (9), [Direct support professionals](#direct-support-professionals) (18)
 
 ## Home health aides
 
-**9 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.50 and $22.00, with $22.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.50 and $22.00, with $22.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -32,11 +32,11 @@ Jump to: [Home health aides](#home-health-aides) (9), [Direct support profession
 
 ## Direct support professionals
 
-**19 open in Rhode Island. Updated Dec 30, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
+**18 open in Rhode Island. Updated Dec 31, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Westerly and Charlestown, RI |  | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Westerly and Charlestown, RI |  | Dec 30 |
 | West Bay RI | [3rd Overnight Shift - DSP](https://carejobs.now/jobs/west-bay-ri/3rd-overnight-shift-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Cranston and Warwick, RI | $21.5-$23.5/hr | Dec 29 |
 | West Bay RI | [Direct Support Professional](https://carejobs.now/jobs/west-bay-ri/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | South Kingstown, RI | $21.5-$22.5/hr | Dec 29 |
 | West Bay RI | [Direct Support Professional IDD](https://carejobs.now/jobs/west-bay-ri/direct-support-professional-idd?utm_source=github&utm_medium=caregiver-jobs-list) | Warwick and Johnston, RI | $21.5-$22.5/hr | Dec 29 |

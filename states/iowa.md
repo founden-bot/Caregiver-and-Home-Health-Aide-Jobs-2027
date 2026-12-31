@@ -1,55 +1,59 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Iowa (2027)"
-description: "292 open caregiver and home health aide jobs in Iowa, at Sevita, UnityPoint Health, Allegro Senior Living and others, with the pay each posting states. Updated every day."
+description: "296 open caregiver and home health aide jobs in Iowa, at Sevita, UnityPoint Health, Allegro Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Iowa (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cedar Rapids](../cities/cedar-rapids-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (10), [Council Bluffs](../cities/council-bluffs-ia.md) (7)
+By city: [Cedar Rapids](../cities/cedar-rapids-ia.md) (11), [Des Moines](../cities/des-moines-ia.md) (9), [Council Bluffs](../cities/council-bluffs-ia.md) (7), [Marion](../cities/marion-ia.md) (5)
 
-Jump to: [Caregivers](#caregivers) (182), [Home health aides](#home-health-aides) (17), [Direct support professionals](#direct-support-professionals) (93)
+Jump to: [Caregivers](#caregivers) (184), [Home health aides](#home-health-aides) (18), [Direct support professionals](#direct-support-professionals) (94)
 
 ## Caregivers
 
-**182 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.75 and $18.50, with $17.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**184 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.75 and $18.13, with $17.00 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sioux City, Ankeny and 8 more, IA |  | Dec 29 |
-| Sevita | [Group Home Caregiver](https://carejobs.now/jobs/sevita/group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion and Cedar Rapids, IA |  | Dec 29 |
-| Sevita | [Caregiver for Residential Program](https://carejobs.now/jobs/sevita/caregiver-for-residential-program?utm_source=github&utm_medium=caregiver-jobs-list) | Marshalltown, Cedar Rapids and 3 more, IA |  | Dec 28 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, Vinton and 8 more, IA |  | Dec 30 |
+| Sevita | [Group Home Caregiver](https://carejobs.now/jobs/sevita/group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion and Cedar Rapids, IA |  | Dec 30 |
+| Sevita | [Caregiver for Adult Day Program](https://carejobs.now/jobs/sevita/caregiver-for-adult-day-program?utm_source=github&utm_medium=caregiver-jobs-list) | Vinton, IA |  | Dec 28 |
+| Sevita | [Caregiver for Residential Program](https://carejobs.now/jobs/sevita/caregiver-for-residential-program?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, Marion and 2 more, IA |  | Dec 28 |
 | Sevita | [Adult Day Health Caregiver](https://carejobs.now/jobs/sevita/adult-day-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hiawatha, IA |  | Dec 21 |
-| Sevita | [Day Program Caregiver](https://carejobs.now/jobs/sevita/day-program-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Waterloo, West Des Moines and 1 more, IA | $15.25-$17.50/hr | Nov 13 |
-| Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rock Rapids, IA |  | Dec 29 |
-| Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Perry, Council Bluff and 6 more, IA |  | Dec 29 |
-| Village Caregiving | [Home Caregiver](https://carejobs.now/jobs/village-caregiving/home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, Lime Springs and 5 more, IA | $14-$20/hr | Dec 29 |
-| Jaybird Senior Living | [Resident Assistant](https://carejobs.now/jobs/jaybird-senior-living/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Maquoketa, Dubuque and 9 more, IA |  | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Madrid, Adair and 2 more, IA |  | Dec 29 |
-| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, IA |  | Dec 29 |
+| Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, IA |  | Nov 13 |
+| Sevita | [Day Program Caregiver](https://carejobs.now/jobs/sevita/day-program-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Waterloo, West Des Moines and 1 more, IA | $16-$17.50/hr | Nov 13 |
+| StoryPoint | [Caregiver](https://carejobs.now/jobs/storypoint/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Johnston, Altoona and 3 more, IA |  | Dec 31 |
+| Home Instead - Waukee Region | [Dedicated Caregivers / Dallas County / Flexible Schedules](https://carejobs.now/jobs/home-instead-waukee-region/dedicated-caregivers-dallas-county-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Waukee, IA | $17/hr | Dec 30 |
+| Home Instead - Waukee Region | [Care With Confidence – Experienced Caregivers / Story County / Flexible Schedules](https://carejobs.now/jobs/home-instead-waukee-region/care-with-confidence-experienced-caregivers-story-county-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Ames, IA | $17/hr | Dec 30 |
+| Home Instead - Waukee Region | [Skilled Caregivers Needed – Ames & Boone / Flexible Schedules](https://carejobs.now/jobs/home-instead-waukee-region/skilled-caregivers-needed-ames-boone-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Ames, IA | $17/hr | Dec 30 |
+| Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rock Rapids, IA |  | Dec 30 |
+| Jaybird Senior Living | [Resident Assistant](https://carejobs.now/jobs/jaybird-senior-living/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Maquoketa, Dubuque and 8 more, IA |  | Dec 30 |
+| Village Caregiving | [In Home Caregiver - New Vienna](https://carejobs.now/jobs/village-caregiving/in-home-caregiver-new-vienna?utm_source=github&utm_medium=caregiver-jobs-list) | New Vienna, IA | $15.5-$17.5/hr | Dec 30 |
+| Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Perry, Council Bluff and 6 more, IA |  | Dec 30 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Madrid, Adair and 2 more, IA |  | Dec 30 |
+| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, IA |  | Dec 30 |
+| Elara Caring | [Caregiver Personal Care Aide PCA](https://carejobs.now/jobs/elara-caring/caregiver-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Knoxville, IA |  | Dec 30 |
+| Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington, IA | $12-$21.50/hr | Dec 30 |
 | Allegro Senior Living | [Caregiver - CNA- Resident Assistant](https://carejobs.now/jobs/allegro-senior-living/caregiver-cna-resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Nevada, IA |  | Dec 29 |
 | Allegro Senior Living | [Caregiver (Resident Assistant), CNA, PCA](https://carejobs.now/jobs/allegro-senior-living/caregiver-resident-assistant-cna-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Vinton, IA |  | Dec 29 |
 | Allegro Senior Living | [Resident Assistant / Caregiver /CNA](https://carejobs.now/jobs/allegro-senior-living/resident-assistant-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Grinnell and Montezuma, IA |  | Dec 29 |
-| StoryPoint | [Caregiver](https://carejobs.now/jobs/storypoint/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Altoona, Des Moines and 3 more, IA |  | Dec 29 |
 | Cassia | [Caregiver (CNA, HHA, PCA)](https://carejobs.now/jobs/cassia/caregiver-cna-hha-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Clive and Johnston, IA |  | Dec 29 |
 | Elara Caring | [Special Care Aide](https://carejobs.now/jobs/elara-caring/special-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Chariton, IA |  | Dec 29 |
 | Senior Helpers | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, Stuart and 2 more, IA |  | Dec 28 |
 | Home Instead - Dubuque, IA | [Client Care Assistant](https://carejobs.now/jobs/home-instead-dubuque-ia/client-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Dubuque, IA | $45000-$50000/yr | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton, Durant and 1 more, IA |  | Dec 28 |
-| Elara Caring | [Caregiver Personal Care Aide PCA](https://carejobs.now/jobs/elara-caring/caregiver-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Knoxville, IA |  | Dec 28 |
-| Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Burlington, IA | $12-$21.50/hr | Dec 28 |
 | Caring Senior Service | [\* Caregivers Needed \*](https://carejobs.now/jobs/caring-senior-service/caregivers-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Bettendorf, IA |  | Dec 23 |
 | Live Well Home Care | [$100 Sign On Bonus!!! Caregivers](https://carejobs.now/jobs/live-well-home-care/100-sign-on-bonus-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Ossian and Dubuque, IA | $23/hr | Dec 23 |
 | VSP Vision | [Optometrist (Vision Care Associates) - Storm Lake, IA](https://carejobs.now/jobs/vsp-vision/optometrist-vision-care-associates-storm-lake-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Des Moines, IA |  | Dec 22 |
 | Jaybird Senior Living | [Full-Time Resident Assistant](https://carejobs.now/jobs/jaybird-senior-living/full-time-resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Indianola, IA | $16.5-$18.98/hr | Dec 21 |
-| Better Living SL | [Resident Assistant](https://carejobs.now/jobs/better-living-sl/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Osage, Marion and 5 more, IA | $15-$20/hr | Dec 21 |
+| Better Living SL | [Resident Assistant](https://carejobs.now/jobs/better-living-sl/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Osage, Marion and 5 more, IA | $15-$18/hr | Dec 21 |
 | Avera Health | [Care Assistant - Assisted Living](https://carejobs.now/jobs/avera-health/care-assistant-assisted-living?utm_source=github&utm_medium=caregiver-jobs-list) | Sioux Center, IA |  | Dec 21 |
-| HomeCare Advocacy Network of Southwest Iowa | [Overnight Caregivers - Corning, IA](https://carejobs.now/jobs/homecare-advocacy-network-of-southwest-iowa/overnight-caregivers-corning-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Corning, IA | $18-$19/hr | Dec 18 |
+| HomeCare Advocacy Network of Southwest Iowa | [In-Home Caregivers Overnight - Corning, IA](https://carejobs.now/jobs/homecare-advocacy-network-of-southwest-iowa/in-home-caregivers-overnight-corning-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Corning, IA | $18-$19/hr | Dec 18 |
 | Caring Senior Service | [Caregivers – Weekend Shifts](https://carejobs.now/jobs/caring-senior-service/caregivers-weekend-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Davenport and Bettendorf, IA | $14-$21.50/hr | Dec 17 |
 | HomeCare Advocacy Network of Southwest Iowa | [In-Home Non Medical Overnight Caregiver - Atlantic, IA](https://carejobs.now/jobs/homecare-advocacy-network-of-southwest-iowa/in-home-non-medical-overnight-caregiver-atlantic-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Atlantic, IA | $18-$19/hr | Dec 17 |
 | Nebraska Methodist Health System | [Care Companion - Float Pool - Casual - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/care-companion-float-pool-casual-days?utm_source=github&utm_medium=caregiver-jobs-list) | Council Bluffs, IA |  | Dec 17 |
@@ -62,18 +66,17 @@ Jump to: [Caregivers](#caregivers) (182), [Home health aides](#home-health-aides
 | Vista Prairie Communities | [Part-Time NOC Resident Assistant](https://carejobs.now/jobs/vista-prairie-communities/part-time-noc-resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Sheldon, IA | $19.19-$24.25/hr | Dec 16 |
 | Stay in Home Care | [Caregiver/ CNA PART-TIME](https://carejobs.now/jobs/stay-in-home-care/caregiver-cna-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Milford and Storm Lake, IA | $17/hr | Dec 15 |
 | Right at Home Des Moines | [In-Home Caregiver](https://carejobs.now/jobs/right-at-home-des-moines/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Des Moines, IA | $18-$20/hr | Dec 14 |
-| Better Living SL | [Resident Assistant- Weekend Warrior- $2k Sign On](https://carejobs.now/jobs/better-living-sl/resident-assistant-weekend-warrior-2k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list) | Robins, IA | $25/hr | Dec 13 |
-| Emery Place | [Resident Assistant- Weekend Warrior- $2k Sign On](https://carejobs.now/jobs/emery-place/resident-assistant-weekend-warrior-2k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list) | Robins, IA | $25/hr | Dec 13 |
 
 ## Home health aides
 
-**17 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.13 and $19.38, with $18.25 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**18 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.25 and $19.25, with $18.89 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Right at Home Des Moines | [Home Health Aide](https://carejobs.now/jobs/right-at-home-des-moines/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Urbandale, IA | $18-$21/hr | Nov 16 |
-| Care Initiatives | [Hospice Aide-PRN](https://carejobs.now/jobs/care-initiatives/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, Council Bluffs and 2 more, IA |  | Dec 29 |
-| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Davenport, IA |  | Dec 28 |
+| Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Davenport, IA |  | Dec 31 |
+| Great River Health | [Home Health Aide / PRN / Hospice House WB](https://carejobs.now/jobs/great-river-health/home-health-aide-prn-hospice-house-wb?utm_source=github&utm_medium=caregiver-jobs-list) | West Burlington, IA | $18.89 per hour | Dec 30 |
+| Care Initiatives | [Hospice Aide-PRN](https://carejobs.now/jobs/care-initiatives/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield and Council Bluffs, IA |  | Dec 29 |
 | Aveanna Healthcare | [Home Health Aide HHA Part Time - Sioux City, IA](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-part-time-sioux-city-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Sioux City, IA | $12-$22/hr | Dec 11 |
 | Trinity Health | [Hospice Aide-Mason City](https://carejobs.now/jobs/trinity-health/hospice-aide-mason-city?utm_source=github&utm_medium=caregiver-jobs-list) | Mason City, IA |  | Dec 9 |
 | United Energy Workers Healthcare | [Home Health Aide](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Madrid, IA | $15-$20/hr | Dec 1 |
@@ -89,22 +92,23 @@ Jump to: [Caregivers](#caregivers) (182), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**93 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.00 and $18.75, with $17.32 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**94 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $18.75, with $17.32 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Dubuque, Marion and 21 more, IA |  | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Harlan, Shelby and 21 more, IA |  | Dec 30 |
 | Sevita | [Lead Direct Support Professional](https://carejobs.now/jobs/sevita/lead-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids and Marion, IA | $18-$22/hr | Nov 6 |
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Woodward, Burlington and 5 more, IA |  | Dec 30 |
+| Sevita | [Direct Care Staff](https://carejobs.now/jobs/sevita/direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, IA |  | Dec 30 |
+| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Council Bluffs, IA |  | Dec 30 |
+| One Vision | [PRN (As Needed) - Direct Support Professional - Clear Lake, Garner, Ventura](https://carejobs.now/jobs/one-vision/prn-as-needed-direct-support-professional-clear-lake-garner-ventura?utm_source=github&utm_medium=caregiver-jobs-list) | Clear Lake, IA | $17/hr | Dec 30 |
 | Hope Haven | [Direct Support Professional (DSP) - Spirit Lake](https://carejobs.now/jobs/hope-haven/direct-support-professional-dsp-spirit-lake?utm_source=github&utm_medium=caregiver-jobs-list) | Spirit Lake, IA | $16.25-$21.25/hr | Dec 29 |
-| Sevita | [Direct Care Staff](https://carejobs.now/jobs/sevita/direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, IA |  | Dec 29 |
 | Sevita | [Life Skills Trainer](https://carejobs.now/jobs/sevita/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) | Iowa City and Cedar Rapids, IA |  | Dec 29 |
 | Hope Haven | [Employment Services DSP/ Job Coach - Orange City / Sioux Center](https://carejobs.now/jobs/hope-haven/employment-services-dsp-job-coach-orange-city-sioux-center?utm_source=github&utm_medium=caregiver-jobs-list) | Orange City, IA |  | Dec 28 |
-| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Council Bluffs, IA |  | Dec 28 |
 | Hope Haven | [Direct Support Professional (DSP) - Rock Rapids](https://carejobs.now/jobs/hope-haven/direct-support-professional-dsp-rock-rapids?utm_source=github&utm_medium=caregiver-jobs-list) | Rock Rapids, IA | $16.25-$21.25/hr | Dec 25 |
 | Crossroads | [Lead Direct Support Professional - DH](https://carejobs.now/jobs/crossroads/lead-direct-support-professional-dh?utm_source=github&utm_medium=caregiver-jobs-list) | Muscatine, IA | $16-$16.8/hr | Dec 23 |
 | One Vision | [Full Time - Smart Living Direct Support Professional (DSP) – Fort Dodge/Webster City, IA](https://carejobs.now/jobs/one-vision/full-time-smart-living-direct-support-professional-dsp-fort-dodge-webster-city-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Dodge, IA | $17/hr | Dec 22 |
 | One Vision | [Full Time DSP - Back End Days - Mason City, IA](https://carejobs.now/jobs/one-vision/full-time-dsp-back-end-days-mason-city-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Mason City, IA | $17/hr | Dec 18 |
-| One Vision | [Full Time DSP - Back End Days - Webster City, IA](https://carejobs.now/jobs/one-vision/full-time-dsp-back-end-days-webster-city-ia?utm_source=github&utm_medium=caregiver-jobs-list) | Webster City, IA | $17/hr | Dec 18 |
 | Hands of Heartland | [Direct Support Professional](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Des Moines, IA |  | Dec 15 |
 | NewAldaya Lifescapes | [Direct Support Associate](https://carejobs.now/jobs/newaldaya-lifescapes/direct-support-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Falls, IA | $14.9-$17.9/hr | Dec 15 |
 | Hands of Heartland | [Direct Support Professional (DSP)](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Council Bluffs, IA | $17/hr | Dec 14 |
@@ -132,6 +136,5 @@ Jump to: [Caregivers](#caregivers) (182), [Home health aides](#home-health-aides
 | Golden Heart Senior Care | [Support Staff DSP](https://carejobs.now/jobs/golden-heart-senior-care/support-staff-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Des Moines, IA | $17.5-$20/hr | Nov 11 |
 | Woodward Community Based Services | [Direct Support Professional (DSP) –](https://carejobs.now/jobs/woodward-community-based-services/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianola/Norwalk, IA | $16.50/hour | Nov 5 |
 | Crossroads | [DSP - Job Coach - Full-Time](https://carejobs.now/jobs/crossroads/dsp-job-coach-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Muscatine, IA | $15/hr | Nov 5 |
-| American Baptist Homes of the Midwest | [Direct Support Professional](https://carejobs.now/jobs/american-baptist-homes-of-the-midwest/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Chariton, Ottumwa and 4 more, IA | $17.00/hr | Oct 29 |
-| Homestead of Estherville | [Direct Care Worker (Meds)](https://carejobs.now/jobs/homestead-of-estherville/direct-care-worker-meds?utm_source=github&utm_medium=caregiver-jobs-list) | Estherville, IA |  | Oct 29 |
+| American Baptist Homes of the Midwest | [Direct Support Professional](https://carejobs.now/jobs/american-baptist-homes-of-the-midwest/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Chariton, Mason City and 4 more, IA | $17.00/hr | Oct 29 |
 

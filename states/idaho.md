@@ -1,32 +1,33 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Idaho (2027)"
-description: "110 open caregiver and home health aide jobs in Idaho, at SYNERGY HomeCare (Boise, ID), All Ways Caring HomeCare, ComForCare and others, with the pay each posting states. Updated every day."
+description: "109 open caregiver and home health aide jobs in Idaho, at SYNERGY HomeCare (Boise, ID), All Ways Caring HomeCare, ComForCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Idaho (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (11), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (11), [Meridian](../cities/meridian-id.md) (8), [Idaho Falls](../cities/idaho-falls-id.md) (7), [Twin Falls](../cities/twin-falls-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (11), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (11), [Idaho Falls](../cities/idaho-falls-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Twin Falls](../cities/twin-falls-id.md) (5)
 
-Jump to: [Caregivers](#caregivers) (87), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (17)
+Jump to: [Caregivers](#caregivers) (86), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (17)
 
 ## Caregivers
 
-**87 open in Idaho. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.50 and $20.00, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
+**86 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.50 and $20.00, with $18.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, Boise and 1 more, ID |  | Dec 29 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, Boise and 1 more, ID |  | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cocalalla, Coeur d'Alene and 15 more, ID |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, Idaho Falls and 5 more, ID |  | Dec 30 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | St. Maries, Hope and 1 more, ID |  | Dec 30 |
+| Home Helpers Home Care | [Twin Falls Overnight In Home Caregiver](https://carejobs.now/jobs/home-helpers-home-care/twin-falls-overnight-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Twin Falls, ID | $13-$18/hr | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Idaho Falls, ID |  | Dec 29 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cocalalla, Coeur d'Alene and 15 more, ID |  | Dec 29 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, Idaho Falls and 5 more, ID |  | Dec 29 |
 | Senior Helpers | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, Nampa and 1 more, ID |  | Dec 28 |
-| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bonners Ferry, Coeur d'Alene and 8 more, ID |  | Dec 28 |
 | Cottages Senior Living | [Caregiver Evenings 2p-10p & NOC - Boise, ID](https://carejobs.now/jobs/cottages-senior-living/caregiver-evenings-2p-10p-noc-boise-id?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID |  | Dec 28 |
 | Cottages Senior Living | [Caregiver Full time NOC 6p-6a - Middleton, ID](https://carejobs.now/jobs/cottages-senior-living/caregiver-full-time-noc-6p-6a-middleton-id?utm_source=github&utm_medium=caregiver-jobs-list) | Middleton, ID |  | Dec 28 |
 | Cottages Senior Living | [Caregiver NOC 10p-6a Friday- Monday - Meridian, ID](https://carejobs.now/jobs/cottages-senior-living/caregiver-noc-10p-6a-friday-monday-meridian-id?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, ID |  | Dec 28 |
@@ -34,12 +35,10 @@ Jump to: [Caregivers](#caregivers) (87), [Home health aides](#home-health-aides)
 | Eden Health | [In Home Caregiver](https://carejobs.now/jobs/eden-health/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ponderay, ID |  | Dec 24 |
 | Integral Senior Living | [Caregiver - Boise, ID](https://carejobs.now/jobs/integral-senior-living/caregiver-boise-id?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID |  | Dec 23 |
 | Home Helpers Home Care | [Twin Falls In Home Caregiver](https://carejobs.now/jobs/home-helpers-home-care/twin-falls-in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Twin Falls, ID | $13-$18/hr | Dec 23 |
-| Touchmark | [Caregiver](https://carejobs.now/jobs/touchmark/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, ID | $17.50-$24.32/hr | Dec 17 |
 | All Ways Caring HomeCare | [Caregiver](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Soda Springs, Wilder and 7 more, ID | $13-$27.28/hr | Dec 17 |
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Moscow, Lewiston and 3 more, ID |  | Dec 17 |
 | Pinnacle Senior Living | [Caregiver](https://carejobs.now/jobs/pinnacle-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID |  | Dec 16 |
 | ComForCare | [Caregiver Night Shift Part Time](https://carejobs.now/jobs/comforcare/caregiver-night-shift-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, ID | $16-$19/hr | Dec 14 |
-| Homewatch CareGivers | [Male Caregiver 1 year Behavioral Experience Required](https://carejobs.now/jobs/homewatch-caregivers/male-caregiver-1-year-behavioral-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | Twin Falls, ID | $18/hr | Dec 11 |
 | Live Well Home Care | [$20 HRLY URGENT HIRE!!! Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/20-hrly-urgent-hire-personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | McCall, ID | $20/hr | Dec 11 |
 | Live Well Home Care | [URGENT HIRE! $23 HOURLY Home Caregiver](https://carejobs.now/jobs/live-well-home-care/urgent-hire-23-hourly-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Donnelly, ID | $23/hr | Dec 11 |
 | Modani Care | [Join Modani Care! Caregiver Position available.](https://carejobs.now/jobs/modani-care/join-modani-care-caregiver-position-available?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, Payette and 1 more, ID |  | Dec 11 |
@@ -47,6 +46,7 @@ Jump to: [Caregivers](#caregivers) (87), [Home health aides](#home-health-aides)
 | ComForCare | [Day & Overnight Caregiver](https://carejobs.now/jobs/comforcare/day-overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID | $21-$23/hr | Dec 5 |
 | Eden Health | [Home Care Certified Caregiver (CNA)](https://carejobs.now/jobs/eden-health/home-care-certified-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Idaho Falls, ID |  | Dec 1 |
 | PACS Group | [Caregiver (Part-Time)](https://carejobs.now/jobs/pacs-group/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Nampa, ID |  | Dec 1 |
+| Comfort Keepers | [Caregiver](https://carejobs.now/jobs/comfort-keepers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bonners Ferry, Coeur d'Alene and 5 more, ID |  | Nov 21 |
 | SYNERGY HomeCare (Boise, ID) | [Caregiver](https://carejobs.now/jobs/synergy-homecare-boise-id/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID | $18-$22/hr | Nov 11 |
 | SYNERGY HomeCare (Boise, ID) | [Caregiver Part-Time](https://carejobs.now/jobs/synergy-homecare-boise-id/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID | $18-$20/hr | Nov 11 |
 | SYNERGY HomeCare (Boise, ID) | [Full-Time/ Part-Time Caregiver](https://carejobs.now/jobs/synergy-homecare-boise-id/full-time-part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Boise, ID | $18-$20/hr | Nov 11 |
@@ -54,17 +54,17 @@ Jump to: [Caregivers](#caregivers) (87), [Home health aides](#home-health-aides)
 | Nurse Next Door (Coeur d'Alene, ID) | [Caregiver/Companion](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/caregiver-companion?utm_source=github&utm_medium=caregiver-jobs-list) | Post Falls and Moyie Springs, ID | $19/hr | Nov 11 |
 | Nurse Next Door (Coeur d'Alene, ID) | [Companion for Spokane Clients](https://carejobs.now/jobs/nurse-next-door-coeur-dalene-id/companion-for-spokane-clients?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID | $20-$22/hr | Nov 11 |
 | Home Helpers Home Care | [GOLD Area Care Tech II Caregiver](https://carejobs.now/jobs/home-helpers-home-care/gold-area-care-tech-ii-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID | $20/hr | Nov 11 |
-| Home Helpers Home Care | [GOLD level Area Care Tech II Caregiver](https://carejobs.now/jobs/home-helpers-home-care/gold-level-area-care-tech-ii-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian and Pocatello, ID | $20/hr | Nov 11 |
 | Homewatch CareGivers | [Caregivers Needed for Immediate Hire](https://carejobs.now/jobs/homewatch-caregivers/caregivers-needed-for-immediate-hire?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, ID | $16-$18/hr | Nov 11 |
-| ComForCare | [Part time days caregiver 10 hours per week flexible schedule](https://carejobs.now/jobs/comforcare/part-time-days-caregiver-10-hours-per-week-flexible-schedule?utm_source=github&utm_medium=caregiver-jobs-list) | Montpelier, ID | $16.5-$18/hr | Nov 10 |
 | Homewatch CareGivers | [Caregivers Needed in Twin Falls Rupert and surrounding areas](https://carejobs.now/jobs/homewatch-caregivers/caregivers-needed-in-twin-falls-rupert-and-surrounding-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Twin Falls, ID | $15-$16/hr | Nov 10 |
 | Stand Out Home Care | [In Home Caregiver](https://carejobs.now/jobs/stand-out-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rexburg, ID | $14-$18/hr | Nov 6 |
 | Eden Health | [Home Care Caregiver](https://carejobs.now/jobs/eden-health/home-care-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID |  | Nov 5 |
 | Family Resource Home Care | [In Home Care Caregiver - Lewiston](https://carejobs.now/jobs/family-resource-home-care/in-home-care-caregiver-lewiston?utm_source=github&utm_medium=caregiver-jobs-list) | Lewiston, ID | $19-$22.5/hr | Nov 5 |
+| Family Resource Home Care | [In Home Caregiver](https://carejobs.now/jobs/family-resource-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Deary, Hayden and 1 more, ID |  | Nov 5 |
+| Family Resource Home Care | [In Home Caregiver - Moscow](https://carejobs.now/jobs/family-resource-home-care/in-home-caregiver-moscow?utm_source=github&utm_medium=caregiver-jobs-list) | Moscow, ID | $19-$22.5/hr | Nov 5 |
 
 ## Home health aides
 
-**6 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
+**6 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,11 +77,11 @@ Jump to: [Caregivers](#caregivers) (87), [Home health aides](#home-health-aides)
 
 ## Direct support professionals
 
-**17 open in Idaho. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $13.88 and $15.00, with $14.75 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
+**17 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $13.88 and $15.00, with $14.75 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/idaho?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID |  | Dec 30 |
 | Witco | [Direct Support Professional-Work Services](https://carejobs.now/jobs/witco/direct-support-professional-work-services?utm_source=github&utm_medium=caregiver-jobs-list) | Caldwell and Payette, ID | $16-$17/hr | Dec 24 |
 | All Ways Caring HomeCare | [Direct Support Professional - IDD](https://carejobs.now/jobs/all-ways-caring-homecare/direct-support-professional-idd?utm_source=github&utm_medium=caregiver-jobs-list) | Coeur d'Alene, ID | $11-$17/hr | Dec 17 |
 | Witco | [Direct Support Professional Job Mentor (DSP)](https://carejobs.now/jobs/witco/direct-support-professional-job-mentor-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Idaho | $16-$17/hr | Dec 8 |

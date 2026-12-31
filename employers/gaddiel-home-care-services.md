@@ -5,18 +5,18 @@ description: "Open caregiver and home health aide jobs at Gaddiel Home Care Serv
 
 # Gaddiel Home Care Services: caregiver and home health aide jobs (2027)
 
-**7 open caregiver and home health aide jobs at Gaddiel Home Care Services on this list. Updated Dec 30, 2026.** [Gaddiel Home Care Services on CareJobs.Now](https://carejobs.now/employers/gaddiel-home-care-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**7 open caregiver and home health aide jobs at Gaddiel Home Care Services on this list. Updated Dec 31, 2026.** [Gaddiel Home Care Services on CareJobs.Now](https://carejobs.now/employers/gaddiel-home-care-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [PRN Caregiver (Monday To Friday)](https://carejobs.now/jobs/gaddiel-home-care-services/prn-caregiver-monday-to-friday?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 30 |
+| [PRN Caregiver (Weekend Only)](https://carejobs.now/jobs/gaddiel-home-care-services/prn-caregiver-weekend-only?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 30 |
 | [Help Client Attend Appointments – Caregiver/Driver 9:00 AM–2:00 PM - Transportation Role](https://carejobs.now/jobs/gaddiel-home-care-services/help-client-attend-appointments-caregiver-driver-9-00-am-2-00-pm-transportation-role?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA |  | Dec 27 |
 | [Bilingual Home Care Assistant](https://carejobs.now/jobs/gaddiel-home-care-services/bilingual-home-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Sandy Springs, GA |  | Dec 23 |
-| [Join Our Team as a Bilingual Caregiver](https://carejobs.now/jobs/gaddiel-home-care-services/join-our-team-as-a-bilingual-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 23 |
-| [Bilingual Caregiver](https://carejobs.now/jobs/gaddiel-home-care-services/bilingual-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sandy Springs, GA |  | Dec 22 |
 | [Home Health Aide](https://carejobs.now/jobs/gaddiel-home-care-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 14 |
 | [DSP (Direct Support Professional)](https://carejobs.now/jobs/gaddiel-home-care-services/dsp-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Nov 24 |
 | [Direct Support Professional (DSP)- Caregiver](https://carejobs.now/jobs/gaddiel-home-care-services/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Nov 11 |

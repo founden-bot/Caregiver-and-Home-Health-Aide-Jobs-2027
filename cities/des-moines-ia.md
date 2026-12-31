@@ -1,19 +1,18 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Des Moines, IA (2027)"
-description: "10 open caregiver and home health aide jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
+description: "9 open caregiver and home health aide jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Des Moines, IA (2027)
 
-**10 open caregiver and home health aide jobs in Des Moines, IA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Iowa: [caregivers](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/iowa?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open caregiver and home health aide jobs in Des Moines, IA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Iowa: [caregivers](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/iowa?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Iowa](../states/iowa.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| StoryPoint | [Caregiver](https://carejobs.now/jobs/storypoint/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | VSP Vision | [Optometrist (Vision Care Associates) - Storm Lake, IA](https://carejobs.now/jobs/vsp-vision/optometrist-vision-care-associates-storm-lake-ia?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 22 |
 | Hands of Heartland | [Direct Support Professional](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 15 |
 | Right at Home Des Moines | [In-Home Caregiver](https://carejobs.now/jobs/right-at-home-des-moines/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $18-$20/hr | Dec 14 |

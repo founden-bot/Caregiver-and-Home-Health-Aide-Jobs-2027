@@ -5,9 +5,9 @@ description: "5 open caregiver and home health aide jobs in Medford, Oregon, wit
 
 # Caregiver, Home Health Aide and DSP Jobs in Medford, OR (2027)
 
-**5 open caregiver and home health aide jobs in Medford, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [caregivers](https://carejobs.now/occupations/caregiver/oregon?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/oregon?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/oregon?utm_source=github&utm_medium=caregiver-jobs-list).
+**5 open caregiver and home health aide jobs in Medford, OR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oregon: [caregivers](https://carejobs.now/occupations/caregiver/oregon?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/oregon?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/oregon?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All caregiver and home health aide jobs](../README.md)
 
