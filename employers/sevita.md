@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Sevita, with the pay e
 
 # Sevita: caregiver and home health aide jobs (2027)
 
-**43 open caregiver and home health aide jobs at Sevita on this list. Updated Dec 31, 2026.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**42 open caregiver and home health aide jobs at Sevita on this list. Updated Dec 31, 2026.** [Sevita on CareJobs.Now](https://carejobs.now/employers/sevita?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -20,7 +20,6 @@ description: "Open caregiver and home health aide jobs at Sevita, with the pay e
 | [Adult Day Health Caregiver](https://carejobs.now/jobs/sevita/adult-day-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hiawatha, IA |  | Dec 21 |
 | [Evening Caregiver](https://carejobs.now/jobs/sevita/evening-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clarks Summit, PA | $16/hour | Dec 18 |
 | [Home Health Aide](https://carejobs.now/jobs/sevita/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Kenner, LA |  | Dec 16 |
-| [Day Program Caregiver](https://carejobs.now/jobs/sevita/day-program-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Waterloo, West Des Moines and 1 more, IA | $16-$17.50/hr | Nov 13 |
 | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, IA |  | Nov 13 |
 | [Lead Direct Support Professional](https://carejobs.now/jobs/sevita/lead-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids and Marion, IA | $18-$22/hr | Nov 6 |
 | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Glendale, Mesa and 18 more, AZ |  | Dec 30 |

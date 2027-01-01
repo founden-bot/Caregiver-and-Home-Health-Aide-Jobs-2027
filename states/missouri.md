@@ -104,7 +104,7 @@ Jump to: [Caregivers](#caregivers) (325), [Home health aides](#home-health-aides
 | Ozarks Healthcare | [CNA Home Health Aide](https://carejobs.now/jobs/ozarks-healthcare/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | West Plains, MO |  | Sep 3 |
 | At Home Care Missouri | [Home Care Aide St Louis MO](https://carejobs.now/jobs/at-home-care-missouri/home-care-aide-st-louis-mo?utm_source=github&utm_medium=caregiver-jobs-list) | St. Louis, MO | $18-$20/hr | Sep 1 |
 | Caring Senior Service | [Home Health Aide](https://carejobs.now/jobs/caring-senior-service/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Raytown and Independence, MO | $14-$18/hr | Jun 25 |
-| CoxHealth | [Certified Home Care Aide](https://carejobs.now/jobs/coxhealth/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield, MO |  | Mar 6 |
+| CoxHealth | [Certified Home Care Aide](https://carejobs.now/jobs/coxhealth/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield, MO |  | Mar 6, 2026 |
 | At Home Care Missouri | [Home Care Aide Sullivan](https://carejobs.now/jobs/at-home-care-missouri/home-care-aide-sullivan?utm_source=github&utm_medium=caregiver-jobs-list) | Sullivan, MO | $20-$21/hr | Feb 9, 2026 |
 | At Home Care Missouri | [Home Care Aide Hannibal MO](https://carejobs.now/jobs/at-home-care-missouri/home-care-aide-hannibal-mo?utm_source=github&utm_medium=caregiver-jobs-list) | Hannibal, MO | $20-$21/hr | Jun 27, 2025 |
 

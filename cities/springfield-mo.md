@@ -20,4 +20,4 @@ description: "8 open caregiver and home health aide jobs in Springfield, Missour
 | BAYADA Home Health Care | [Part Time Special Needs Caregiver (DSP)](https://carejobs.now/jobs/bayada/part-time-special-needs-caregiver-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
 | Turners Rock Senior Living | [Senior Living Caregiver](https://carejobs.now/jobs/turners-rock-senior-living/senior-living-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | CoxHealth | [Home Care Aide - PRN](https://carejobs.now/jobs/coxhealth/home-care-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 7 |
-| CoxHealth | [Certified Home Care Aide](https://carejobs.now/jobs/coxhealth/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Mar 6 |
+| CoxHealth | [Certified Home Care Aide](https://carejobs.now/jobs/coxhealth/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Mar 6, 2026 |

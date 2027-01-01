@@ -19,7 +19,7 @@ description: "Open caregiver and home health aide jobs at emmUcare Home Health, 
 | [Home Health Aide Columbia County PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-columbia-county-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11-$13/hr | Aug 10 |
 | [Home Health Aide Birmingham PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-birmingham-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11-$13/hr | Mar 23 |
 | [Home Health Aide Tyrone PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-tyrone-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11-$13/hr | Mar 23 |
-| [Home Health Aide](https://carejobs.now/jobs/emmucare-home-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $10-$15.04/hr | Mar 6 |
+| [Home Health Aide](https://carejobs.now/jobs/emmucare-home-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $10-$15.04/hr | Mar 6, 2026 |
 | [Home Health Aide Williamsport PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-williamsport-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11.62-$13.62/hr | Feb 10, 2026 |
 | [Home Health Aide Lewisburg PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-lewisburg-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11-$13/hr | Dec 30 |
 | [Home Health Aide Millmont PA](https://carejobs.now/jobs/emmucare-home-health/home-health-aide-millmont-pa?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsport, PA | $11-$13/hr | Dec 30 |

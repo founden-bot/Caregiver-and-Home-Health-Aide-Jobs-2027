@@ -17,7 +17,7 @@ Jump to: [Caregivers](#caregivers) (184), [Home health aides](#home-health-aides
 
 ## Caregivers
 
-**184 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.75 and $18.13, with $17.00 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**184 open in Iowa. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.75 and $18.13, with $17.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -27,7 +27,6 @@ Jump to: [Caregivers](#caregivers) (184), [Home health aides](#home-health-aides
 | Sevita | [Caregiver for Residential Program](https://carejobs.now/jobs/sevita/caregiver-for-residential-program?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, Marion and 2 more, IA |  | Dec 28 |
 | Sevita | [Adult Day Health Caregiver](https://carejobs.now/jobs/sevita/adult-day-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hiawatha, IA |  | Dec 21 |
 | Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, IA |  | Nov 13 |
-| Sevita | [Day Program Caregiver](https://carejobs.now/jobs/sevita/day-program-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Waterloo, West Des Moines and 1 more, IA | $16-$17.50/hr | Nov 13 |
 | StoryPoint | [Caregiver](https://carejobs.now/jobs/storypoint/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Johnston, Altoona and 3 more, IA |  | Dec 31 |
 | Home Instead - Waukee Region | [Dedicated Caregivers / Dallas County / Flexible Schedules](https://carejobs.now/jobs/home-instead-waukee-region/dedicated-caregivers-dallas-county-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Waukee, IA | $17/hr | Dec 30 |
 | Home Instead - Waukee Region | [Care With Confidence – Experienced Caregivers / Story County / Flexible Schedules](https://carejobs.now/jobs/home-instead-waukee-region/care-with-confidence-experienced-caregivers-story-county-flexible-schedules?utm_source=github&utm_medium=caregiver-jobs-list) | Ames, IA | $17/hr | Dec 30 |
