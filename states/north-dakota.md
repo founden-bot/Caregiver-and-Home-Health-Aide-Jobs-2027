@@ -7,7 +7,7 @@ description: "34 open caregiver and home health aide jobs in North Dakota, at Co
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Caregivers](#caregivers) (22), [Direct support professionals](#direct-
 
 ## Caregivers
 
-**22 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.75, with $18.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/north-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
+**22 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.75, with $18.50 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/north-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fargo and West Fargo, ND |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Minot, Grafton and 1 more, ND |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Minot, Grafton and 1 more, ND |  | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fargo and West Fargo, ND |  | Dec 31 |
 | Touchmark | [Overnight CMA, CNA and Caregivers](https://carejobs.now/jobs/touchmark/overnight-cma-cna-and-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Bismarck, ND |  | Dec 21 |
 | Benedictine | [Resident Assistant](https://carejobs.now/jobs/benedictine/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Ellendale, ND |  | Dec 16 |
 | CommonSpirit Health | [Patient Companion](https://carejobs.now/jobs/commonspirit-health/patient-companion?utm_source=github&utm_medium=caregiver-jobs-list) | Bismarck, ND | $15-$22.28/hr | Dec 14 |
@@ -43,11 +43,11 @@ Jump to: [Caregivers](#caregivers) (22), [Direct support professionals](#direct-
 
 ## Direct support professionals
 
-**12 open in North Dakota. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/north-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
+**12 open in North Dakota. Updated Jan 1, 2027.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/north-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Minot, Grand Forks and 1 more, ND |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Minot, Grand Forks and 1 more, ND |  | Dec 31 |
 | Kalix | [Direct Support Professional](https://carejobs.now/jobs/kalix/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Minot and Rolla, ND |  | Dec 21 |
 | CommonSpirit Health | [Direct Support Professional Lead](https://carejobs.now/jobs/commonspirit-health/direct-support-professional-lead?utm_source=github&utm_medium=caregiver-jobs-list) | Grafton and Fargo, ND | $17.28-$29.54/hr | Dec 11 |
 | Anne Carlsen Center | [Direct Support Professional (DSP)- Fargo](https://carejobs.now/jobs/anne-carlsen-center/direct-support-professional-dsp-fargo?utm_source=github&utm_medium=caregiver-jobs-list) | Fargo, ND |  | Nov 16 |

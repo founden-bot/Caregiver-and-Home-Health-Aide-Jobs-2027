@@ -1,15 +1,15 @@
 ---
 title: "Home Health Aide (HHA) Jobs by State (2027)"
-description: "3,884 open jobs for home health aides, by state, with the pay each posting states. Updated every day."
+description: "5,088 open jobs for home health aides, by state, with the pay each posting states. Updated every day."
 ---
 
 # Home Health Aide (HHA) Jobs by State (2027)
 
-**3,884 open in 44 states and Washington, DC. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $16.00 and $20.50, with $18.65 in the middle. [All of them, with filters](https://carejobs.now/occupations/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list).
+**5,088 open in 44 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $16.00 and $20.50, with $18.65 in the middle. [All of them, with filters](https://carejobs.now/occupations/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) · [All caregiver and home health aide jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -22,39 +22,39 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Alabama](../states/alabama.md) | 26 | $14.50 to $15.00 |
 | [Arizona](../states/arizona.md) | 30 | $17.25 to $20.30 |
 | [Arkansas](../states/arkansas.md) | 6 |  |
-| [California](../states/california.md) | 222 | $19.63 to $22.50 |
+| [California](../states/california.md) | 217 | $19.50 to $22.50 |
 | [Colorado](../states/colorado.md) | 6 | $20.00 to $20.38 |
-| [Connecticut](../states/connecticut.md) | 37 | $18.74 to $21.00 |
-| [Delaware](../states/delaware.md) | 25 | $16.75 to $19.27 |
+| [Connecticut](../states/connecticut.md) | 35 | $18.70 to $20.95 |
+| [Delaware](../states/delaware.md) | 31 | $16.88 to $19.14 |
 | [District of Columbia](../states/district-of-columbia.md) | 9 | $20.45 to $21.18 |
-| [Florida](../states/florida.md) | 728 | $16.00 to $18.00 |
-| [Georgia](../states/georgia.md) | 55 | $13.00 to $16.50 |
+| [Florida](../states/florida.md) | 848 | $16.00 to $18.00 |
+| [Georgia](../states/georgia.md) | 101 | $13.00 to $16.50 |
 | [Idaho](../states/idaho.md) | 6 |  |
-| [Illinois](../states/illinois.md) | 49 | $17.25 to $19.00 |
-| [Indiana](../states/indiana.md) | 133 | $16.00 to $17.00 |
-| [Iowa](../states/iowa.md) | 18 | $17.25 to $19.25 |
+| [Illinois](../states/illinois.md) | 656 | $17.25 to $19.00 |
+| [Indiana](../states/indiana.md) | 205 | $16.00 to $17.00 |
+| [Iowa](../states/iowa.md) | 19 | $17.38 to $19.13 |
 | [Kansas](../states/kansas.md) | 15 | $16.75 to $18.63 |
 | [Kentucky](../states/kentucky.md) | 12 | $16.63 to $17.38 |
-| [Louisiana](../states/louisiana.md) | 9 |  |
+| [Louisiana](../states/louisiana.md) | 10 |  |
 | [Maine](../states/maine.md) | 5 |  |
-| [Maryland](../states/maryland.md) | 33 | $19.48 to $21.09 |
-| [Massachusetts](../states/massachusetts.md) | 321 | $19.50 to $22.00 |
-| [Michigan](../states/michigan.md) | 68 | $16.50 to $17.50 |
-| [Minnesota](../states/minnesota.md) | 66 | $20.00 to $21.95 |
+| [Maryland](../states/maryland.md) | 34 | $19.21 to $21.13 |
+| [Massachusetts](../states/massachusetts.md) | 322 | $19.50 to $22.00 |
+| [Michigan](../states/michigan.md) | 103 | $16.50 to $17.50 |
+| [Minnesota](../states/minnesota.md) | 67 | $20.00 to $21.95 |
 | [Mississippi](../states/mississippi.md) | 10 |  |
-| [Missouri](../states/missouri.md) | 46 | $16.38 to $19.27 |
+| [Missouri](../states/missouri.md) | 64 | $16.25 to $19.51 |
 | [Montana](../states/montana.md) | 5 |  |
 | [Nebraska](../states/nebraska.md) | 17 | $19.00 to $22.00 |
 | [Nevada](../states/nevada.md) | 6 |  |
 | [New Hampshire](../states/new-hampshire.md) | 12 | $19.63 to $20.69 |
-| [New Jersey](../states/new-jersey.md) | 683 | $18.75 to $20.50 |
+| [New Jersey](../states/new-jersey.md) | 676 | $18.81 to $20.50 |
 | [New Mexico](../states/new-mexico.md) | 18 | $17.00 to $19.75 |
 | [New York](../states/new-york.md) | 380 | $19.65 to $22.00 |
 | [North Carolina](../states/north-carolina.md) | 30 | $16.25 to $18.88 |
-| [Ohio](../states/ohio.md) | 173 | $15.50 to $17.00 |
-| [Oklahoma](../states/oklahoma.md) | 36 | $16.75 to $19.40 |
+| [Ohio](../states/ohio.md) | 232 | $15.50 to $17.00 |
+| [Oklahoma](../states/oklahoma.md) | 37 | $16.75 to $19.40 |
 | [Oregon](../states/oregon.md) | 8 | $25.62 to $27.20 |
-| [Pennsylvania](../states/pennsylvania.md) | 598 | $12.00 to $14.00 |
+| [Pennsylvania](../states/pennsylvania.md) | 849 | $12.00 to $14.00 |
 | [Rhode Island](../states/rhode-island.md) | 9 | $21.50 to $22.00 |
 | [South Carolina](../states/south-carolina.md) | 26 | $15.00 to $18.81 |
 | [Tennessee](../states/tennessee.md) | 33 | $17.00 to $18.69 |
@@ -63,7 +63,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | [Virginia](../states/virginia.md) | 44 | $17.25 to $21.00 |
 | [Washington](../states/washington.md) | 57 | $23.00 to $25.00 |
 | [West Virginia](../states/west-virginia.md) | 10 | $15.00 to $16.25 |
-| [Wisconsin](../states/wisconsin.md) | 12 | $17.94 to $21.55 |
+| [Wisconsin](../states/wisconsin.md) | 11 | $17.94 to $21.55 |
 
 ## Jobs
 
@@ -71,13 +71,87 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Help at Home | [APD Home Health Aide/Certified Nursing Assistant - Daytona Beach, FL](https://carejobs.now/jobs/help-at-home/apd-home-health-aide-certified-nursing-assistant-daytona-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Daytona Beach, FL |  | Jan 1 |
+| Help at Home | [APD Home Health Aide/Certified Nursing Assistant - Hollywood, FL](https://carejobs.now/jobs/help-at-home/apd-home-health-aide-certified-nursing-assistant-hollywood-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Hollywood, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Boynton Beach, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-boynton-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Boynton Beach, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Bucyrus, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-bucyrus-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Bucyrus, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Apopka, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-apopka-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Apopka, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Belle Glade, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-belle-glade-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Belle Glade, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Belleair Beach, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-belleair-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Belleair Beach, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Casselberry, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-casselberry-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Casselberry, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Clermont, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-clermont-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Clermont, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Cocoa, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-cocoa-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Cocoa, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Cortez, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-cortez-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Cortez, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Dade City, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-dade-city-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Dade City, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Daytona Beach, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-daytona-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Daytona Beach, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Debary, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-debary-fl?utm_source=github&utm_medium=caregiver-jobs-list) | DeBary, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Eustis, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-eustis-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Eustis, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Fort Lauderdale, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-fort-lauderdale-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Lauderdale, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Fort Myers, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-fort-myers-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Myers, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Gainesville, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-gainesville-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Gainesville, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Hastings, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-hastings-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Hastings, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Holiday, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-holiday-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Holiday, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Hollywood, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-hollywood-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Hollywood, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Homestead, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-homestead-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Homestead, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Indian Rocks Beach, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-indian-rocks-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Indian Rocks Beach, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Indiantown, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-indiantown-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Indiantown, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Inverness, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-inverness-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Inverness, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Jacksonville, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-jacksonville-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Jacksonville, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Jupiter, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-jupiter-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Jupiter, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Kissimmee, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-kissimmee-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Kissimmee, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Lake Mary, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-lake-mary-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Lake Mary, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Lecanto, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-lecanto-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Lecanto, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Certified Nursing Assistant (CNA) - Melbourne, FL](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-certified-nursing-assistant-cna-melbourne-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Melbourne, FL |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Cincinnati, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-cincinnati-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Cincinnati, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Circleville, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-circleville-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Circleville, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Columbus, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-columbus-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Grove City, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-grove-city-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Grove City, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Hamilton, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-hamilton-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Hamilton, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Marion, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-marion-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Marysville, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-marysville-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Marysville, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - New Carlisle, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-new-carlisle-oh?utm_source=github&utm_medium=caregiver-jobs-list) | New Carlisle, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide (HHA) - Xenia, OH](https://carejobs.now/jobs/help-at-home/home-health-aide-hha-xenia-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Xenia, OH |  | Jan 1 |
+| Help at Home | [Home Health Aide - Auburn, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-auburn-in?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Bedford, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-bedford-in?utm_source=github&utm_medium=caregiver-jobs-list) | Bedford, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Bloomington, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-bloomington-in?utm_source=github&utm_medium=caregiver-jobs-list) | Bloomington, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Boswell, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-boswell-in?utm_source=github&utm_medium=caregiver-jobs-list) | Boswell, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Brazil, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-brazil-in?utm_source=github&utm_medium=caregiver-jobs-list) | Brazil, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Columbus, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-columbus-in?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Crown Point, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-crown-point-in?utm_source=github&utm_medium=caregiver-jobs-list) | Crown Point, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Elkhart, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-elkhart-in?utm_source=github&utm_medium=caregiver-jobs-list) | Elkhart, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Evansville, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-evansville-in?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Fishers, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-fishers-in?utm_source=github&utm_medium=caregiver-jobs-list) | Fishers, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Fort Wayne, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-fort-wayne-in?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - French Lick, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-french-lick-in?utm_source=github&utm_medium=caregiver-jobs-list) | French Lick, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Greenwood, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-greenwood-in?utm_source=github&utm_medium=caregiver-jobs-list) | Greenwood, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Jasper, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-jasper-in?utm_source=github&utm_medium=caregiver-jobs-list) | Jasper, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - La Porte, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-la-porte-in?utm_source=github&utm_medium=caregiver-jobs-list) | La Porte, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Lebanon, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-lebanon-in?utm_source=github&utm_medium=caregiver-jobs-list) | Lebanon, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Marion, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-marion-in?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Mitchell, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-mitchell-in?utm_source=github&utm_medium=caregiver-jobs-list) | Mitchell, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - New Albany, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-new-albany-in?utm_source=github&utm_medium=caregiver-jobs-list) | New Albany, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - North Vernon, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-north-vernon-in?utm_source=github&utm_medium=caregiver-jobs-list) | North Vernon, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Otwell, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-otwell-in?utm_source=github&utm_medium=caregiver-jobs-list) | Otwell, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Peru, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-peru-in?utm_source=github&utm_medium=caregiver-jobs-list) | Peru, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Plymouth, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-plymouth-in?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Portage, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-portage-in?utm_source=github&utm_medium=caregiver-jobs-list) | Portage, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Seymour, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-seymour-in?utm_source=github&utm_medium=caregiver-jobs-list) | Seymour, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - South Bend, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-south-bend-in?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Sullivan, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-sullivan-in?utm_source=github&utm_medium=caregiver-jobs-list) | Sullivan, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Union Mills, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-union-mills-in?utm_source=github&utm_medium=caregiver-jobs-list) | Union Mills, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Vincennes, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-vincennes-in?utm_source=github&utm_medium=caregiver-jobs-list) | Vincennes, IN |  | Jan 1 |
+| Help at Home | [Home Health Aide - Wanatah, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-wanatah-in?utm_source=github&utm_medium=caregiver-jobs-list) | Wanatah, IN |  | Jan 1 |
+| HouseWorks Home Care | [Home Health Aide / CNA](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, Newton and 10 more, MA | $20-$22/hr | Dec 31 |
+| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Trussville, AL | $13-$28.20/hr | Dec 31 |
+| Valley Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/valley-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Coudersport, North Lebanon Township and 23 more, PA |  | Dec 31 |
+| Angels of Care Pediatric Home Health | [Home Health Aide (HHA)](https://carejobs.now/jobs/angels-of-care-pediatric-home-health/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Pittsburgh and Allentown, PA | $16+/hour | Dec 30 |
 | Guardian Angel Senior Services | [Home Care Aide (HHA, CNA, PCA) /no experience - Shrewsbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-shrewsbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Shrewsbury, MA | $18-$20/hr | Dec 30 |
 | Guardian Angel Senior Services | [Home Health Aide/Certified Nursing Assistants/PCA - Medway, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-health-aide-certified-nursing-assistants-pca-medway-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$23/hr | Dec 30 |
 | Right at Home Northeast MS | [Home Health Aide and/or Personal Care Assistant](https://carejobs.now/jobs/right-at-home-northeast-ms/home-health-aide-and-or-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | New Albany, Saltillo and 2 more, MS | $11-$13/hr | Dec 30 |
-| Valley Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/valley-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Thompsontown, Kutztown and 23 more, PA |  | Dec 30 |
 | Affirmed Home Care | [Home Health Aide](https://carejobs.now/jobs/affirmed-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, New Haven and 7 more, CT |  | Dec 29 |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA)/Home Health Aide (HHA) - Pediatrics](https://carejobs.now/jobs/bayada/certified-nursing-assistant-cna-home-health-aide-hha-pediatrics?utm_source=github&utm_medium=caregiver-jobs-list) | St. Marys, Indiana and 2 more, PA |  | Dec 29 |
 | BAYADA Home Health Care | [Home Health Aide (HHA) In-Home Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-in-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, FL | $17-19/hour | Dec 29 |
+| Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Emerson, Wayne Township and 4 more, NJ |  | Dec 29 |
 | Care Options for Kids | [Certified Nursing Assistant (CNA) / Home Health Aide (HHA)](https://carejobs.now/jobs/care-options-for-kids/certified-nursing-assistant-cna-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | St. Cloud, Boca Raton and 7 more, FL |  | Dec 29 |
 | Giving Home Health Care | [Home Health Aide (HHA) or Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta and Augusta, GA | $14-$20/hr | Dec 29 |
 | Guardian Angel Senior Services | [CNA HHA CAREGIVERS - North Adams, MA](https://carejobs.now/jobs/guardian-angel-senior-services/cna-hha-caregivers-north-adams-ma?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, MA | $18-$20/hr | Dec 29 |
@@ -121,19 +195,18 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | BAYADA Home Health Care | [Home Health Aide- Adult Care](https://carejobs.now/jobs/bayada/home-health-aide-adult-care?utm_source=github&utm_medium=caregiver-jobs-list) | Wilkes-Barre and Dallas, PA |  | Dec 15 |
 | BrightStar Care Franchise Network | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waltham and Concord, MA |  | Dec 15 |
 | La Vita Bella | [Home Health Aide](https://carejobs.now/jobs/la-vita-bella/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rio Rancho, NM | $16-$25/hr | Dec 15 |
+| CareSphere | [Home Health Aide or CNA](https://carejobs.now/jobs/caresphere/home-health-aide-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Boyertown, Monroeville and 1 more, PA | $15-$22/hr | Dec 14 |
 | CommonSpirit Health | [Home Health Aide](https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Merced, CA | $17.24-$27.35/hr | Dec 14 |
 | Preferred Care at Home | [Home Health Aide (HHA)](https://carejobs.now/jobs/preferred-care-at-home/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sacramento and El Dorado Hills, CA |  | Dec 14 |
-| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Trussville, AL | $13-$28.20/hr | Dec 13 |
 | Healthy At Home Caregivers | [Home Health Aide](https://carejobs.now/jobs/healthy-at-home-caregivers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rancho Santa Margarita and Irvine, CA |  | Dec 12 |
 | AdvisaCare | [Home Health Aide](https://carejobs.now/jobs/advisacare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Petoskey and Traverse City, MI |  | Dec 11 |
 | Alivia Care | [Hospice Aide (Inpatient/7PM-7AM)](https://carejobs.now/jobs/alivia-care/hospice-aide-inpatient-7pm-7am?utm_source=github&utm_medium=caregiver-jobs-list) | Jacksonville, FL |  | Dec 11 |
 | Always Best Care Senior Services | [Home Health Aide (HHA) / Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/home-health-aide-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Minerva, Wellsville and 8 more, OH | $14-$18/hr | Dec 11 |
 | Comfort Keepers | [Home Health Aide](https://carejobs.now/jobs/comfort-keepers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Winter Haven and Green Cove Springs, FL |  | Dec 11 |
-| HouseWorks Home Care | [Home Health Aide/CNA](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, Burlington and 10 more, MA | $20-$22/hr | Dec 11 |
 | Lorian Health | [Home Health Aide - HHA](https://carejobs.now/jobs/lorian-health/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | San Diego, CA |  | Dec 11 |
+| Sunrise Senior Living | [HHA](https://carejobs.now/jobs/sunrise-senior-living/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Dix Hills and New York, NY |  | Dec 11 |
 | Hospice of the Piedmont | [Home Health Aide (CNA)](https://carejobs.now/jobs/hospice-of-the-piedmont/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Culpeper, VA | $20-$24/hr | Dec 10 |
 | LCS (Life Care Services) | [CNA/Home Health Aide](https://carejobs.now/jobs/lcs-life-care-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | The Villages, FL | $15.00/hr | Dec 10 |
-| Maxim Healthcare Services | [Home Care Aide](https://carejobs.now/jobs/maxim-healthcare-services/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Palo Alto and San Diego, CA | $20-$25/hr | Dec 10 |
 | Suncrest Health Services | [Certified Nursing Assistant /Home Health Aide](https://carejobs.now/jobs/suncrest-health-services/certified-nursing-assistant-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Daly City, Fremont and 6 more, CA |  | Dec 10 |
 | UnitedHealth Group | [Home Health Aide - Buffalo, NY](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-buffalo-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Buffalo, NY | $18.65 to $24.23 per hour | Dec 10 |
 | BAYADA Home Health Care | [Home Health Aide - Pediatrics](https://carejobs.now/jobs/bayada/home-health-aide-pediatrics?utm_source=github&utm_medium=caregiver-jobs-list) | DuBois, Clearfield and 3 more, PA | $15.50/hour | Dec 9 |
@@ -157,8 +230,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Right at Home Cleveland West | [Home Health Aide](https://carejobs.now/jobs/right-at-home-cleveland-west/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wellington, OH | $15-$20/hr | Dec 3 |
 | UnitedHealth Group | [Home Health Aide PRN](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Covington and College Park, GA | $13-$20/hr | Dec 3 |
 | VitalCaring | [Home Health Aide](https://carejobs.now/jobs/vitalcaring/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wiggins, MS |  | Dec 2 |
-| Cape Senior Home Healthcare | [Home Health AIde](https://carejobs.now/jobs/cape-senior-home-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$23/hr | Dec 1 |
-| Maxim Healthcare Services | [CNA - Home Health Aide](https://carejobs.now/jobs/maxim-healthcare-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Savannah, GA | $13-$16 / per hour | Dec 1 |
+| Cape Senior Home Healthcare | [HHA](https://carejobs.now/jobs/cape-senior-home-healthcare/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$23/hr | Dec 1 |
 | BAYADA Home Health Care | [Home Health Aide, Home Health](https://carejobs.now/jobs/bayada/home-health-aide-home-health?utm_source=github&utm_medium=caregiver-jobs-list) | Lewes, DE |  | Nov 30 |
 | BayCare Health System | [Home Health Aide](https://carejobs.now/jobs/baycare-health-system/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Largo, FL |  | Nov 30 |
 | CommonSpirit Health | [Home Health Aide - PRN](https://carejobs.now/jobs/commonspirit-health/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, IN | $17.24-$24.35/hr | Nov 27 |
@@ -166,6 +238,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | All Ways Caring HomeCare | [Evening / Overnight Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/evening-overnight-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Antioch and Modesto, CA | $17.80/hr | Nov 25 |
 | Assisting Hands Home Care | [HHA Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Pinellas Park, FL | $15-$20/hr | Nov 25 |
 | Benchmark Senior Living | [HHA Home Health Aide](https://carejobs.now/jobs/benchmark-senior-living/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Haverhill, MA | $19-$20.50/hr | Nov 25 |
+| Sunrise Senior Living | [HHA/PT](https://carejobs.now/jobs/sunrise-senior-living/hha-pt?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Nov 25 |
 | Brightview Senior Living | [Home Health Aide- PT](https://carejobs.now/jobs/brightview-senior-living/home-health-aide-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Orangeburg, NY | $21.75 - $25.00 /Hr | Nov 24 |
 | Masonicare | [CNA Home Health Aide (PER DIEM)](https://carejobs.now/jobs/masonicare/cna-home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | New Britain and Bridgeport, CT |  | Nov 23 |
 | BrightStar Care Franchise Network | [Per Diem Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/per-diem-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rochester and Duluth, MN | $19-$22/hr | Nov 20 |
@@ -189,85 +262,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Constant Care Health Services | [HHA](https://carejobs.now/jobs/constant-care-health-services/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY |  | Nov 11 |
 | Constant Care Health Services | [Home Health Aide (HHA)](https://carejobs.now/jobs/constant-care-health-services/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx and Brooklyn, NY | $19.10-$20/hr | Nov 11 |
 | Ideal Home Care Services | [Home Health Aide needed in Bayshore](https://carejobs.now/jobs/ideal-home-care-services/home-health-aide-needed-in-bayshore?utm_source=github&utm_medium=caregiver-jobs-list) | Islandia, NY | $19.75/hr | Nov 11 |
+| Philia Home Care | [Home Health Aide HHA](https://carejobs.now/jobs/philia-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Washington, DC | $18.4-$25/hr | Nov 11 |
 | Right at Home North Dallas | [Home Health Aide (HHA) (1 Year Experience Required)](https://carejobs.now/jobs/right-at-home-north-dallas/home-health-aide-hha-1-year-experience-required?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX | $15-$16/hr | Nov 11 |
 | Right at Home San Antonio | [Home Health Aide](https://carejobs.now/jobs/right-at-home-san-antonio/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | N/a and San Antonio, TX |  | Nov 11 |
 | SYNERGY HomeCare (Barboursville, WV) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-barboursville-wv/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Huntington, WV | $14.00-$16.00 per hour | Nov 11 |
 | VNA Health Group | [Hospice Home Health Aide](https://carejobs.now/jobs/vna-health-group/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Toms River Township, NJ | $16.00 - $24.00/hour | Nov 10 |
 | Franciscan Health | [Hospice Home Health Aide](https://carejobs.now/jobs/franciscan-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, IN |  | Nov 6 |
 | VNA Health Group | [Home Health Aide](https://carejobs.now/jobs/vna-health-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Englewood, NJ | $16.00 - $24.00/hour | Nov 6 |
-| Addus HomeCare | [Home Health Aide](https://carejobs.now/jobs/addus-homecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Redding, Palo Alto and 3 more, CA |  | Nov 5 |
-| Addus HomeCare | [Home Health Aide (HHA)](https://carejobs.now/jobs/addus-homecare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Okemos, MI |  | Nov 5 |
-| Addus HomeCare | [Home Health Aide Flex](https://carejobs.now/jobs/addus-homecare/home-health-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM | $17.00 per hour | Nov 5 |
-| Assisting Hands Home Care | [Home Health Aide](https://carejobs.now/jobs/assisting-hands-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Orland Park, IL | $16-$18.50/hr | Nov 5 |
-| Caring Hospice Services | [Certified Home Health Aide](https://carejobs.now/jobs/caring-hospice-services/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Stamford, CT |  | Nov 5 |
-| Right at Home Plant City | [Certified Nurse Assistants (CNAs) and Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-plant-city/certified-nurse-assistants-cnas-and-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Lakeland, Tampa and 2 more, FL | $15-$18/hr | Nov 5 |
-| Sentara Health | [Home Health Aide](https://carejobs.now/jobs/sentara-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Dumfries, VA | $20.1-$29.63/hr | Nov 5 |
-| ComForCare | [Full Time Home Health Aide](https://carejobs.now/jobs/comforcare/full-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Somerville, NJ | $19-$20/hr | Nov 4 |
-| Discovery At Home | [Home Health Aide/CNA - Tampa, FL](https://carejobs.now/jobs/discovery-at-home/home-health-aide-cna-tampa-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Tampa, FL |  | Nov 4 |
-| Rockaway Home Care | [Home Health Aide (HHA) / Personal Care Aide (PCA)](https://carejobs.now/jobs/rockaway-home-care/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx, New York and 1 more, NY | $18-$22/hr | Nov 4 |
-| UnitedHealth Group | [CNA / Home Health Aide - Part-time](https://carejobs.now/jobs/unitedhealth-group/cna-home-health-aide-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Bellevue, WA | $14.00 to $37.75 per hour | Nov 4 |
-| UnitedHealth Group | [HHA Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | West Orange Township, NJ | $13-$24.23/hr | Nov 4 |
-| Right at Home South Columbus Metro | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-south-columbus-metro/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Logan, OH | $16/hr | Nov 3 |
-| BAYADA Home Health Care | [Home Health Aide (HHA) - Adult Home Care](https://carejobs.now/jobs/bayada/home-health-aide-hha-adult-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | West Chester, Oxford and 1 more, PA | $16.00 - $18.00 / hour | Oct 30 |
-| Home Helpers Home Care | [Home Health Aide Flexiable Shifts Southern Bergen County](https://carejobs.now/jobs/home-helpers-home-care/home-health-aide-flexiable-shifts-southern-bergen-county?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Lee, NJ | $20-$23/hr | Oct 30 |
-| UnitedHealth Group | [Home Health Aide Per Diem](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Shelton, CT | $13.00 to $20.00 per hour | Oct 30 |
-| A Place At Home West Chester | [Home Health Aide - Oxford, OH](https://carejobs.now/jobs/a-place-at-home-west-chester/home-health-aide-oxford-oh?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, OH |  | Oct 29 |
-| Affirmed Home Care | [Certified Home Health Aide HHA](https://carejobs.now/jobs/affirmed-home-care/certified-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens Village, NY | $20/hr | Oct 29 |
-| Always Best Care Boerne | [Home Health Aide](https://carejobs.now/jobs/always-best-care-boerne/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fredericksburg, TX | $14-$16/hr | Oct 29 |
-| Amada Senior Care Cincinnati | [Home Health Aide / CareGiver](https://carejobs.now/jobs/amada-senior-care-cincinnati/home-health-aide-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cincinnati, OH | $15-$18/hr | Oct 29 |
-| Amada Senior Care NorthShore | [Home Health Aide needed](https://carejobs.now/jobs/amada-senior-care-northshore/home-health-aide-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Highwood, IL | $16.50 - $18.00 per hour | Oct 29 |
-| Anchor Health | [Hospice Home Health Aide](https://carejobs.now/jobs/anchor-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Walnut Creek, Pleasanton and 3 more, CA |  | Oct 29 |
-| Buckeye State Health and Family Services | [Home Health Aide](https://carejobs.now/jobs/buckeye-state-health-and-family-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Marion, Kent and 5 more, OH |  | Oct 29 |
-| CareSphere | [Home Health Aide Same Day Pay](https://carejobs.now/jobs/caresphere/home-health-aide-same-day-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Greensburg, Bethlehem and 8 more, PA | $17-$19/hr | Oct 29 |
-| Castle Rock Home Care | [HHA / PCA Home Health Aide / Personal Care Aide Night shift](https://carejobs.now/jobs/castle-rock-home-care/hha-pca-home-health-aide-personal-care-aide-night-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Bronx, NY |  | Oct 29 |
-| Central Florida Care Group | [Home Health Aide or CNA in Davenport](https://carejobs.now/jobs/central-florida-care-group/home-health-aide-or-cna-in-davenport?utm_source=github&utm_medium=caregiver-jobs-list) | Davenport, FL | $16-$18/hr | Oct 29 |
-| Dial-a-Nurse | [Home Health Aide or CNA](https://carejobs.now/jobs/dial-a-nurse/home-health-aide-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Palmetto, Bradenton and 6 more, FL |  | Oct 29 |
-| Elite Healthcare Consultants | [Home Health Aide](https://carejobs.now/jobs/elite-healthcare-consultants/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Grahamsville, Gloversville and 6 more, NY | $18.65-$19/hr | Oct 29 |
-| Etairos Health | [Home Health Aide](https://carejobs.now/jobs/etairos-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sanford, Temple Terrace and 23 more, FL | $15-$17/hr | Oct 29 |
-| Four Seasons Home Health Care | [Home Health Aide (HHA) Multiple NYC Locations](https://carejobs.now/jobs/four-seasons-home-health-care/home-health-aide-hha-multiple-nyc-locations?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $19.65/hr | Oct 29 |
-| Gardenview Home Care | [Home Health Aide](https://carejobs.now/jobs/gardenview-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waretown, Ocean Township and 8 more, NJ |  | Oct 29 |
-| Gardenview Home Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/gardenview-home-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Penns Grove, NJ |  | Oct 29 |
-| Gardenview Home Care | [Home Health Aide Wildwood](https://carejobs.now/jobs/gardenview-home-care/home-health-aide-wildwood?utm_source=github&utm_medium=caregiver-jobs-list) | West Wildwood, NJ |  | Oct 29 |
-| Glengariff Rehabilitation and Healthcare Center | [HHA (Home Health Aide)](https://carejobs.now/jobs/glengariff-rehabilitation-and-healthcare-center/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Cove, NY | up to $20/hour | Oct 29 |
-| Hanford Home Health | [Home Health Aide (CNA) – Per Diem](https://carejobs.now/jobs/hanford-home-health/home-health-aide-cna-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Kennewick, WA | $24-$32/hr | Oct 29 |
-| Maya Home Care | [Home Health Aide](https://carejobs.now/jobs/maya-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bergenfield, NJ | $25/hr | Oct 29 |
-| Northern Light Health | [Home Health Aide/CNA](https://carejobs.now/jobs/northern-light-health/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | South Portland, Presque Isle and 2 more, ME |  | Oct 29 |
-| Norwood Crossing | [Home Health Aide](https://carejobs.now/jobs/norwood-crossing/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Chicago, IL |  | Oct 29 |
-| Peregrine Senior Living | [Home Health Aide (HHA)/ Personal Care Aide (PCA)](https://carejobs.now/jobs/peregrine-senior-living/home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Skaneateles, NY | $20-$21/hr | Oct 29 |
-| Right at Home Boston Southwest | [Home Health Aide](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Attleboro, MA | $16-$19/hr | Oct 29 |
-| Right at Home Boston Southwest | [Home Health Aide (HHA, CNA, PCA) with Weekend Availability](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide-hha-cna-pca-with-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Brockton, MA | $16.00-$19.00 per hour | Oct 29 |
-| Right at Home Greater Jax | [Certified Nursing Assistant (CNA) or Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-greater-jax/certified-nursing-assistant-cna-or-home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Palm Coast, FL |  | Oct 29 |
-| Right at Home Greater Jax | [Home Health Aide](https://carejobs.now/jobs/right-at-home-greater-jax/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Orange Park, Palm Coast and 1 more, FL |  | Oct 29 |
-| Right at Home Greater Jax | [Home Health Aide (HHA), Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/right-at-home-greater-jax/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Jacksonville, Palm Coast and 1 more, FL |  | Oct 29 |
-| Right at Home Greater Jax | [Weekend Home Health Aide](https://carejobs.now/jobs/right-at-home-greater-jax/weekend-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Jacksonville, FL | $15/hr | Oct 29 |
-| Right at Home Morgantown | [Home Health Aide](https://carejobs.now/jobs/right-at-home-morgantown/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Wheeling, WV | $14-$16/hr | Oct 29 |
-| Right at Home South Shore Long Island | [Valley Stream Home Health Aide HHA Personal Care Aide PCA](https://carejobs.now/jobs/right-at-home-south-shore-long-island/valley-stream-home-health-aide-hha-personal-care-aide-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Valley Stream, NY | $20/hr | Oct 29 |
-| Right at Home Tolland | [Home Health Aide (HHA)](https://carejobs.now/jobs/right-at-home-tolland/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Tolland, CT | $17-$19/hr | Oct 29 |
-| Right at Home Westchester | [Home Health Aide](https://carejobs.now/jobs/right-at-home-westchester/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Port Chester, NY | $20-$21/hr | Oct 29 |
-| SYNERGY HomeCare (New York, NY) | [Home Health Aide](https://carejobs.now/jobs/synergy-homecare-new-york-ny/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Nassau, NY | $19-$22/hr | Oct 29 |
-| The Lakes Home Care | [Home Health Aide](https://carejobs.now/jobs/the-lakes-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Englewood, Riviera Beach and 5 more, FL |  | Oct 29 |
-| The Lakes Home Care | [Home Health Aide (HHA) Miami Beach](https://carejobs.now/jobs/the-lakes-home-care/home-health-aide-hha-miami-beach?utm_source=github&utm_medium=caregiver-jobs-list) | Miami Beach, FL |  | Oct 29 |
-| The Lakes Home Care | [Home Health Aide in North Port](https://carejobs.now/jobs/the-lakes-home-care/home-health-aide-in-north-port?utm_source=github&utm_medium=caregiver-jobs-list) | North Port, FL |  | Oct 29 |
-| The Paramount at Somers Rehabilitation and Nursing Center | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-paramount-at-somers-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Somers, NY | $22.00 per hour | Oct 29 |
-| The Phoenix Rehabilitation and Nursing Center | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-phoenix-rehabilitation-and-nursing-center/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Brooklyn, NY | $18 per hour | Oct 29 |
-| The Wyndmoor of Castleton | [Home Health Aide (HHA)](https://carejobs.now/jobs/the-wyndmoor-of-castleton/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN | $17-$18/hr | Oct 29 |
-| ComForCare | [Part Time Home Health Aide](https://carejobs.now/jobs/comforcare/part-time-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Somerset, NJ | $19-$20/hr | Oct 26 |
-| Pathways Healthcare | [Home Health Aide](https://carejobs.now/jobs/pathways-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Londonderry, NH |  | Oct 26 |
-| Benchmark Human Services-IN | [Home Health Aide (HHA) / Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/benchmark-human-services-in/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Valparaiso and Kendallville, IN | $16/hr | Oct 23 |
-| Castle Rock Home Care | [HHA/Home Health Aide needed for Deaf/HARD of Hearing Manhattan](https://carejobs.now/jobs/castle-rock-home-care/hha-home-health-aide-needed-for-deaf-hard-of-hearing-manhattan?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Oct 21 |
-| Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, Cottonwood and 1 more, AZ | $33,700-$56,900/yr | Oct 21 |
-| Avid Health at Home North Carolina | [Home Care Aides (PCA/HHA/CNA) - Join Our Team](https://carejobs.now/jobs/avid-health-at-home-north-carolina/home-care-aides-pca-hha-cna-join-our-team?utm_source=github&utm_medium=caregiver-jobs-list) | Hickory, NC | $13-$17/hr | Oct 20 |
-| Custom Home Health & Hospice | [Home Health Aide - Full Time](https://carejobs.now/jobs/custom-home-health-and-hospice/home-health-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Clarkston, MI |  | Oct 20 |
-| BrightSpring Health Services | [Home Health Aide - $3k Sign On](https://carejobs.now/jobs/brightspring-health-services/home-health-aide-3k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list) | Bayonne, NJ | $20.00 - $22.00 / Hour | Oct 19 |
-| Centria Healthcare | [Private Duty Home Health Aide (HHA/CNA)](https://carejobs.now/jobs/centria-healthcare/private-duty-home-health-aide-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Rapids, Saginaw and 1 more, MI | $16-$20/hr | Oct 19 |
-| Elder Care of Bemidji | [Home Health Aide (HHA) -](https://carejobs.now/jobs/elder-care-of-bemidji/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Bemidji, MN | $20.75-$23.5/hr | Oct 19 |
-| Cypress Garden Center for Nursing and Rehabilitation | [Home Health Aide (HHA)](https://carejobs.now/jobs/cypress-garden-center-for-nursing-and-rehabilitation/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Queens, NY | $18-$20/hr | Oct 18 |
-| VitalCaring | [Home Health Aide HHA](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Steubenville, OH |  | Oct 16 |
-| BrightStar Care Franchise Network | [Certified Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Providence, West Warwick and 7 more, MA | $18-$23/hr | Oct 15 |
-| LifeCare Home Health | [Private Duty Home Health Aide-Boerne](https://carejobs.now/jobs/lifecare-home-health/private-duty-home-health-aide-boerne?utm_source=github&utm_medium=caregiver-jobs-list) | San Antonio, TX |  | Oct 14 |
-| St. Paul's Senior Services | [Home Health Aide](https://carejobs.now/jobs/st-pauls-senior-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | San Diego, CA | $23-$29.23/hr | Oct 12 |
-| Right at Home Boston Northwest | [Home Health Aide/HHA](https://carejobs.now/jobs/right-at-home-boston-northwest/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, Carlisle and 3 more, MA | $18-$21/hr | Oct 9 |
-| Angels Care Home Health | [Home Health Aide - Apache Junction, AZ](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-apache-junction-az?utm_source=github&utm_medium=caregiver-jobs-list) | Apache Junction, AZ |  | Oct 8 |
-| Aveanna Healthcare | [Home Health Aide HHA PRN Part Time - Boynton Beach, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-boynton-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Boynton Beach, FL | $12-$22/hr | Oct 7 |
-| Aveanna Healthcare | [Home Health Aide HHA PRN Part Time - Port Saint Lucie, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-port-saint-lucie-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Port St. Lucie, FL | $12-$22/hr | Oct 7 |
-| Aveanna Healthcare | [Home Health Aide HHA PRN Part Time - Stuart, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-stuart-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Stuart, FL | $12-$22/hr | Oct 7 |
+| Addus HomeCare | [Flex Home Care Aide](https://carejobs.now/jobs/addus-homecare/flex-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Consequences, NM | $16 per hour | Nov 5 |
+| Addus HomeCare | [Home Care Aide Flex](https://carejobs.now/jobs/addus-homecare/home-care-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Sunland Park, Taos and 17 more, NM | $16-$16.50/hr | Nov 5 |

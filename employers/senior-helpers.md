@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Senior Helpers, with t
 
 # Senior Helpers: caregiver and home health aide jobs (2027)
 
-**47 open caregiver and home health aide jobs at Senior Helpers on this list. Updated Dec 31, 2026.** [Senior Helpers on CareJobs.Now](https://carejobs.now/employers/senior-helpers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**48 open caregiver and home health aide jobs at Senior Helpers on this list. Updated Jan 1, 2027.** [Senior Helpers on CareJobs.Now](https://carejobs.now/employers/senior-helpers?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -22,20 +22,22 @@ description: "Open caregiver and home health aide jobs at Senior Helpers, with t
 | [AidQuest (Chat) Caregiver / CNA Lead (corp paid) WEEKLY PAY](https://carejobs.now/jobs/senior-helpers/aidquest-chat-caregiver-cna-lead-corp-paid-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Knoxville, TN |  | May 24, 2023 |
 | [AidQuest (Chat) Caregiver Leads (corp paid)-WEEKLY PAY](https://carejobs.now/jobs/senior-helpers/aidquest-chat-caregiver-leads-corp-paid-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Athens, TN | $15-$18/hr | May 23, 2023 |
 | [Home Health Aide: East Naples](https://carejobs.now/jobs/senior-helpers/home-health-aide-east-naples?utm_source=github&utm_medium=caregiver-jobs-list) | Naples, FL | $18-$20/hr | Aug 2, 2021 |
-| [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, Guntersville and 4 more, AL |  | Dec 30 |
+| [CNA / Caregiver – Morning & Afternoon Shifts Available](https://carejobs.now/jobs/senior-helpers/cna-caregiver-morning-afternoon-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | La Plata, MD | $16.00-$19.00/hour | Dec 31 |
+| [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Huntsville, Guntersville and 4 more, AL |  | Dec 31 |
+| [Caregiver: CNA or HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-or-hha?utm_source=github&utm_medium=caregiver-jobs-list) | West Palm Beach, FL |  | Dec 31 |
+| [HHA/Home Aid](https://carejobs.now/jobs/senior-helpers/hha-home-aid?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown, DE | $16-$18/hr | Dec 31 |
+| [Overnight Weekend Caregiver/CNA/HHA](https://carejobs.now/jobs/senior-helpers/overnight-weekend-caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Lake, IN | $16-$17/hr | Dec 31 |
 | [Caregiver-LOS ALAMOS](https://carejobs.now/jobs/senior-helpers/caregiver-los-alamos?utm_source=github&utm_medium=caregiver-jobs-list) | Los Alamos, NM | $16-$20/hr | Dec 30 |
 | [Personal Care Specialist / Caregiver](https://carejobs.now/jobs/senior-helpers/personal-care-specialist-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO | $17-$22/hr | Dec 30 |
-| [Caregiver (Laurelville, Ohio)](https://carejobs.now/jobs/senior-helpers/caregiver-laurelville-ohio?utm_source=github&utm_medium=caregiver-jobs-list) | Laurelville, OH | $17-$20/hr | Dec 29 |
 | [Float Caregiver – Flexible Schedule / $15–$17/Hour / Milwaukee, WI](https://carejobs.now/jobs/senior-helpers/float-caregiver-flexible-schedule-15-17-hour-milwaukee-wi?utm_source=github&utm_medium=caregiver-jobs-list) | Milwaukee, WI | $15-$17/hr | Dec 29 |
 | [Home Health Aide](https://carejobs.now/jobs/senior-helpers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Whittier, Duarte and 2 more, CA |  | Dec 29 |
 | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage and Soldotna, AK |  | Dec 29 |
 | [Caregiver/CNA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK |  | Dec 28 |
 | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Chino Valley, AZ |  | Dec 28 |
-| [Certified Nursing Assistants / Home Health Aides](https://carejobs.now/jobs/senior-helpers/certified-nursing-assistants-home-health-aides?utm_source=github&utm_medium=caregiver-jobs-list) | Coconut Creek and Boca Raton, FL |  | Dec 28 |
 | [Caregiver-LOS LUNAS](https://carejobs.now/jobs/senior-helpers/caregiver-los-lunas?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $15-$20/hr | Dec 25 |
 | [Certified Home Health Aide (CHHA) – Caregiver](https://carejobs.now/jobs/senior-helpers/certified-home-health-aide-chha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Penns Grove, Millville and 2 more, NJ | $19/hr | Dec 24 |
-| [Part - Time Caregiver](https://carejobs.now/jobs/senior-helpers/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN | $15-$24/hr | Dec 23 |
-| [Caregiver/CNA](https://carejobs.now/jobs/senior-helpers/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Stone Mountain, Lilburn and 1 more, GA |  | Dec 18 |
+| [Part - Time Caregiver](https://carejobs.now/jobs/senior-helpers/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma, WA | $15-$24/hr | Dec 23 |
+| [Caregiver/CNA](https://carejobs.now/jobs/senior-helpers/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Kaneohe, HI |  | Dec 18 |
 | [Full-Time Caregiver](https://carejobs.now/jobs/senior-helpers/full-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Honolulu, HI |  | Dec 18 |
 | [Experienced Caregiver/Home Health Aide](https://carejobs.now/jobs/senior-helpers/experienced-caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Cheyenne, WY | $16-$23/hr | Dec 16 |
 | [AidQuest (Chat) Caregiver Leads (corp paid)](https://carejobs.now/jobs/senior-helpers/aidquest-chat-caregiver-leads-corp-paid?utm_source=github&utm_medium=caregiver-jobs-list) | Pelham, AL |  | Dec 10 |
@@ -59,4 +61,3 @@ description: "Open caregiver and home health aide jobs at Senior Helpers, with t
 | [Care Professional- Home Care Aide/CNA Winnsboro](https://carejobs.now/jobs/senior-helpers/care-professional-home-care-aide-cna-winnsboro?utm_source=github&utm_medium=caregiver-jobs-list) | Winnsboro, SC | $13-$17/hr | May 15, 2025 |
 | [Care Professional- Home Care Aide/CNA Blythewood](https://carejobs.now/jobs/senior-helpers/care-professional-home-care-aide-cna-blythewood?utm_source=github&utm_medium=caregiver-jobs-list) | Blythewood, SC |  | Jun 12, 2024 |
 | [Weekend - Home Health Aide](https://carejobs.now/jobs/senior-helpers/weekend-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Madison, WI | $16.5-$20/hr | Aug 8, 2023 |
-| [Home Health Aide/CNA](https://carejobs.now/jobs/senior-helpers/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Chicago, IL | $14.40-$19/hr | Apr 19, 2023 |

@@ -1,39 +1,44 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Colorado (2027)"
-description: "441 open caregiver and home health aide jobs in Colorado, at Action Behavior Centers, Caring Senior Service, ComForCare and others, with the pay each posting states. Updated every day."
+description: "443 open caregiver and home health aide jobs in Colorado, at Action Behavior Centers, Caring Senior Service, ComForCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Colorado (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Denver](../cities/denver-co.md) (9), [Fort Collins](../cities/fort-collins-co.md) (8), [Littleton](../cities/littleton-co.md) (8), [Aurora](../cities/aurora-co.md) (6)
+By city: [Denver](../cities/denver-co.md) (9), [Littleton](../cities/littleton-co.md) (9), [Fort Collins](../cities/fort-collins-co.md) (8), [Aurora](../cities/aurora-co.md) (6)
 
-Jump to: [Caregivers](#caregivers) (392), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (43)
+Jump to: [Caregivers](#caregivers) (394), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (43)
 
 ## Caregivers
 
-**392 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
+**394 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Colorado Springs, Littleton and 6 more, CO |  | Dec 31 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Colorado Springs, Littleton and 6 more, CO |  | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Eagle, Denver and 6 more, CO |  | Dec 31 |
+| Ciel Senior Living | [Resident Care Assistant](https://carejobs.now/jobs/ciel-senior-living/resident-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO |  | Dec 31 |
+| Assisting Hands Home Care | [PRN Overnight Caregivers](https://carejobs.now/jobs/assisting-hands-home-care/prn-overnight-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, CO | $19-$25/hr | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, CO |  | Dec 31 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, Aurora and 8 more, CO |  | Dec 31 |
+| Home Helpers Home Care | [Weld County Caregiver](https://carejobs.now/jobs/home-helpers-home-care/weld-county-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Greeley, CO | $19-$20/hr | Dec 31 |
+| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Englewood and Fort Collins, CO |  | Dec 31 |
+| Intermountain Health | [Nutrition Care Associate PRN](https://carejobs.now/jobs/intermountain-health/nutrition-care-associate-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette and Brighton, CO | $17.68-$24.38/hr | Dec 31 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Broomfield, Littleton and 3 more, CO |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO |  | Dec 31 |
+| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, Westminster and 1 more, CO |  | Dec 31 |
 | Senior Helpers | [Personal Care Specialist / Caregiver](https://carejobs.now/jobs/senior-helpers/personal-care-specialist-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO | $17-$22/hr | Dec 30 |
 | Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, CO |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Eagle, Denver and 6 more, CO |  | Dec 30 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evergreen, Lakewood and 1 more, CO |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, CO |  | Dec 30 |
-| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, Aurora and 8 more, CO |  | Dec 30 |
 | MBK Senior Living | [Caregiver](https://carejobs.now/jobs/mbk-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Colorado |  | Dec 30 |
 | MBK Senior Living | [PT Caregiver](https://carejobs.now/jobs/mbk-senior-living/pt-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Colorado |  | Dec 30 |
 | Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Clifton, Littleton and 3 more, CO | $12-$21.50/hr | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, Broomfield and 3 more, CO |  | Dec 30 |
-| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO |  | Dec 30 |
-| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, Westminster and 1 more, CO |  | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Colorado Springs, Broomfield and 1 more, CO |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Parker, CO |  | Dec 29 |
 | Frontline Management | [Caregiver Fulltime Dayshift](https://carejobs.now/jobs/frontline-management/caregiver-fulltime-dayshift?utm_source=github&utm_medium=caregiver-jobs-list) | Lafayette, CO | $19 - $21/hour | Dec 28 |
@@ -43,7 +48,6 @@ Jump to: [Caregivers](#caregivers) (392), [Home health aides](#home-health-aides
 | Epic Healthcare | [Caregiver](https://carejobs.now/jobs/epic-healthcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lakewood, CO |  | Dec 28 |
 | Human Touch Health Care | [Personal Care Worker](https://carejobs.now/jobs/human-touch-health-care/personal-care-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, Commerce City and 1 more, CO | $18-$19.29/hr | Dec 28 |
 | Intermountain Health | [Nutrition Care Associate](https://carejobs.now/jobs/intermountain-health/nutrition-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Brighton, CO | $17.68-$24.38/hr | Dec 28 |
-| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Englewood and Fort Collins, CO |  | Dec 25 |
 | Home Helpers Home Care | [Personal Caregiver](https://carejobs.now/jobs/home-helpers-home-care/personal-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Loveland, CO | $17.50-$20/hr | Dec 24 |
 | Caring Senior Service | [\* Caregivers Needed \*](https://carejobs.now/jobs/caring-senior-service/caregivers-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, CO |  | Dec 23 |
 | MBK Senior Living | [Caregiver - PRN Flexible Shift](https://carejobs.now/jobs/mbk-senior-living/caregiver-prn-flexible-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Loveland: Seven Lakes, CO | $ 19.00 - $ 21.00 Per hour | Dec 23 |
@@ -57,14 +61,10 @@ Jump to: [Caregivers](#caregivers) (392), [Home health aides](#home-health-aides
 | Stand Out Home Care | [Caregiver and Personal Care Positions Available](https://carejobs.now/jobs/stand-out-home-care/caregiver-and-personal-care-positions-available?utm_source=github&utm_medium=caregiver-jobs-list) | Longmont and Broomfield, CO |  | Dec 18 |
 | Caring Senior Service | [Caregiver - Evening Shifts](https://carejobs.now/jobs/caring-senior-service/caregiver-evening-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, Englewood and 2 more, CO | $19.5-$21.5/hr | Dec 17 |
 | Caring Senior Service | [Caregivers – Weekend Shifts](https://carejobs.now/jobs/caring-senior-service/caregivers-weekend-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Littleton, Aurora and 2 more, CO | $14-$21.50/hr | Dec 17 |
-| Senior Helpers of Golden | [Caregiver - Silverthorne](https://carejobs.now/jobs/senior-helpers-of-golden/caregiver-silverthorne?utm_source=github&utm_medium=caregiver-jobs-list) | Silverthorne, CO | $21-$25/hr | Dec 17 |
-| Atria Senior Living | [Caregiver](https://carejobs.now/jobs/atria-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Longmont, CO | $15-$30/hr | Dec 17 |
-| BrightStar Care Franchise Network | [Companion Caregiver](https://carejobs.now/jobs/brightstar-care-franchise-network/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Broomfield, CO |  | Dec 17 |
-| Live Well Home Care | [In Home Caregiver Needed](https://carejobs.now/jobs/live-well-home-care/in-home-caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Pagosa Springs, CO | $30/hr | Dec 17 |
 
 ## Home health aides
 
-**6 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $20.38, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
+**6 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $20.38, with $20.00 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,15 +77,15 @@ Jump to: [Caregivers](#caregivers) (392), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**43 open in Colorado. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.17 and $20.50, with $20.00 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
+**43 open in Colorado. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.15 and $20.50, with $20.00 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/colorado?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ariel Clinical Services | [Vocational Direct Support Professional](https://carejobs.now/jobs/ariel-clinical-services/vocational-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Junction, CO | $17-$18.53/hr | Dec 31 |
 | AbleLight | [Direct Support Professional / DSP / Caregiver](https://carejobs.now/jobs/ablelight/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Centennial and Littleton, CO |  | Dec 29 |
 | Sample Supports | [Direct Support Professional (DSP) – Grand Junction](https://carejobs.now/jobs/sample-supports/direct-support-professional-dsp-grand-junction?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Collins, CO | $20.50/hour | Dec 28 |
 | Support | [Direct Support Professional](https://carejobs.now/jobs/support/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Aurora and Littleton, CO | $18-$22/hr | Dec 16 |
 | Ariel Clinical Services | [Youth Direct Support Professional (DSP)](https://carejobs.now/jobs/ariel-clinical-services/youth-direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Junction, CO | $17-$18.53/hr | Dec 15 |
-| AbleLight | [Direct Support Professional (DSP)](https://carejobs.now/jobs/ablelight/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Denver, CO | $16.47-21.61/hr | Dec 14 |
 | Action Behavior Centers | [Direct Support Professional (Entry Level) - Aurora, CO](https://carejobs.now/jobs/action-behavior-centers/direct-support-professional-entry-level-aurora-co?utm_source=github&utm_medium=caregiver-jobs-list) | Aurora, CO |  | Dec 1 |
 | Action Behavior Centers | [Direct Support Professional (Entry Level) - Castle Rock, CO](https://carejobs.now/jobs/action-behavior-centers/direct-support-professional-entry-level-castle-rock-co?utm_source=github&utm_medium=caregiver-jobs-list) | Castle Rock, CO |  | Dec 1 |
 | Action Behavior Centers | [Direct Support Professional (Entry Level) - Parker, CO](https://carejobs.now/jobs/action-behavior-centers/direct-support-professional-entry-level-parker-co?utm_source=github&utm_medium=caregiver-jobs-list) | Parker, CO |  | Dec 1 |

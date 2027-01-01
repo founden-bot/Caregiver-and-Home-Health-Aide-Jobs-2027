@@ -1,52 +1,53 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Washington (2027)"
-description: "584 open caregiver and home health aide jobs in Washington, at Cascadia Senior Living, Always Best Care Senior Services, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "585 open caregiver and home health aide jobs in Washington, at Always Best Care Senior Services, Brookdale Senior Living, Cascadia Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Bellevue](../cities/bellevue-wa.md) (8), [Tacoma](../cities/tacoma-wa.md) (8), [Vancouver](../cities/vancouver-wa.md) (8), [Seattle](../cities/seattle-wa.md) (6), [Kennewick](../cities/kennewick-wa.md) (5), [Spokane](../cities/spokane-wa.md) (5)
+By city: [Vancouver](../cities/vancouver-wa.md) (9), [Bellevue](../cities/bellevue-wa.md) (8), [Tacoma](../cities/tacoma-wa.md) (8), [Seattle](../cities/seattle-wa.md) (7), [Kennewick](../cities/kennewick-wa.md) (5), [Spokane](../cities/spokane-wa.md) (5)
 
-Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides) (57), [Direct support professionals](#direct-support-professionals) (27)
+Jump to: [Caregivers](#caregivers) (501), [Home health aides](#home-health-aides) (57), [Direct support professionals](#direct-support-professionals) (27)
 
 ## Caregivers
 
-**500 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.00 and $24.50, with $23.15 in the middle. The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/washington?utm_source=github&utm_medium=caregiver-jobs-list).
+**501 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.00 and $24.50, with $23.00 in the middle. The 49 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/washington?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cascadia Senior Living | [Nursing MC - Caregiver - Full Time](https://carejobs.now/jobs/cascadia-senior-living/nursing-mc-caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Marysville and Puyallup, WA |  | Dec 31 |
 | Cascadia Senior Living | [Nursing - Caregiver - Part Time](https://carejobs.now/jobs/cascadia-senior-living/nursing-caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Olympia, WA | $18-$25.75/hr | Dec 17 |
 | Cascadia Senior Living | [Nursing - Caregiver - Full Time](https://carejobs.now/jobs/cascadia-senior-living/nursing-caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Yakima, Bainbridge Island and 1 more, WA | $17.75-$27/hr | Dec 11 |
 | Cascadia Senior Living | [Nursing MC - Caregiver - Part Time](https://carejobs.now/jobs/cascadia-senior-living/nursing-mc-caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Marysville, WA | $22-$26.75/hr | Nov 30 |
-| Cascadia Senior Living | [Nursing MC - Caregiver - Full Time](https://carejobs.now/jobs/cascadia-senior-living/nursing-mc-caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Puyallup, WA |  | Nov 24 |
 | Cascadia Senior Living | [Nursing MC - Caregiver - Per Diem](https://carejobs.now/jobs/cascadia-senior-living/nursing-mc-caregiver-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Olympia, WA | $20.06-$25.75/hr | Nov 5 |
 | Cascadia Senior Living | [Nursing - Caregiver - PRN](https://carejobs.now/jobs/cascadia-senior-living/nursing-caregiver-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Yakima, WA | $18.87-$22.3/hr | Oct 26 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, Issaquah and 1 more, WA |  | Dec 31 |
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Kelso, Gold Bar and 23 more, WA |  | Dec 17 |
 | Amada Senior Care Southwest Washington | [Certified Caregiver- Benefits paid- Weekly Pay](https://carejobs.now/jobs/amada-senior-care-southwest-washington/certified-caregiver-benefits-paid-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, WA | $15-$20 per hour | Oct 29 |
 | Always Best Care Senior Services | [Certified Caregiver Snohomish County](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver-snohomish-county?utm_source=github&utm_medium=caregiver-jobs-list) | Everett, WA | $22-$25/hr | Aug 19 |
 | Always Best Care Senior Services | [Certified Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Edmonds, WA |  | Jun 22 |
 | All Ways Caring HomeCare | [Certified Caregiver - Wa](https://carejobs.now/jobs/all-ways-caring-homecare/certified-caregiver-wa?utm_source=github&utm_medium=caregiver-jobs-list) | Gold Bar, Lakewood and 23 more, WA | $23.79-$27.53/hr | Nov 25 |
 | All Ways Caring HomeCare | [Certified Caregiver](https://carejobs.now/jobs/all-ways-caring-homecare/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Anacortes, Colville and 10 more, WA | $23.79 - $27.53 / Hour | Oct 19 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Walla Walla, Seattle and 8 more, WA |  | Jan 1 |
+| Cogir Management, USA | [Caregiver - CNA / HCA](https://carejobs.now/jobs/cogir-management-usa/caregiver-cna-hca?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, Port Townsend and 6 more, WA | $18-$24/hr | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane, Chewelah and 8 more, WA |  | Dec 31 |
+| LCS (Life Care Services) | [Caregiver](https://carejobs.now/jobs/lcs-life-care-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Issaquah, WA |  | Dec 31 |
+| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gig Harbor, Lynnwood and 1 more, WA |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma, WA |  | Dec 31 |
+| Sevita | [Caregiver - Part TIme](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Seattle, WA |  | Dec 31 |
 | Cogir Management, USA | [Caregiver - CNA / HCA - NOC Shift](https://carejobs.now/jobs/cogir-management-usa/caregiver-cna-hca-noc-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Wenatchee, WA | $19-$21/hr | Dec 31 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Walla Walla, Seattle and 8 more, WA |  | Dec 31 |
-| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gig Harbor, Lynnwood and 1 more, WA |  | Dec 30 |
 | Brookdale Senior Living | [Clare Bridge Caregiver HCA/CNA](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver-hca-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane, WA |  | Dec 30 |
 | Amergis Healthcare Staffing | [Personal Care Assistant (PCA)](https://carejobs.now/jobs/amergis/personal-care-assistant-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Stanwood, WA | $20-$27/hr | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane, Chewelah and 8 more, WA |  | Dec 30 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver and Bellevue, WA |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma, WA |  | Dec 30 |
 | Executive Home Care | [Caregiver](https://carejobs.now/jobs/executive-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Renton, WA |  | Dec 30 |
 | MBK Senior Living | [Caregiver](https://carejobs.now/jobs/mbk-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mountlake Terrace: Mountlake Terrace, WA |  | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, Issaquah and 1 more, WA |  | Dec 30 |
-| LCS (Life Care Services) | [Caregiver](https://carejobs.now/jobs/lcs-life-care-services/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Issaquah, WA |  | Dec 29 |
 | Cogir Management, USA | [Caregiver - CNA / HCA - Full-Time / Swing Shift - Tuesday thru Saturday](https://carejobs.now/jobs/cogir-management-usa/caregiver-cna-hca-full-time-swing-shift-tuesday-thru-saturday?utm_source=github&utm_medium=caregiver-jobs-list) | Battle Ground, WA | $18-$20/hr | Dec 29 |
-| Cogir Management, USA | [Caregiver - CNA / HCA - Full-Time / Day shift - Tuessday thru Saturday](https://carejobs.now/jobs/cogir-management-usa/caregiver-cna-hca-full-time-day-shift-tuessday-thru-saturday?utm_source=github&utm_medium=caregiver-jobs-list) | Battle Ground, WA | $18-$20/hr | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma and Battle Ground, WA |  | Dec 29 |
 | Comfort Keepers | [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane and Vancouver, WA |  | Dec 29 |
 | Cascades of Bremerton | [Caregiver HCA CNA](https://carejobs.now/jobs/cascades-of-bremerton/caregiver-hca-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Bremerton, WA | $17.73-$19.73/hr | Dec 29 |
@@ -61,20 +62,18 @@ Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides
 | MBK Senior Living | [Caregiver/MedTech NOC](https://carejobs.now/jobs/mbk-senior-living/caregiver-medtech-noc?utm_source=github&utm_medium=caregiver-jobs-list) | Mountlake Terrace: Mountlake Terrace, WA | $22.00-23.00/hour | Dec 22 |
 | Synergy HomeCare (Vancouver, WA) | [CNA and HCA Caregivers Needed for Evenings and Weekends](https://carejobs.now/jobs/synergy-homecare-vancouver-wa/cna-and-hca-caregivers-needed-for-evenings-and-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, WA | $20-$23/hr | Dec 22 |
 | Always Best Care Senior Services | [Full-Time/Part-Time: Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/full-time-part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lynnwood, WA | $23-$25/hr | Dec 18 |
+| PACS Group | [Caregiver](https://carejobs.now/jobs/pacs-group/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wenatchee, WA |  | Dec 18 |
 | Family Resource Home Care | [LEAD In Home Caregiver - Tacoma](https://carejobs.now/jobs/family-resource-home-care/lead-in-home-caregiver-tacoma?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma, WA | $24.25 / hour | Dec 18 |
 | Continuum Care of Washington | [Caregiver CNA Hospice Aide](https://carejobs.now/jobs/continuum-care-of-washington/caregiver-cna-hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Monroe, WA |  | Dec 18 |
+| Right at Home Renton | [In Home Caregiver CNA HCA](https://carejobs.now/jobs/right-at-home-renton/in-home-caregiver-cna-hca?utm_source=github&utm_medium=caregiver-jobs-list) | Issaquah, WA | $21.3-$25/hr | Dec 18 |
 | WA12, SYNERGY HomeCare of Tri-Cities | [Fulltime Weekend Caregiver](https://carejobs.now/jobs/wa12-synergy-homecare-of-tri-cities/fulltime-weekend-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kennewick, WA | $24-$29/hr | Dec 18 |
 | All Ways Caring HomeCare | [Caregiver](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lakewood, Brewster and 7 more, WA | $13-$27.28/hr | Dec 17 |
 | Aegis Living | [Caregiver](https://carejobs.now/jobs/aegis-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kirkland, Bellevue and 4 more, WA | $18-$24/hr | Dec 17 |
-| PACS Group | [Caregiver](https://carejobs.now/jobs/pacs-group/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wenatchee, WA |  | Dec 17 |
 | SYNERGY HomeCare (Bellevue, WA) | [In Home Caregiver](https://carejobs.now/jobs/synergy-homecare-bellevue-wa/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bellevue, WA | $24-$29/hr | Dec 17 |
-| Cascadia Senior Living | [Caregiver - Full Time (Day Shift)](https://carejobs.now/jobs/cascadia-senior-living/caregiver-full-time-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Marysville, WA | $22-$26.65/hr | Dec 16 |
-| Cascadia Senior Living | [Caregiver - Full Time (Evening Shift)](https://carejobs.now/jobs/cascadia-senior-living/caregiver-full-time-evening-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Marysville, WA | $22-$26.65/hr | Dec 16 |
-| Mountain Glen | [Caregiver (Care Associate)](https://carejobs.now/jobs/mountain-glen/caregiver-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Vernon, WA | $20-$22/hr | Dec 16 |
 
 ## Home health aides
 
-**57 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.00 and $25.00, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/washington?utm_source=github&utm_medium=caregiver-jobs-list).
+**57 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $25.00, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/washington?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -82,7 +81,6 @@ Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides
 | UnitedHealth Group | [CNA / Home Health Aide - Part-time](https://carejobs.now/jobs/unitedhealth-group/cna-home-health-aide-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Bellevue, WA | $14.00 to $37.75 per hour | Nov 4 |
 | Hanford Home Health | [Home Health Aide (CNA) – Per Diem](https://carejobs.now/jobs/hanford-home-health/home-health-aide-cna-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Kennewick, WA | $24-$32/hr | Oct 29 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Puyallup, WA | $33,700-$56,900/yr | Oct 21 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lacey, WA |  | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane, WA |  | Dec 30 |
 | Compassus | [Home Health Aide (CNA)](https://carejobs.now/jobs/compassus/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Lacey, WA | $22.19 - $28.94 per hour | Dec 30 |
 | Signature Healthcare at Home Everett | [Home Health Aide - Skagit County](https://carejobs.now/jobs/signature-healthcare-at-home-everett/home-health-aide-skagit-county?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Vernon and Anacortes, WA | $22 - 28 per hour | Dec 28 |
@@ -97,8 +95,10 @@ Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides
 | Always Best Care Senior Services | [CNA / Home Care Aide – Full or Part Time](https://carejobs.now/jobs/always-best-care-senior-services/cna-home-care-aide-full-or-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Mill Creek, WA | $22-$25/hr | Dec 4 |
 | Signature Healthcare at Home Everett | [Home Health Aide - Whidbey Island](https://carejobs.now/jobs/signature-healthcare-at-home-everett/home-health-aide-whidbey-island?utm_source=github&utm_medium=caregiver-jobs-list) | Oak Harbor and Anacortes, WA | $24 - 30 per hour | Nov 30 |
 | Senior Helpers | [Home Care Aide](https://carejobs.now/jobs/senior-helpers/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Seattle and Mukilteo, WA |  | Nov 24 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lacey, WA |  | Nov 21 |
 | Redwood Family Care Network | [Home Care Aide/Caregiver - Bothell (Sat-Mon)](https://carejobs.now/jobs/redwood-family-care-network/home-care-aide-caregiver-bothell-sat-mon?utm_source=github&utm_medium=caregiver-jobs-list) | Bothell, WA | $21-$26/hr | Nov 17 |
 | Senior Helpers | [Home Care Aide (HCA) – Certified or In-Progress](https://carejobs.now/jobs/senior-helpers/home-care-aide-hca-certified-or-in-progress?utm_source=github&utm_medium=caregiver-jobs-list) | Bothell, WA | $22-$26/hr | Nov 17 |
+| Signature Healthcare at Home Federal Way | [Home Care Aide-Kitsap County](https://carejobs.now/jobs/signature-healthcare-at-home-federal-way/home-care-aide-kitsap-county?utm_source=github&utm_medium=caregiver-jobs-list) | Port Orchard and Gig Harbor, WA | $22 - $24/hour | Nov 13 |
 | Right at Home Northwest | [Home Care Aide Caregiver](https://carejobs.now/jobs/right-at-home-northwest/home-care-aide-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ferndale, WA | $20-$24/hr | Nov 11 |
 | Synergy HomeCare (Kent, WA) | [Certified Home Care Aide](https://carejobs.now/jobs/synergy-homecare-kent-wa/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Sammamish, Kent and 1 more, WA | $20-$22/hr | Nov 11 |
 | Synergy HomeCare (Kent, WA) | [Certified Home Care Aide (Caregiver)](https://carejobs.now/jobs/synergy-homecare-kent-wa/certified-home-care-aide-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Issaquah, WA | $20-$21/hr | Nov 11 |
@@ -112,7 +112,6 @@ Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides
 | Addus HomeCare | [Certified Home Care Aide](https://carejobs.now/jobs/addus-homecare/certified-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Walla Walla and Yakima, WA |  | Nov 5 |
 | Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Kennewick, Sumner and 6 more, WA |  | Nov 5 |
 | Addus HomeCare | [Home Care Aide Certified](https://carejobs.now/jobs/addus-homecare/home-care-aide-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Spokane Valley and Colville, WA |  | Nov 5 |
-| Signature Healthcare at Home Federal Way | [Home Care Aide- King County](https://carejobs.now/jobs/signature-healthcare-at-home-federal-way/home-care-aide-king-county?utm_source=github&utm_medium=caregiver-jobs-list) | Federal Way, WA | $22 - $24/hour | Nov 3 |
 | No Worries Care Tacoma | [Home Care Aide](https://carejobs.now/jobs/no-worries-care-tacoma/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Tacoma, Puyallup and 1 more, WA | $22-$28/hr | Oct 29 |
 | B'zoe Care | [Certified Home Care Assistant (HCA)](https://carejobs.now/jobs/bzoe-care/certified-home-care-assistant-hca?utm_source=github&utm_medium=caregiver-jobs-list) | Lake Stevens, WA | $23/hr | Oct 29 |
 | Shalom Hospice of Washington | [Home Health Aide / CNA / Caregiver](https://carejobs.now/jobs/shalom-hospice-of-washington/home-health-aide-cna-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, WA | $25/hr | Oct 29 |
@@ -121,7 +120,7 @@ Jump to: [Caregivers](#caregivers) (500), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**27 open in Washington. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.50 and $20.50, with $20.50 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/washington?utm_source=github&utm_medium=caregiver-jobs-list).
+**27 open in Washington. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $20.50, with $20.50 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/washington?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

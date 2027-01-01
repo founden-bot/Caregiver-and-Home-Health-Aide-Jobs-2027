@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Touchmark, with the pa
 
 # Touchmark: caregiver and home health aide jobs (2027)
 
-**7 open caregiver and home health aide jobs at Touchmark on this list. Updated Dec 31, 2026.** [Touchmark on CareJobs.Now](https://carejobs.now/employers/touchmark?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**7 open caregiver and home health aide jobs at Touchmark on this list. Updated Jan 1, 2027.** [Touchmark on CareJobs.Now](https://carejobs.now/employers/touchmark?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 

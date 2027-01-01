@@ -5,25 +5,25 @@ description: "20 open caregiver and home health aide jobs in Charlotte, North Ca
 
 # Caregiver, Home Health Aide and DSP Jobs in Charlotte, NC (2027)
 
-**20 open caregiver and home health aide jobs in Charlotte, NC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Carolina: [caregivers](https://carejobs.now/occupations/caregiver/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list).
+**20 open caregiver and home health aide jobs in Charlotte, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [caregivers](https://carejobs.now/occupations/caregiver/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/north-carolina?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in North Carolina](../states/north-carolina.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Sunrise Senior Living | [FT Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [PT lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/pt-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
 | Sunrise Senior Living | [FT Lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 3 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $33,700-$56,900/yr | Oct 21 |
 | BrightStar Care Charlotte | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-charlotte/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$17/hr | May 25, 2023 |
+| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Touching Hearts at Home | [Personal Care Assistant](https://carejobs.now/jobs/touching-hearts-at-home/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$19/hr | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Touching Hearts at Home | [Home Caregiver](https://carejobs.now/jobs/touching-hearts-at-home/home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$19/hr | Dec 23 |
-| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 22 |
 | Maxim Healthcare Services | [DSP - Weekends - Day Shift](https://carejobs.now/jobs/maxim-healthcare-services/dsp-weekends-day-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 16 |
 | InReach | [Direct Support Professional - SDS - DSP Employee (LP) - Charlotte, NC](https://carejobs.now/jobs/inreach/direct-support-professional-sds-dsp-employee-lp-charlotte-nc?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 15 |
 | Maxim Healthcare Services | [DSP - First and Second Shifts - Monday through Sunday Openings](https://carejobs.now/jobs/maxim-healthcare-services/dsp-first-and-second-shifts-monday-through-sunday-openings?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 8 |

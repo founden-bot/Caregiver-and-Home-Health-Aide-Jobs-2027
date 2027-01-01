@@ -5,18 +5,18 @@ description: "16 open caregiver and home health aide jobs in Dover, Delaware, wi
 
 # Caregiver, Home Health Aide and DSP Jobs in Dover, DE (2027)
 
-**16 open caregiver and home health aide jobs in Dover, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [caregivers](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
+**16 open caregiver and home health aide jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [caregivers](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Addus HomeCare | [Home Health Aide](https://carejobs.now/jobs/addus-homecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 5 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Care Advantage (Wilmington, DE) | [Home Health Aide (HHA) / Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/care-advantage-wilmington-de/home-health-aide-hha-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 7 |
 | Health Services | [Direct Care Worker- Dover](https://carejobs.now/jobs/health-services/direct-care-worker-dover?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 13 |
 | Synergy HomeCare (Middletown, DE) | [Personal Caregiver Weekends](https://carejobs.now/jobs/synergy-homecare-middletown-de/personal-caregiver-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | $18-$25/hr | Nov 11 |

@@ -5,14 +5,15 @@ description: "Open caregiver and home health aide jobs at Guardian Angel Senior 
 
 # Guardian Angel Senior Services: caregiver and home health aide jobs (2027)
 
-**13 open caregiver and home health aide jobs at Guardian Angel Senior Services on this list. Updated Dec 31, 2026.** [Guardian Angel Senior Services on CareJobs.Now](https://carejobs.now/employers/guardian-angel-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**14 open caregiver and home health aide jobs at Guardian Angel Senior Services on this list. Updated Jan 1, 2027.** [Guardian Angel Senior Services on CareJobs.Now](https://carejobs.now/employers/guardian-angel-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Caregiver- Homemakers/PCA/HHA - Sudbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/caregiver-homemakers-pca-hha-sudbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Sudbury, MA |  | Dec 30 |
 | [Home Care Aide (HHA, CNA, PCA) /no experience - Shrewsbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-shrewsbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Shrewsbury, MA | $18-$20/hr | Dec 30 |
 | [Home Health Aide/Certified Nursing Assistants/PCA - Medway, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-health-aide-certified-nursing-assistants-pca-medway-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$23/hr | Dec 30 |
 | [CNA HHA CAREGIVERS - North Adams, MA](https://carejobs.now/jobs/guardian-angel-senior-services/cna-hha-caregivers-north-adams-ma?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, MA | $18-$20/hr | Dec 29 |

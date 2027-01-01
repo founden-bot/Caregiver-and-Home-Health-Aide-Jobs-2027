@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Preferred Care at Home
 
 # Preferred Care at Home: caregiver and home health aide jobs (2027)
 
-**17 open caregiver and home health aide jobs at Preferred Care at Home on this list. Updated Dec 31, 2026.** [Preferred Care at Home on CareJobs.Now](https://carejobs.now/employers/preferred-care-at-home?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**16 open caregiver and home health aide jobs at Preferred Care at Home on this list. Updated Jan 1, 2027.** [Preferred Care at Home on CareJobs.Now](https://carejobs.now/employers/preferred-care-at-home?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open caregiver and home health aide jobs at Preferred Care at Home
 | [Hiring Part time/ Full Time / PRN Caregiver (CNA/HHA)](https://carejobs.now/jobs/preferred-care-at-home/hiring-part-time-full-time-prn-caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Sanford and Orlando, FL | $16-$20/hr | Oct 2 |
 | [Certified Nursing Assistant (CNA) / Home Health Aide (HHA) Vero Beach](https://carejobs.now/jobs/preferred-care-at-home/certified-nursing-assistant-cna-home-health-aide-hha-vero-beach?utm_source=github&utm_medium=caregiver-jobs-list) | Vero Beach, FL | $16-$19/hr | Aug 10 |
 | [Hiring Part time/ Full Time Caregiver (CNA/HHA)](https://carejobs.now/jobs/preferred-care-at-home/hiring-part-time-full-time-caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Lake Mary, FL |  | May 6 |
-| [Spanish Speaking Home Health Aide (HHA) FT/PT](https://carejobs.now/jobs/preferred-care-at-home/spanish-speaking-home-health-aide-hha-ft-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Lauderdale, FL | $16-$17/hr | Jan 27, 2024 |
 | [Now Hiring: Spanish-Speaking & Bilingual Caregivers!](https://carejobs.now/jobs/preferred-care-at-home/now-hiring-spanish-speaking-bilingual-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Cary, NC | $15-$18/hr | Dec 29 |
 | [Experienced Caregivers Needed - Redding, CT](https://carejobs.now/jobs/preferred-care-at-home/experienced-caregivers-needed-redding-ct?utm_source=github&utm_medium=caregiver-jobs-list) | Redding, CT | $19-$20/hr | Dec 23 |
 | [Part-Time / Weekend Caregiver Opening in Hendersonville](https://carejobs.now/jobs/preferred-care-at-home/part-time-weekend-caregiver-opening-in-hendersonville?utm_source=github&utm_medium=caregiver-jobs-list) | Hendersonville, TN | $16-$18/hr | Dec 18 |

@@ -1,30 +1,34 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Nebraska (2027)"
-description: "266 open caregiver and home health aide jobs in Nebraska, at Modani Care, Alora Supports, A Place at Home Omaha and others, with the pay each posting states. Updated every day."
+description: "271 open caregiver and home health aide jobs in Nebraska, at Modani Care, A Place at Home Omaha, Right at Home Lincoln and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (20), [Lincoln](../cities/lincoln-ne.md) (14), [La Vista](../cities/la-vista-ne.md) (6)
+By city: [Omaha](../cities/omaha-ne.md) (19), [Lincoln](../cities/lincoln-ne.md) (15), [La Vista](../cities/la-vista-ne.md) (6)
 
-Jump to: [Caregivers](#caregivers) (217), [Home health aides](#home-health-aides) (17), [Direct support professionals](#direct-support-professionals) (32)
+Jump to: [Caregivers](#caregivers) (222), [Home health aides](#home-health-aides) (17), [Direct support professionals](#direct-support-professionals) (32)
 
 ## Caregivers
 
-**217 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $18.50, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
+**222 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.50, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Bickford Senior Living | [Certified Caregiver - Grand Island, NE](https://carejobs.now/jobs/bickford-senior-living/certified-caregiver-grand-island-ne?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Island, NE |  | Jan 1 |
+| Bickford Senior Living | [Caregiver Assistant - Grand Island, NE](https://carejobs.now/jobs/bickford-senior-living/caregiver-assistant-grand-island-ne?utm_source=github&utm_medium=caregiver-jobs-list) | Grand Island, NE | $15/hr | Jan 1 |
+| Bickford Senior Living | [Certified Caregiver - Lincoln, NE](https://carejobs.now/jobs/bickford-senior-living/certified-caregiver-lincoln-ne?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE |  | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Papillion, La Vista and 1 more, NE |  | Dec 31 |
+| Right at Home Lincoln | [In home caregiver (Seward/York)](https://carejobs.now/jobs/right-at-home-lincoln/in-home-caregiver-seward-york?utm_source=github&utm_medium=caregiver-jobs-list) | Seward, NE | $17-$20/hr | Dec 31 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Broadwater, NE |  | Dec 30 |
 | Amanacare | [Caregiver Companion](https://carejobs.now/jobs/amanacare/caregiver-companion?utm_source=github&utm_medium=caregiver-jobs-list) | South Sioux City, Henderson and 10 more, NE |  | Dec 30 |
 | Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kimball, NE |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Papillion, La Vista and 1 more, NE |  | Dec 30 |
 | Sevita | [Caregiver Full Time](https://carejobs.now/jobs/sevita/caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE |  | Dec 30 |
 | Hillcrest Health & Living | [Personal Care Assistant - Evenings and Nights](https://carejobs.now/jobs/hillcrest-health-and-living/personal-care-assistant-evenings-and-nights?utm_source=github&utm_medium=caregiver-jobs-list) | Papillion, NE |  | Dec 30 |
 | Hillcrest Health & Living | [Personal Care Assistant - Med Aide](https://carejobs.now/jobs/hillcrest-health-and-living/personal-care-assistant-med-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Papillion, NE |  | Dec 30 |
@@ -40,10 +44,10 @@ Jump to: [Caregivers](#caregivers) (217), [Home health aides](#home-health-aides
 | Tutera Senior Living & Health Care | [Caregiver](https://carejobs.now/jobs/tutera-senior-living-and-health-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus and Seward, NE |  | Dec 16 |
 | Right at Home Northeast & Central Nebraska | [Get Paid to Make Someone's Day! Caregivers & CNAs – Kearney, NE 782](https://carejobs.now/jobs/right-at-home-northeast-and-central-nebraska/get-paid-to-make-someone-s-day-caregivers-cnas-kearney-ne-782?utm_source=github&utm_medium=caregiver-jobs-list) | Kearney, NE |  | Dec 14 |
 | Right at Home Northeast & Central Nebraska | [Hiring Caregivers & CNAs – Scribner, NE & Surrounding Areas! 782](https://carejobs.now/jobs/right-at-home-northeast-and-central-nebraska/hiring-caregivers-cnas-scribner-ne-surrounding-areas-782?utm_source=github&utm_medium=caregiver-jobs-list) | Scribner, NE |  | Dec 14 |
-| Right at Home Lincoln | [In home caregiver; Weekends, Valley Ne, Female preference](https://carejobs.now/jobs/right-at-home-lincoln/in-home-caregiver-weekends-valley-ne-female-preference?utm_source=github&utm_medium=caregiver-jobs-list) | Leshara, NE | $17-$22/hr | Dec 14 |
 | TheKey | [In-Home Caregiver - Elkhorn](https://carejobs.now/jobs/thekey/in-home-caregiver-elkhorn?utm_source=github&utm_medium=caregiver-jobs-list) | Elkhorn, NE | $16-$18.5/hr | Dec 12 |
 | TheKey | [In Home Caregiver](https://carejobs.now/jobs/thekey/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE |  | Dec 3 |
 | Modani Care | [Caregiver / Home Health Aide (HHA) – Flexible Care Opportunities Near You](https://carejobs.now/jobs/modani-care/caregiver-home-health-aide-hha-flexible-care-opportunities-near-you?utm_source=github&utm_medium=caregiver-jobs-list) | La Vista, NE |  | Dec 3 |
+| Modani Care | [Caregiver](https://carejobs.now/jobs/modani-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, Gretna and 1 more, NE |  | Nov 17 |
 | A Place at Home Omaha | [In Home Caregiver 24/7 Client All Shifts Available](https://carejobs.now/jobs/a-place-at-home-omaha/in-home-caregiver-24-7-client-all-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $17/hr | Nov 14 |
 | Comfort Keepers | [CNA / Caregiver – Flexible Pick Up Shifts](https://carejobs.now/jobs/comfort-keepers/cna-caregiver-flexible-pick-up-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $16-$18/hr | Nov 13 |
 | Comfort Keepers | [CNA / Caregivers Needed - Part Time!](https://carejobs.now/jobs/comfort-keepers/cna-caregivers-needed-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $16/hr | Nov 13 |
@@ -57,25 +61,21 @@ Jump to: [Caregivers](#caregivers) (217), [Home health aides](#home-health-aides
 | Executive Home Care | [Experienced Caregiver](https://carejobs.now/jobs/executive-home-care/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $18/hr | Nov 11 |
 | Caring Senior Service | [Caregiver](https://carejobs.now/jobs/caring-senior-service/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE |  | Nov 5 |
 | Caring Senior Service | [Caregiver - Lincoln](https://carejobs.now/jobs/caring-senior-service/caregiver-lincoln?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE | $17-$19/hour | Nov 5 |
-| Caring Senior Service | [In home Caregiver](https://carejobs.now/jobs/caring-senior-service/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE | $16-$19/hr | Nov 5 |
-| Modani Care | [Caregiver](https://carejobs.now/jobs/modani-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gretna, Lincoln and 1 more, NE |  | Nov 4 |
-| Alora Supports | [Adult IDD Caregiver in North Platte](https://carejobs.now/jobs/alora-supports/adult-idd-caregiver-in-north-platte?utm_source=github&utm_medium=caregiver-jobs-list) | North Platte, NE | $17-$21/hr | Oct 29 |
-| Alora Supports | [Child IDD Caregiver in Valley](https://carejobs.now/jobs/alora-supports/child-idd-caregiver-in-valley?utm_source=github&utm_medium=caregiver-jobs-list) | Valley, NE | $17-$21/hr | Oct 29 |
 
 ## Home health aides
 
-**17 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $20.80 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
+**17 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $22.00, with $20.80 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Angels Care Home Health | [Home Health Aide - Omaha, NE](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-omaha-ne?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE |  | Dec 22 |
 | CommonSpirit Health | [Home Health Aide](https://carejobs.now/jobs/commonspirit-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $17.24-$27.35/hr | Dec 14 |
 | CommonSpirit Health | [Hospice Home Health Aide](https://carejobs.now/jobs/commonspirit-health/hospice-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE | $17.24-$24.35/hr | Dec 1 |
+| Modani Care | [Home Health Aide](https://carejobs.now/jobs/modani-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, Ralston and 5 more, NE |  | Nov 17 |
 | Immanuel | [Hospice Home Health Aide (CNA) - FT](https://carejobs.now/jobs/immanuel/hospice-home-health-aide-cna-ft?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE |  | Nov 14 |
 | A Place at Home Omaha | [Home Care Aide Flexible Scheduling](https://carejobs.now/jobs/a-place-at-home-omaha/home-care-aide-flexible-scheduling?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $16-$17/hr | Nov 11 |
 | Right at Home Lincoln | [HHA](https://carejobs.now/jobs/right-at-home-lincoln/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, NE | $17-$21/hr | Oct 31 |
 | Modani Care | [Home Health Aides](https://carejobs.now/jobs/modani-care/home-health-aides?utm_source=github&utm_medium=caregiver-jobs-list) | Steele City, NE |  | Oct 30 |
-| Modani Care | [Home Health Aide](https://carejobs.now/jobs/modani-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Ralston, Arlington and 5 more, NE |  | Oct 29 |
 | Modani Care | [Home Health Aide Flexible Care Opportunities Near You](https://carejobs.now/jobs/modani-care/home-health-aide-flexible-care-opportunities-near-you?utm_source=github&utm_medium=caregiver-jobs-list) | Campbell, NE |  | Oct 29 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha and Lincoln, NE | $33,700-$56,900/yr | Oct 21 |
 | Angels Care Home Health | [Home Health Aide - Kearney, NE](https://carejobs.now/jobs/angels-care-home-health/home-health-aide-kearney-ne?utm_source=github&utm_medium=caregiver-jobs-list) | Kearney, NE |  | Sep 22 |
@@ -84,11 +84,11 @@ Jump to: [Caregivers](#caregivers) (217), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**32 open in Nebraska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.00, with $19.00 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
+**32 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.00, with $19.00 in the middle. The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/nebraska?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mosaic | [Direct Support Professional](https://carejobs.now/jobs/mosaic/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Beatrice, Omaha and 4 more, NE |  | Dec 24 |
+| Mosaic | [Direct Support Professional](https://carejobs.now/jobs/mosaic/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Norfolk, Beatrice and 3 more, NE |  | Jan 1 |
 | Hands of Heartland | [Vocational Lead Direct Support Professional- McCook](https://carejobs.now/jobs/hands-of-heartland/vocational-lead-direct-support-professional-mccook?utm_source=github&utm_medium=caregiver-jobs-list) | McCook, NE | $18-$20/hr | Dec 23 |
 | Hands of Heartland | [Direct Support Professional-Fremont & Blair- Multiple Openings](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional-fremont-blair-multiple-openings?utm_source=github&utm_medium=caregiver-jobs-list) | Fremont, NE | $16/hr | Dec 22 |
 | Alora Supports | [Direct Support Professional Lincoln](https://carejobs.now/jobs/alora-supports/direct-support-professional-lincoln?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE | $17-$21/hr | Dec 21 |

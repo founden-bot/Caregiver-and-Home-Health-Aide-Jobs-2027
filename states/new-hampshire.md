@@ -7,22 +7,23 @@ description: "174 open caregiver and home health aide jobs in New Hampshire, at 
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Concord](../cities/concord-nh.md) (8), [Manchester](../cities/manchester-nh.md) (8), [Bedford](../cities/bedford-nh.md) (7), [Nashua](../cities/nashua-nh.md) (7), [Laconia](../cities/laconia-nh.md) (5)
+By city: [Manchester](../cities/manchester-nh.md) (9), [Concord](../cities/concord-nh.md) (8), [Bedford](../cities/bedford-nh.md) (7), [Nashua](../cities/nashua-nh.md) (7), [Laconia](../cities/laconia-nh.md) (5)
 
-Jump to: [Caregivers](#caregivers) (135), [Home health aides](#home-health-aides) (12), [Direct support professionals](#direct-support-professionals) (27)
+Jump to: [Caregivers](#caregivers) (136), [Home health aides](#home-health-aides) (12), [Direct support professionals](#direct-support-professionals) (26)
 
 ## Caregivers
 
-**135 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $21.25, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
+**136 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Executive Home Care | [Experienced LNA/PCA Caregiver](https://carejobs.now/jobs/executive-home-care/experienced-lna-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Amherst, Goffstown and 9 more, NH | $19-$24/hr | Dec 30 |
-| Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Piermont, Windham and 7 more, NH | $17-$28/hr | Dec 30 |
+| Executive Home Care | [Experienced LNA/PCA Caregiver](https://carejobs.now/jobs/executive-home-care/experienced-lna-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Windham, Amherst and 9 more, NH | $19-$24/hr | Dec 31 |
+| SYNERGY HomeCare (Bedford, NH) | [Experienced Care Givers](https://carejobs.now/jobs/synergy-homecare-bedford-nh/experienced-care-givers?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, NH | $20-$25/hr | Dec 31 |
+| Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Piermont, Windham and 6 more, NH | $17-$28/hr | Dec 30 |
 | Guardian Angel Senior Services | [Caregiver - Immediate Openings - Litchfield, NH](https://carejobs.now/jobs/guardian-angel-senior-services/caregiver-immediate-openings-litchfield-nh?utm_source=github&utm_medium=caregiver-jobs-list) | Litchfield, NH | $18-$20/hr | Dec 29 |
 | Guardian Angel Senior Services | [Caregiver/PCA - Flexible Schedules - Pelham, NH](https://carejobs.now/jobs/guardian-angel-senior-services/caregiver-pca-flexible-schedules-pelham-nh?utm_source=github&utm_medium=caregiver-jobs-list) | Pelham, NH | $18-$20/hr | Dec 29 |
 | Guardian Angel Senior Services | [Immediate Hiring - Caregivers - Training Available - Windham, NH](https://carejobs.now/jobs/guardian-angel-senior-services/immediate-hiring-caregivers-training-available-windham-nh?utm_source=github&utm_medium=caregiver-jobs-list) | Windham, NH | $18-$20/hr | Dec 29 |
@@ -36,7 +37,6 @@ Jump to: [Caregivers](#caregivers) (135), [Home health aides](#home-health-aides
 | Benchmark Senior Living | [Experienced Caregivers - Memory Care](https://carejobs.now/jobs/benchmark-senior-living/experienced-caregivers-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Bedford, NH |  | Dec 21 |
 | Alice Peck Day Memorial Hospital | [Resident Aide - Harvest Hill, Per Diem](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/resident-aide-harvest-hill-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Lebanon, NH | $17.83 - $27.64/hour | Dec 21 |
 | Easterseals New Hampshire and Vermont | [Homemaker](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/homemaker?utm_source=github&utm_medium=caregiver-jobs-list) | Rochester, NH | $18/hour | Dec 21 |
-| SYNERGY HomeCare (Bedford, NH) | [In-Home Caregivers Needed-No Exp Necessary!!!](https://carejobs.now/jobs/synergy-homecare-bedford-nh/in-home-caregivers-needed-no-exp-necessary?utm_source=github&utm_medium=caregiver-jobs-list) | Portsmouth, NH | $20-$22/HR | Dec 21 |
 | Visiting Angels - Auburn | [CAREGIVER I All shifts available](https://carejobs.now/jobs/visiting-angels-auburn/caregiver-i-all-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | Bedford and Gilford, NH | $17-$22/hr | Dec 18 |
 | Visiting Angels - Auburn | [Full-Time Caregiver – Consistent Hours Available](https://carejobs.now/jobs/visiting-angels-auburn/full-time-caregiver-consistent-hours-available?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, Hooksett and 1 more, NH | $18-$22/hr | Dec 18 |
 | Visiting Angels - Auburn | [Home Caregiver](https://carejobs.now/jobs/visiting-angels-auburn/home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bedford and Meredith, NH | $18-$22/hr | Dec 18 |
@@ -51,7 +51,7 @@ Jump to: [Caregivers](#caregivers) (135), [Home health aides](#home-health-aides
 | Attend Home Care | [PCA - Personal Care Aide - Manchester NH $1,000 Sign on Bonus! - Manchester, NH](https://carejobs.now/jobs/attend-home-care/pca-personal-care-aide-manchester-nh-1-000-sign-on-bonus-manchester-nh?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, NH | $19-$22/hr | Nov 24 |
 | Right at Home Southern New Hampshire | [Caregiver](https://carejobs.now/jobs/right-at-home-southern-new-hampshire/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hollis, Concord and 21 more, NH |  | Nov 21 |
 | SHS | [Personal Caregiver](https://carejobs.now/jobs/shs/personal-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, NH | up to $23 per hour | Nov 19 |
-| Live Well Home Care | [Home Care Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/home-care-personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Rumney, Lebanon and 1 more, NH | $26-$27/hr | Nov 19 |
+| Live Well Home Care | [Home Care Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/home-care-personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Lebanon and Derry, NH | $26-$27/hr | Nov 19 |
 | Hands at Home Care Services | [Caregiver / HHA – Haverhill / Woodsville Area](https://carejobs.now/jobs/hands-at-home-care-services/caregiver-hha-haverhill-woodsville-area?utm_source=github&utm_medium=caregiver-jobs-list) | Haverhill and Woodsville, NH | $18-$25/hr | Nov 18 |
 | MAS Home Care | [Caregiver](https://carejobs.now/jobs/mas-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Nashua, Manchester and 1 more, NH | up to $19/Hour | Nov 17 |
 | Pines of Newmarket | [Caregiver/LNA (NOC Shift)](https://carejobs.now/jobs/pines-of-newmarket/caregiver-lna-noc-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Newmarket, NH |  | Nov 17 |
@@ -60,11 +60,11 @@ Jump to: [Caregivers](#caregivers) (135), [Home health aides](#home-health-aides
 | Genesis HealthCare | [Personal Care Assistant - PCA](https://carejobs.now/jobs/genesis-healthcare/personal-care-assistant-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, NH | $15-$19.50/hr | Nov 11 |
 | Pines of Newmarket | [Caregiver/LNA (First Shift)](https://carejobs.now/jobs/pines-of-newmarket/caregiver-lna-first-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Newmarket, NH |  | Nov 11 |
 | Pines of Newmarket | [Caregiver LNA FT (Second Shift)](https://carejobs.now/jobs/pines-of-newmarket/caregiver-lna-ft-second-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Newmarket, NH |  | Nov 11 |
-| Brookdale Senior Living | [Caregiver - $2000 Sign On Bonus](https://carejobs.now/jobs/brookdale-senior-living/caregiver-2000-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Durham, NH |  | Oct 30 |
+| Pine Rock Manor | [Caregiver LNA](https://carejobs.now/jobs/pine-rock-manor/caregiver-lna?utm_source=github&utm_medium=caregiver-jobs-list) | Warner, NH | $21-$25/hr | Nov 11 |
 
 ## Home health aides
 
-**12 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.63 and $20.69, with $19.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
+**12 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.63 and $20.69, with $19.75 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -83,15 +83,15 @@ Jump to: [Caregivers](#caregivers) (135), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**27 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.75 and $20.00, with $20.00 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
+**26 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.75 and $20.00, with $20.00 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-hampshire?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, NH |  | Jan 1 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Webster, Loudon and 4 more, NH |  | Dec 31 |
 | Amergis Healthcare Staffing | [Direct Support Professional](https://carejobs.now/jobs/amergis/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Laconia, NH | $16-$23/hr | Dec 30 |
-| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, NH |  | Dec 30 |
 | Moore Center Services | [Residential Direct Support Professional(Per Diem)](https://carejobs.now/jobs/moore-center-services/residential-direct-support-professional-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Londonderry, NH | $20/hr | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Webster, Loudon and 4 more, NH |  | Dec 30 |
-| Easterseals New Hampshire and Vermont | [Direct Support Associate](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/direct-support-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, Canterbury and 5 more, NH | $19-$24/hr | Dec 29 |
+| Easterseals New Hampshire and Vermont | [Direct Support Associate](https://carejobs.now/jobs/easterseals-new-hampshire-and-vermont/direct-support-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, Canterbury and 4 more, NH | $19-$24/hr | Dec 29 |
 | Benchmark Human Services-NH | [Direct Support Professional (DSP)](https://carejobs.now/jobs/benchmark-human-services-nh/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, NH | $22-$25/hr | Dec 18 |
 | Moore Center Services | [Clinical DSP(Hall St. PT)](https://carejobs.now/jobs/moore-center-services/clinical-dsp-hall-st-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Manchester, NH | $20/hr | Dec 18 |
 | BrightSpring Health Services | [Direct Support Professional](https://carejobs.now/jobs/brightspring-health-services/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Hillsborough, NH | $16.5-$17.5/hr | Dec 12 |

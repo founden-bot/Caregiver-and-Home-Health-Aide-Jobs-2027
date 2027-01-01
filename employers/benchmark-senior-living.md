@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Benchmark Senior Livin
 
 # Benchmark Senior Living: caregiver and home health aide jobs (2027)
 
-**13 open caregiver and home health aide jobs at Benchmark Senior Living on this list. Updated Dec 31, 2026.** [Benchmark Senior Living on CareJobs.Now](https://carejobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**13 open caregiver and home health aide jobs at Benchmark Senior Living on this list. Updated Jan 1, 2027.** [Benchmark Senior Living on CareJobs.Now](https://carejobs.now/employers/benchmark-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 

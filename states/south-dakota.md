@@ -7,13 +7,13 @@ description: "32 open caregiver and home health aide jobs in South Dakota, at Av
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (12), [Rapid City](../cities/rapid-city-sd.md) (5)
 
-**32 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $20.63, with $20.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/south-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
+**32 open in South Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $20.63, with $20.00 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/south-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

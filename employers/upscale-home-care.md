@@ -5,16 +5,16 @@ description: "Open caregiver and home health aide jobs at Upscale Home Care, wit
 
 # Upscale Home Care: caregiver and home health aide jobs (2027)
 
-**7 open caregiver and home health aide jobs at Upscale Home Care on this list. Updated Dec 31, 2026.** [Upscale Home Care on CareJobs.Now](https://carejobs.now/employers/upscale-home-care?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**7 open caregiver and home health aide jobs at Upscale Home Care on this list. Updated Jan 1, 2027.** [Upscale Home Care on CareJobs.Now](https://carejobs.now/employers/upscale-home-care?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Personal Care Assistant](https://carejobs.now/jobs/upscale-home-care/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Parker, AZ | $16-$20/hr | Dec 30 |
-| [Caregiver for Seniors](https://carejobs.now/jobs/upscale-home-care/caregiver-for-seniors?utm_source=github&utm_medium=caregiver-jobs-list) | Prescott Valley, Tolleson and 1 more, AZ | $16-$18/hr | Dec 29 |
+| [Caregiver for seniors](https://carejobs.now/jobs/upscale-home-care/caregiver-for-seniors?utm_source=github&utm_medium=caregiver-jobs-list) | Buckeye, Prescott Valley and 2 more, AZ | $16-$18/hr | Dec 31 |
+| [Personal Care Assistant](https://carejobs.now/jobs/upscale-home-care/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Parker, AZ | $18-$20/hr | Dec 30 |
 | [Experienced Caregiver](https://carejobs.now/jobs/upscale-home-care/experienced-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $16-$18/hr | Dec 23 |
 | [Direct Care Worker](https://carejobs.now/jobs/upscale-home-care/direct-care-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Globe, AZ | $16-$20/hr | Dec 16 |
 | [Veteran Home Health Aide](https://carejobs.now/jobs/upscale-home-care/veteran-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Peridot, AZ | $18-$20/hr | Dec 14 |

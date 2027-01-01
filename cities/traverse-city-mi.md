@@ -1,19 +1,20 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Traverse City, MI (2027)"
-description: "8 open caregiver and home health aide jobs in Traverse City, Michigan, with the pay each posting states. Updated every day."
+description: "9 open caregiver and home health aide jobs in Traverse City, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Traverse City, MI (2027)
 
-**8 open caregiver and home health aide jobs in Traverse City, MI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Michigan: [caregivers](https://carejobs.now/occupations/caregiver/michigan?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/michigan?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/michigan?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open caregiver and home health aide jobs in Traverse City, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Michigan: [caregivers](https://carejobs.now/occupations/caregiver/michigan?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/michigan?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/michigan?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Michigan](../states/michigan.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | AdvisaCare | [Home Health Aide](https://carejobs.now/jobs/advisacare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 11 |
+| Wallick Communities | [Caregiver (PCA) Full time 2nd shift - Traverse City, MI](https://carejobs.now/jobs/wallick-communities/caregiver-pca-full-time-2nd-shift-traverse-city-mi?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 25 |
 | Health Care Associates and Community Care Givers | [Home Health Aide](https://carejobs.now/jobs/health-care-associates-and-community-care-givers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 1 |
 | CorsoCare | [Caregiver](https://carejobs.now/jobs/corsocare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Kennedy Care | [In Home Caregiver](https://carejobs.now/jobs/kennedy-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$21.75/hr | Dec 30 |

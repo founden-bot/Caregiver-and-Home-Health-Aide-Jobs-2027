@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Caregiver, Inc., with 
 
 # Caregiver, Inc.: caregiver and home health aide jobs (2027)
 
-**5 open caregiver and home health aide jobs at Caregiver, Inc. on this list. Updated Dec 31, 2026.** [Caregiver, Inc. on CareJobs.Now](https://carejobs.now/employers/caregiver-inc?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**5 open caregiver and home health aide jobs at Caregiver, Inc. on this list. Updated Jan 1, 2027.** [Caregiver, Inc. on CareJobs.Now](https://carejobs.now/employers/caregiver-inc?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -17,4 +17,4 @@ description: "Open caregiver and home health aide jobs at Caregiver, Inc., with 
 | [Direct Support Professional (DSP) - Supported Home Living](https://carejobs.now/jobs/caregiver-inc/direct-support-professional-dsp-supported-home-living?utm_source=github&utm_medium=caregiver-jobs-list) | Wichita Falls, TX | $9.25/hr | Dec 25 |
 | [Direct Support Professional (DSP) - Overnight](https://carejobs.now/jobs/caregiver-inc/direct-support-professional-dsp-overnight?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Vernon, OH | $11/hr | Nov 20 |
 | [Direct Support Professional (DSP)](https://carejobs.now/jobs/caregiver-inc/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Shelbyville, Lebanon and 9 more, IN |  | Nov 13 |
-| [Direct Support Professional (DSP) - Residential Habilitation Caregiver](https://carejobs.now/jobs/caregiver-inc/direct-support-professional-dsp-residential-habilitation-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Pocatello, Twin Falls and 2 more, ID | $13-$16/hr | Nov 13 |
+| [Direct Support Professional (DSP) - Residential Habilitation Caregiver](https://carejobs.now/jobs/caregiver-inc/direct-support-professional-dsp-residential-habilitation-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ammon, Pocatello and 2 more, ID | $13-$16/hr | Nov 13 |

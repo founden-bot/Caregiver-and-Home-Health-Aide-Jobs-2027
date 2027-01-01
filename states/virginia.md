@@ -1,41 +1,53 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Virginia (2027)"
-description: "656 open caregiver and home health aide jobs in Virginia, at Assisting Hands Home Care, Sevita, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "667 open caregiver and home health aide jobs in Virginia, at Assisting Hands Home Care, Sevita, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (9), [Alexandria](../cities/alexandria-va.md) (5), [Fredericksburg](../cities/fredericksburg-va.md) (5), [Mechanicsville](../cities/mechanicsville-va.md) (5), [Woodbridge](../cities/woodbridge-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (9), [Fredericksburg](../cities/fredericksburg-va.md) (6), [Virginia Beach](../cities/virginia-beach-va.md) (6), [Alexandria](../cities/alexandria-va.md) (5), [Arlington](../cities/arlington-va.md) (5), [Woodbridge](../cities/woodbridge-va.md) (5)
 
-Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides) (44), [Direct support professionals](#direct-support-professionals) (66)
+Jump to: [Caregivers](#caregivers) (557), [Home health aides](#home-health-aides) (44), [Direct support professionals](#direct-support-professionals) (66)
 
 ## Caregivers
 
-**546 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.38 and $18.56, with $17.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
+**557 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.47 and $18.50, with $17.00 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfax, Richmond and 3 more, VA |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Spotsylvania Courthouse, Fredericksburg and 6 more, VA |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver PT 7-3](https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt-7-3?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA |  | Dec 28 |
 | Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Allen and Williamsburg, VA |  | Dec 8 |
 | Senior Helpers | [Caregiver-CNA/PCA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-pca-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Warrenton, Culpeper and 2 more, VA | $14-$22/hr | Feb 14, 2026 |
 | Senior Helpers of Warrenton | [Caregiver CNA, PCA, HHA](https://carejobs.now/jobs/senior-helpers-of-warrenton/caregiver-cna-pca-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Warrenton, Culpeper and 2 more, VA | $15-$22/hr | Dec 7, 2024 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Danville, Staunton and 1 more, VA |  | Dec 31 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charlottesville, Orange and 9 more, VA |  | Dec 30 |
+| Bickford Senior Living | [Certified Caregiver - Virginia Beach, VA](https://carejobs.now/jobs/bickford-senior-living/certified-caregiver-virginia-beach-va?utm_source=github&utm_medium=caregiver-jobs-list) | Virginia Beach, VA | $17-$19.5/hr | Jan 1 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Danville, Staunton and 1 more, VA |  | Jan 1 |
+| Bickford Senior Living | [Caregiver Assistant - Chesapeake, VA](https://carejobs.now/jobs/bickford-senior-living/caregiver-assistant-chesapeake-va?utm_source=github&utm_medium=caregiver-jobs-list) | Chesapeake, VA | $16-$18.5/hr | Jan 1 |
+| Bickford Senior Living | [Caregiver Assistant - Fredericksburg, VA](https://carejobs.now/jobs/bickford-senior-living/caregiver-assistant-fredericksburg-va?utm_source=github&utm_medium=caregiver-jobs-list) | Fredericksburg, VA | $16-$18.5/hr | Jan 1 |
+| Bickford Senior Living | [Caregiver Assistant - Midlothian, VA](https://carejobs.now/jobs/bickford-senior-living/caregiver-assistant-midlothian-va?utm_source=github&utm_medium=caregiver-jobs-list) | Midlothian, VA | $15-$17.5/hr | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charlottesville, Orange and 9 more, VA |  | Dec 31 |
+| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Galax, Salem and 2 more, VA |  | Dec 31 |
+| AmeriCare Plus | [In-Home Caregiver - Culpeper](https://carejobs.now/jobs/americare-plus/in-home-caregiver-culpeper?utm_source=github&utm_medium=caregiver-jobs-list) | Culpeper, VA | $13.75-$17/hr | Dec 31 |
+| AmeriCare Plus | [In-Home Caregiver - Draper](https://carejobs.now/jobs/americare-plus/in-home-caregiver-draper?utm_source=github&utm_medium=caregiver-jobs-list) | Draper, VA | $13.75-$17/hr | Dec 31 |
+| AmeriCare Plus | [In-Home Caregiver - Dublin](https://carejobs.now/jobs/americare-plus/in-home-caregiver-dublin?utm_source=github&utm_medium=caregiver-jobs-list) | Dublin, VA | $13.75-$17/hr | Dec 31 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ashburn, VA |  | Dec 31 |
+| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge, VA |  | Dec 31 |
+| Personal Touch Home Care of Virginia | [Personal Care Aide (PCA) for Gloucester SIGN ON BONUS!!](https://carejobs.now/jobs/personal-touch-home-care-of-virginia/personal-care-aide-pca-for-gloucester-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Gloucester, VA | $13.50 to $17.50/hr | Dec 31 |
+| Personal Touch Home Care of Virginia | [Personal Care Aide (PCA) for VA BEACH with SiGN ON BONUS](https://carejobs.now/jobs/personal-touch-home-care-of-virginia/personal-care-aide-pca-for-va-beach-with-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Virginia Beach, VA | $13.50 to $17.50/hr | Dec 31 |
+| Personal Touch Home Care of Virginia | [Personal Care Aides (PCA) for NORFOLK with SIGN ON BONUS!!](https://carejobs.now/jobs/personal-touch-home-care-of-virginia/personal-care-aides-pca-for-norfolk-with-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Norfolk, VA | $13.50 to $17.50/hr | Dec 31 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Burke, Alexandria and 4 more, VA |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver AL](https://carejobs.now/jobs/sunrise-senior-living/caregiver-al?utm_source=github&utm_medium=caregiver-jobs-list) | Alexandria, VA |  | Dec 31 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge and Chantilly, VA |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Spotsylvania Courthouse, Fredericksburg and 6 more, VA |  | Dec 30 |
-| Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Galax, Salem and 2 more, VA |  | Dec 30 |
 | Sevita | [Caregiver/Direct Support Professional](https://carejobs.now/jobs/sevita/caregiver-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Winchester, Hayfield and 1 more, VA | $17-$19.85/hr | Dec 30 |
-| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ashburn, VA |  | Dec 30 |
 | Executive Home Care | [Caregiver](https://carejobs.now/jobs/executive-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chester, VA |  | Dec 30 |
 | Harmony Senior Services | [Resident Assistant / Part Time](https://carejobs.now/jobs/harmony-senior-services/resident-assistant-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Mechanicsville and Chesapeake, VA |  | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Alexandria, Fort Belvoir and 4 more, VA |  | Dec 30 |
-| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fairfax, Richmond and 3 more, VA |  | Dec 30 |
-| Sunrise Senior Living | [Lead Care Giver (LCM) Memory Care 3p-11a](https://carejobs.now/jobs/sunrise-senior-living/lead-care-giver-lcm-memory-care-3p-11a?utm_source=github&utm_medium=caregiver-jobs-list) | Alexandria, VA |  | Dec 30 |
 | Brookdale Senior Living | [Caregiver Memory Care](https://carejobs.now/jobs/brookdale-senior-living/caregiver-memory-care?utm_source=github&utm_medium=caregiver-jobs-list) | Roanoke, VA |  | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge, VA |  | Dec 29 |
 | BAYADA Home Health Care | [Certified Nurse Aide (CNA)/Personal Care Aide (PCA) - Day Shift preferred](https://carejobs.now/jobs/bayada/certified-nurse-aide-cna-personal-care-aide-pca-day-shift-preferred?utm_source=github&utm_medium=caregiver-jobs-list) | Vienna, VA | $18-22/hour | Dec 29 |
@@ -46,9 +58,6 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 | Assisting Hands Home Care | [Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gainesville, Manassas and 1 more, VA |  | Dec 29 |
 | Assisting Hands Home Care | [In Home Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Centreville, Gainesville and 1 more, VA | $14-$25/hr | Dec 29 |
 | Assisting Hands Home Care | [Personal Care Assistant](https://carejobs.now/jobs/assisting-hands-home-care/personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Centreville, VA | $14-$22/hr | Dec 29 |
-| AmeriCare Plus | [In-Home Caregiver - Alleghany](https://carejobs.now/jobs/americare-plus/in-home-caregiver-alleghany?utm_source=github&utm_medium=caregiver-jobs-list) | Alleghany, VA | $13.75-$17/hr | Dec 29 |
-| AmeriCare Plus | [In-Home Caregiver - Amherst](https://carejobs.now/jobs/americare-plus/in-home-caregiver-amherst?utm_source=github&utm_medium=caregiver-jobs-list) | Amherst, VA | $13.75-$17/hr | Dec 29 |
-| AmeriCare Plus | [In-Home Caregiver - Aroda](https://carejobs.now/jobs/americare-plus/in-home-caregiver-aroda?utm_source=github&utm_medium=caregiver-jobs-list) | Aroda, VA |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | North Chesterfield, VA |  | Dec 29 |
 | Right at Home Blue Ridge | [Caregiver](https://carejobs.now/jobs/right-at-home-blue-ridge/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charlottesville and Gordonsville, VA | $18-$20/hr | Dec 29 |
 | Touching Hearts at Home of Central VA | [Personal Care Aide](https://carejobs.now/jobs/touching-hearts-at-home-of-central-va/personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Louisa, VA |  | Dec 29 |
@@ -57,21 +66,14 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 | Always Best Care Senior Services | [Caregivers needed ASAP](https://carejobs.now/jobs/always-best-care-senior-services/caregivers-needed-asap?utm_source=github&utm_medium=caregiver-jobs-list) | Midlothian, VA | $16-$17/hr | Dec 28 |
 | Village Caregiving | [Caregiver/CNA](https://carejobs.now/jobs/village-caregiving/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Tazewell and Bluefield, VA |  | Dec 28 |
 | Senior Helpers | [Caregivers](https://carejobs.now/jobs/senior-helpers/caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge, VA |  | Dec 28 |
-| Interim HealthCare of Loudoun County, VA | [Personal Care Aide (PCA)/ HINDI/URDU SPEAKING](https://carejobs.now/jobs/interim-healthcare-of-loudoun-county-va/personal-care-aide-pca-hindi-urdu-speaking?utm_source=github&utm_medium=caregiver-jobs-list) | Sterling, VA | $18-$23/hr | Dec 28 |
-| Care Advantage | [CNA / PCA / Caregiver (Currently Certified or Experienced)](https://carejobs.now/jobs/care-advantage/cna-pca-caregiver-currently-certified-or-experienced?utm_source=github&utm_medium=caregiver-jobs-list) | Vinton, Roanoke and 23 more, VA | $12.77-$18/hr | Dec 27 |
-| Care Advantage | [Entry-Level Caregiver / PCA (No Experience Necessary)](https://carejobs.now/jobs/care-advantage/entry-level-caregiver-pca-no-experience-necessary?utm_source=github&utm_medium=caregiver-jobs-list) | Covington, Roanoke and 23 more, VA | $12.77-$17/hr | Dec 27 |
-| Right at Home Blue Ridge | [Live-In Caregiver](https://carejobs.now/jobs/right-at-home-blue-ridge/live-in-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Charlottesville, VA |  | Dec 27 |
-| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge, VA |  | Dec 25 |
-| Harmony Senior Services | [Resident Assistant / Full Time](https://carejobs.now/jobs/harmony-senior-services/resident-assistant-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Mechanicsville, VA |  | Dec 24 |
-| Nabi Home Healthcare | [Personal Care Aide Hampton Area NOW HIRING FULL TIME - Hampton, VA](https://carejobs.now/jobs/nabi-home-healthcare/personal-care-aide-hampton-area-now-hiring-full-time-hampton-va?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton, VA | $13-$14/hr | Dec 24 |
 
 ## Home health aides
 
-**44 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.25 and $21.00, with $19.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
+**44 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.25 and $21.00, with $19.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton and Lynchburg, VA | $13-$28.20/hr | Dec 13 |
+| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Hampton and Lynchburg, VA | $13-$28.20/hr | Dec 31 |
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield, VA |  | Dec 16 |
 | Hospice of the Piedmont | [Home Health Aide (CNA)](https://carejobs.now/jobs/hospice-of-the-piedmont/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Culpeper, VA | $20-$24/hr | Dec 10 |
 | Benchmark Senior Living | [HHA Home Health Aide](https://carejobs.now/jobs/benchmark-senior-living/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Alexandria, VA | $19-$20.50/hr | Nov 25 |
@@ -80,7 +82,6 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 | Pathways Healthcare | [Home Health Aide](https://carejobs.now/jobs/pathways-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Springfield, VA |  | Oct 26 |
 | Humana | [Home Health Aide-Per Diem](https://carejobs.now/jobs/humana/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Virginia Beach, VA | $33,700-$52,600/yr | Oct 21 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA)](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Lynchburg, Appomattox and 1 more, VA | $13-$20/hr | Dec 16 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Chantilly and Suffolk, VA |  | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Williamsburg, VA |  | Dec 30 |
 | Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Midlothian, VA |  | Dec 29 |
 | BAYADA Home Health Care | [Home Health Aide (HHA)- Part Time/ Full Time](https://carejobs.now/jobs/bayada/home-health-aide-hha-part-time-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, VA | $16 - $18 / hour | Dec 29 |
@@ -94,6 +95,7 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 | BAYADA Home Health Care | [CNA- Home Health Aide](https://carejobs.now/jobs/bayada/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, VA |  | Dec 11 |
 | Liberty Healthcare Management | [Home Health Aide - CNA](https://carejobs.now/jobs/liberty-healthcare-management/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Stuart, VA |  | Dec 4 |
 | MedStar Health | [Home Health Aide - CNA](https://carejobs.now/jobs/medstar-health/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA | $20.04 - $35.45 /Hr | Nov 24 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Chantilly and Suffolk, VA |  | Nov 21 |
 | Synergy HomeCare (Arlington, VA) | [Home Health Aide (HHA)](https://carejobs.now/jobs/synergy-homecare-arlington-va/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA | $17-$18/hr | Nov 11 |
 | Home Helpers of the Northern Shenandoah Valley | [Home Care Aide](https://carejobs.now/jobs/home-helpers-of-the-northern-shenandoah-valley/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Front Royal, VA | $15-$18/hr | Nov 11 |
 | Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, Abingdon and 1 more, VA |  | Nov 5 |
@@ -101,7 +103,7 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 | TheKey | [Washington DC Home Health Aide](https://carejobs.now/jobs/thekey/washington-dc-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA | $20-22 per hour | Oct 30 |
 | Care with Dignity at Home | [Home Health Aide](https://carejobs.now/jobs/care-with-dignity-at-home/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fredericksburg, VA |  | Oct 29 |
 | Right at Home Chesterfield | [home care aide](https://carejobs.now/jobs/right-at-home-chesterfield/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Powhatan, VA | $15-$17/hr | Oct 29 |
-| Touching Hearts at Home of Central VA | [Home Care Aide](https://carejobs.now/jobs/touching-hearts-at-home-of-central-va/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Gordonsville, Louisa and 4 more, VA |  | Oct 29 |
+| Touching Hearts at Home of Central VA | [Home Care Aide](https://carejobs.now/jobs/touching-hearts-at-home-of-central-va/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Spotsylvania County, Gordonsville and 5 more, VA |  | Oct 29 |
 | UnitedHealth Group | [Home Health Aide - Must have CNA in Virginia](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-must-have-cna-in-virginia?utm_source=github&utm_medium=caregiver-jobs-list) | Staunton, VA | $16.00 to $22.30 per hour | Oct 28 |
 | CareRing Health | [Home Health Aide (CNA)](https://carejobs.now/jobs/carering-health/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Woodbridge, Springfield and 3 more, VA |  | Oct 19 |
 | TheKey | [Washington D.C. Home Health Aide](https://carejobs.now/jobs/thekey/washington-d-c-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Arlington, VA | $20-22 per hour | Oct 19 |
@@ -114,16 +116,16 @@ Jump to: [Caregivers](#caregivers) (546), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**66 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $21.25, with $18.75 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
+**66 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $21.25, with $18.75 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/virginia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Aylett, Richmond and 1 more, VA |  | Dec 31 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, Midlothian and 8 more, VA |  | Dec 31 |
+| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Aylett, Richmond and 1 more, VA |  | Jan 1 |
 | Wall Residences | [Direct Support Professional - Supported Living/In Home](https://carejobs.now/jobs/wall-residences/direct-support-professional-supported-living-in-home?utm_source=github&utm_medium=caregiver-jobs-list) | Staunton, Fishersville and 5 more, VA | $16-$20/hr | Dec 30 |
 | Wall Residences | [Direct Support Professional - Group Home](https://carejobs.now/jobs/wall-residences/direct-support-professional-group-home?utm_source=github&utm_medium=caregiver-jobs-list) | Hillsville and Madison Heights, VA | $15-$15.50/hr | Dec 30 |
 | Heart Havens | [Direct Support Professional - Full Time and PRN](https://carejobs.now/jobs/heart-havens/direct-support-professional-full-time-and-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Stuarts Draft, VA | $17-$18/hr | Dec 30 |
 | Wall Residences | [Direct Support Professional - In Home](https://carejobs.now/jobs/wall-residences/direct-support-professional-in-home?utm_source=github&utm_medium=caregiver-jobs-list) | Grottoes, Broadway and 4 more, VA | $16-$19/hr | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Mechanicsville, Richmond and 11 more, VA |  | Dec 30 |
 | Heart Havens | [Part-Time Direct Support Professional (Glen Allen)](https://carejobs.now/jobs/heart-havens/part-time-direct-support-professional-glen-allen?utm_source=github&utm_medium=caregiver-jobs-list) | Glen Allen, VA | $18-$19/hr | Dec 28 |
 | Heart Havens | [Full-Time Direct Support Professional - DSP (Varina/Richmond)](https://carejobs.now/jobs/heart-havens/full-time-direct-support-professional-dsp-varina-richmond?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond, VA | $18-$19/hr | Dec 28 |
 | St Marys Home for Disabled Children | [Direct Support Professional 2](https://carejobs.now/jobs/st-marys-home-for-disabled-children/direct-support-professional-2?utm_source=github&utm_medium=caregiver-jobs-list) | Norfolk, VA | $17.59-$20.58/hr | Dec 21 |

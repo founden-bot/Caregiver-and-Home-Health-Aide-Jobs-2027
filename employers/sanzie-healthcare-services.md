@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Sanzie HealthCare Serv
 
 # Sanzie HealthCare Services: caregiver and home health aide jobs (2027)
 
-**6 open caregiver and home health aide jobs at Sanzie HealthCare Services on this list. Updated Dec 31, 2026.** [Sanzie HealthCare Services on CareJobs.Now](https://carejobs.now/employers/sanzie-healthcare-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**5 open caregiver and home health aide jobs at Sanzie HealthCare Services on this list. Updated Jan 1, 2027.** [Sanzie HealthCare Services on CareJobs.Now](https://carejobs.now/employers/sanzie-healthcare-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open caregiver and home health aide jobs at Sanzie HealthCare Serv
 | [CNA/Personal Care Home Health Aide](https://carejobs.now/jobs/sanzie-healthcare-services/cna-personal-care-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Georgia | $12-$14/hr | Jul 10, 2024 |
 | [CNA/Home Health Aide](https://carejobs.now/jobs/sanzie-healthcare-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Clarkesville, GA | $12-$14/hr | Jun 13, 2024 |
 | [Direct Support Professional Needed Immediately for The Fayette Area](https://carejobs.now/jobs/sanzie-healthcare-services/direct-support-professional-needed-immediately-for-the-fayette-area?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, GA | $14/hr | Mar 11, 2024 |
-| [Direct Support Professional Needed Immediately for The Riverdale Area](https://carejobs.now/jobs/sanzie-healthcare-services/direct-support-professional-needed-immediately-for-the-riverdale-area?utm_source=github&utm_medium=caregiver-jobs-list) | Riverdale and Fayetteville, GA | $14/hr | Mar 8, 2024 |

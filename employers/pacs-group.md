@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at PACS Group, with the p
 
 # PACS Group: caregiver and home health aide jobs (2027)
 
-**6 open caregiver and home health aide jobs at PACS Group on this list. Updated Dec 31, 2026.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**6 open caregiver and home health aide jobs at PACS Group on this list. Updated Jan 1, 2027.** [PACS Group on CareJobs.Now](https://carejobs.now/employers/pacs-group?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -17,5 +17,5 @@ description: "Open caregiver and home health aide jobs at PACS Group, with the p
 | [AM Caregiver (Full-Time)](https://carejobs.now/jobs/pacs-group/am-caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK | $18 - $20/hour | Dec 28 |
 | [AM Caregiver (Part-Time)](https://carejobs.now/jobs/pacs-group/am-caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK | $18 - $20/hour | Dec 28 |
 | [Caregiver (Part-Time/Swing Shift)](https://carejobs.now/jobs/pacs-group/caregiver-part-time-swing-shift?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK | $18 - $20/hour | Dec 28 |
-| [Caregiver](https://carejobs.now/jobs/pacs-group/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wenatchee, WA |  | Dec 17 |
+| [Caregiver](https://carejobs.now/jobs/pacs-group/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wenatchee, WA |  | Dec 18 |
 | [Caregiver (Part-Time)](https://carejobs.now/jobs/pacs-group/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Nampa, ID |  | Dec 1 |

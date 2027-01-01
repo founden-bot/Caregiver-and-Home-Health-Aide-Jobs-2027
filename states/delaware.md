@@ -1,31 +1,31 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Delaware (2027)"
-description: "100 open caregiver and home health aide jobs in Delaware, at BAYADA Home Health Care, Always Best Care Senior Services, Griswold Home Care and others, with the pay each posting states. Updated every day."
+description: "106 open caregiver and home health aide jobs in Delaware, at BAYADA Home Health Care, Always Best Care Senior Services, Griswold Home Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Dover](../cities/dover-de.md) (16), [Newark](../cities/newark-de.md) (12), [Wilmington](../cities/wilmington-de.md) (10), [Georgetown](../cities/georgetown-de.md) (7), [Lewes](../cities/lewes-de.md) (7), [Middletown](../cities/middletown-de.md) (5), [Millsboro](../cities/millsboro-de.md) (5)
+By city: [Dover](../cities/dover-de.md) (16), [Newark](../cities/newark-de.md) (14), [Wilmington](../cities/wilmington-de.md) (10), [Georgetown](../cities/georgetown-de.md) (7), [Lewes](../cities/lewes-de.md) (7), [Middletown](../cities/middletown-de.md) (6), [Millsboro](../cities/millsboro-de.md) (5)
 
-Jump to: [Caregivers](#caregivers) (55), [Home health aides](#home-health-aides) (25), [Direct support professionals](#direct-support-professionals) (20)
+Jump to: [Caregivers](#caregivers) (55), [Home health aides](#home-health-aides) (31), [Direct support professionals](#direct-support-professionals) (20)
 
 ## Caregivers
 
-**55 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.50 and $16.91, with $16.75 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
+**55 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.50 and $16.91, with $16.75 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dover and Hockessin, DE |  | Dec 31 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dover, DE |  | Dec 30 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Wilmington, DE |  | Dec 31 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dover and Hockessin, DE |  | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Dover, DE |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Georgetown, Millsboro and 6 more, DE |  | Dec 31 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Selbyville, Lewes and 1 more, DE |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Georgetown, Millsboro and 6 more, DE |  | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Wilmington, DE |  | Dec 30 |
 | Senior Helpers | [Caregiver/CNA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Georgetown, Millsboro and 2 more, DE |  | Dec 28 |
 | Maxim Healthcare Services | [Companion](https://carejobs.now/jobs/maxim-healthcare-services/companion?utm_source=github&utm_medium=caregiver-jobs-list) | Seaford, DE | $ 16 - $17 / per hour | Dec 28 |
 | Griswold Home Care | [Live in Caregiver](https://carejobs.now/jobs/griswold-home-care/live-in-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lewes, DE |  | Dec 21 |
@@ -60,12 +60,16 @@ Jump to: [Caregivers](#caregivers) (55), [Home health aides](#home-health-aides)
 
 ## Home health aides
 
-**25 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.75 and $19.27, with $18.00 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
+**31 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.88 and $19.14, with $18.00 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | BAYADA Home Health Care | [Home Health Aide, Home Health](https://carejobs.now/jobs/bayada/home-health-aide-home-health?utm_source=github&utm_medium=caregiver-jobs-list) | Lewes, DE |  | Nov 30 |
 | Addus HomeCare | [Home Health Aide](https://carejobs.now/jobs/addus-homecare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Dover, DE |  | Nov 5 |
+| Help at Home | [Bilingual Home Care Aide - Newark, DE](https://carejobs.now/jobs/help-at-home/bilingual-home-care-aide-newark-de?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, DE |  | Jan 1 |
+| Help at Home | [Bilingual Home Care Aide - Wilimington, DE](https://carejobs.now/jobs/help-at-home/bilingual-home-care-aide-wilimington-de?utm_source=github&utm_medium=caregiver-jobs-list) | Wilimington, DE |  | Jan 1 |
+| Help at Home | [Home Care Aide - driving required - Newark, DE](https://carejobs.now/jobs/help-at-home/home-care-aide-driving-required-newark-de?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, DE |  | Jan 1 |
+| Senior Helpers | [HHA/Home Aid](https://carejobs.now/jobs/senior-helpers/hha-home-aid?utm_source=github&utm_medium=caregiver-jobs-list) | Middletown, DE | $16-$18/hr | Dec 31 |
 | BAYADA Home Health Care | [Home Health Aide or Certified Nursing Assistant](https://carejobs.now/jobs/bayada/home-health-aide-or-certified-nursing-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Wilmington, DE |  | Dec 29 |
 | BAYADA Home Health Care | [Home Health Aide / HHA - Homecare](https://carejobs.now/jobs/bayada/home-health-aide-hha-homecare?utm_source=github&utm_medium=caregiver-jobs-list) | Smyrna, DE | up to $20 per hour | Dec 28 |
 | Trinity Health | [Home Health Aid (HHA)](https://carejobs.now/jobs/trinity-health/home-health-aid-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Wilmington, DE |  | Dec 21 |
@@ -90,12 +94,12 @@ Jump to: [Caregivers](#caregivers) (55), [Home health aides](#home-health-aides)
 
 ## Direct support professionals
 
-**20 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.94 and $18.80, with $17.38 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
+**20 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.94 and $18.80, with $17.38 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, Townsend and 4 more, DE |  | Dec 31 |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Dover and Wilmington, DE |  | Dec 30 |
+| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Newark, Townsend and 4 more, DE |  | Jan 1 |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Wilmington and Dover, DE |  | Dec 31 |
 | BAYADA Home Health Care | [Direct Support Professional](https://carejobs.now/jobs/bayada/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Millsboro, DE | $17.50-$18/Hour | Dec 24 |
 | Benchmark Human Services-DE | [Direct Support Professional, DSP](https://carejobs.now/jobs/benchmark-human-services-de/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Lincoln, DE | $20/hr | Dec 18 |
 | Health Services | [Direct Care Worker - Claymont](https://carejobs.now/jobs/health-services/direct-care-worker-claymont?utm_source=github&utm_medium=caregiver-jobs-list) | Claymont, DE |  | Nov 13 |

@@ -5,16 +5,16 @@ description: "9 open caregiver and home health aide jobs in Kansas City, Missour
 
 # Caregiver, Home Health Aide and DSP Jobs in Kansas City, MO (2027)
 
-**9 open caregiver and home health aide jobs in Kansas City, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [caregivers](https://carejobs.now/occupations/caregiver/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/missouri?utm_source=github&utm_medium=caregiver-jobs-list).
+**9 open caregiver and home health aide jobs in Kansas City, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [caregivers](https://carejobs.now/occupations/caregiver/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/missouri?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Giving Home Health Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$25/hr | Dec 17 |
-| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
+| BAYADA Home Health Care | [Direct Support Professional (DSP)](https://carejobs.now/jobs/bayada/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Elara Caring | [Special Care Aide](https://carejobs.now/jobs/elara-caring/special-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Focus Healthcare Solutions | [Facility Caregiver 12 hour shifts](https://carejobs.now/jobs/focus-healthcare-solutions/facility-caregiver-12-hour-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | $19/hr | Dec 29 |

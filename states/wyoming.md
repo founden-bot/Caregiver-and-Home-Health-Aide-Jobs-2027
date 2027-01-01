@@ -7,17 +7,17 @@ description: "17 open caregiver and home health aide jobs in Wyoming, at Senior 
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cheyenne](../cities/cheyenne-wy.md) (6)
+By city: [Cheyenne](../cities/cheyenne-wy.md) (5)
 
-**17 open in Wyoming. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.25 and $20.25, with $17.50 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/wyoming?utm_source=github&utm_medium=caregiver-jobs-list).
+**17 open in Wyoming. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.25 and $20.25, with $17.50 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/wyoming?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cheyenne and Casper, WY |  | Dec 30 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Casper, WY |  | Dec 31 |
 | Eden Health | [In Home Caregiver](https://carejobs.now/jobs/eden-health/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cheyenne, WY |  | Dec 24 |
 | Senior Helpers | [Experienced Caregiver/Home Health Aide](https://carejobs.now/jobs/senior-helpers/experienced-caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Cheyenne, WY | $16-$23/hr | Dec 16 |
 | Symbii Home Health | [Lead Caregiver](https://carejobs.now/jobs/symbii-home-health/lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Afton, WY | $20-23/hr | Dec 9 |

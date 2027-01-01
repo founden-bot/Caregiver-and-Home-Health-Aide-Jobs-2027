@@ -1,19 +1,21 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Newark, DE (2027)"
-description: "12 open caregiver and home health aide jobs in Newark, Delaware, with the pay each posting states. Updated every day."
+description: "14 open caregiver and home health aide jobs in Newark, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Newark, DE (2027)
 
-**12 open caregiver and home health aide jobs in Newark, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [caregivers](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
+**14 open caregiver and home health aide jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [caregivers](https://carejobs.now/occupations/caregiver/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/delaware?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/delaware?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All caregiver and home health aide jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Help at Home | [Bilingual Home Care Aide - Newark, DE](https://carejobs.now/jobs/help-at-home/bilingual-home-care-aide-newark-de?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
+| Help at Home | [Home Care Aide - driving required - Newark, DE](https://carejobs.now/jobs/help-at-home/home-care-aide-driving-required-newark-de?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
+| Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
 | Harmony Senior Services | [Resident Assistants](https://carejobs.now/jobs/harmony-senior-services/resident-assistants?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 10 |
 | Harmony Senior Services | [Resident Assistant- 7am-3pm Every Other Weekend](https://carejobs.now/jobs/harmony-senior-services/resident-assistant-7am-3pm-every-other-weekend?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 2 |
 | Harmony Senior Services | [Resident Assistant- Part Time 11pm-7am](https://carejobs.now/jobs/harmony-senior-services/resident-assistant-part-time-11pm-7am?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 2 |

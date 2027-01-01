@@ -1,33 +1,36 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Mississippi (2027)"
-description: "124 open caregiver and home health aide jobs in Mississippi, at AFNB Home Care, Senior Helpers, Senior Helpers of Central Mississippi and others, with the pay each posting states. Updated every day."
+description: "282 open caregiver and home health aide jobs in Mississippi, at AFNB Home Care, Help at Home, Senior Helpers and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hattiesburg](../cities/hattiesburg-ms.md) (5), [Jackson](../cities/jackson-ms.md) (5)
 
-Jump to: [Caregivers](#caregivers) (107), [Home health aides](#home-health-aides) (10), [Direct support professionals](#direct-support-professionals) (7)
+Jump to: [Caregivers](#caregivers) (206), [Home health aides](#home-health-aides) (10), [Direct support professionals](#direct-support-professionals) (66)
 
 ## Caregivers
 
-**107 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $12.50 and $14.00, with $13.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
+**206 open in Mississippi. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $12.50 and $14.00, with $13.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hattiesburg, MS |  | Dec 31 |
-| AFNB Home Care | [Caregiver](https://carejobs.now/jobs/afnb-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | New Albany, Jackson and 23 more, MS | $10.50-$14.50/hr | Dec 30 |
-| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hattiesburg, MS |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton and Robinsonville, MS |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, Saucier and 12 more, MS |  | Dec 30 |
+| Help at Home | [Caregiver - Developmental Disabilities - Batesville, MS](https://carejobs.now/jobs/help-at-home/caregiver-developmental-disabilities-batesville-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Batesville, MS |  | Jan 1 |
+| Help at Home | [Personal Care Aide - driving required - Biloxi, MS](https://carejobs.now/jobs/help-at-home/personal-care-aide-driving-required-biloxi-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Biloxi, MS |  | Jan 1 |
+| Help at Home | [Personal Care Aide - driving required - Columbia, MS](https://carejobs.now/jobs/help-at-home/personal-care-aide-driving-required-columbia-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Columbia, MS |  | Jan 1 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hattiesburg, MS |  | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clinton and Robinsonville, MS |  | Dec 31 |
+| Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hattiesburg, MS |  | Dec 31 |
+| AFNB Home Care | [Caregiver](https://carejobs.now/jobs/afnb-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | New Albany, Jackson and 23 more, MS | $10.50-$14.50/hr | Dec 31 |
+| AFNB Home Care | [In Home Caregiver](https://carejobs.now/jobs/afnb-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bruce, MS | $10.50-$16/hr | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Meridian, Saucier and 11 more, MS |  | Dec 31 |
 | Executive Home Care | [Caregiver](https://carejobs.now/jobs/executive-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jackson, MS |  | Dec 30 |
-| AFNB Home Care | [In Home Caregiver](https://carejobs.now/jobs/afnb-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bruce, MS | $10.50-$16/hr | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jackson, MS |  | Dec 29 |
 | AFNB Home Care | [Caregiver - Part Time (every other weekend & with Hoyer Lift experience)](https://carejobs.now/jobs/afnb-home-care/caregiver-part-time-every-other-weekend-with-hoyer-lift-experience?utm_source=github&utm_medium=caregiver-jobs-list) | Natchez, MS | $11/hr | Dec 28 |
 | Safe and Sound Home Care | [Caregiver 7hr shift evening Mondays and Tuesday 8a-2p... Wednesdays - Friday 2p-9p (Southaven area)](https://carejobs.now/jobs/safe-and-sound-home-care/caregiver-7hr-shift-evening-mondays-and-tuesday-8a-2p-wednesdays-friday-2p-9p-southaven?utm_source=github&utm_medium=caregiver-jobs-list) | Hernando, MS |  | Dec 26 |
@@ -41,7 +44,7 @@ Jump to: [Caregivers](#caregivers) (107), [Home health aides](#home-health-aides
 | Comfort Keepers - Gulfport, MS | [Caregiver/PCA/CNA](https://carejobs.now/jobs/comfort-keepers-gulfport-ms/caregiver-pca-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Moss Point, Pass Christian and 20 more, MS |  | Nov 13 |
 | Safe and Sound Home Care | [Caregiver 2days 12hr Shifts Overnight](https://carejobs.now/jobs/safe-and-sound-home-care/caregiver-2days-12hr-shifts-overnight?utm_source=github&utm_medium=caregiver-jobs-list) | Hernando, MS |  | Nov 6 |
 | Caring Senior Service | [Caregiver](https://carejobs.now/jobs/caring-senior-service/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jackson, MS |  | Nov 5 |
-| Personal Care Services MidSouth | [Caregiver](https://carejobs.now/jobs/personal-care-services-midsouth/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Macon, Lauderdale and 23 more, MS |  | Oct 29 |
+| Personal Care Services MidSouth | [Caregiver](https://carejobs.now/jobs/personal-care-services-midsouth/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ocean Springs, Pearl River County and 23 more, MS |  | Oct 29 |
 | Personal Care Services MidSouth | [Male Caregiver](https://carejobs.now/jobs/personal-care-services-midsouth/male-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lauderdale County and Meridian, MS |  | Oct 29 |
 | Executive Home Care | [Caregiver/CNA](https://carejobs.now/jobs/executive-home-care/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Madison, MS | $13-$15/hr | Oct 29 |
 | North Mississippi Commission on Mental Illness & M | [Parent/Caregiver Peer Support Specialist- Children](https://carejobs.now/jobs/north-mississippi-commission-on-mental-illness-and-m/parent-caregiver-peer-support-specialist-children?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, MS |  | Oct 28 |
@@ -58,13 +61,10 @@ Jump to: [Caregivers](#caregivers) (107), [Home health aides](#home-health-aides
 | Senior Helpers of Central Mississippi | [Caregiver (NIGHTS)](https://carejobs.now/jobs/senior-helpers-of-central-mississippi/caregiver-nights?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, MS |  | Feb 28, 2026 |
 | Comfort Keepers - Gulfport, MS | [Caregivers and CNAs](https://carejobs.now/jobs/comfort-keepers-gulfport-ms/caregivers-and-cnas?utm_source=github&utm_medium=caregiver-jobs-list) | Mobile and Hattiesburg, MS | $10-$11/hr | Feb 17, 2026 |
 | Griswold Home Care for Baton Rouge, LA | [Baton Rouge Area Live-In Caregiver](https://carejobs.now/jobs/griswold-home-care-for-baton-rouge-la/baton-rouge-area-live-in-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brookhaven, MS | $185/day | May 14, 2025 |
-| Griswold Home Care | [Baton Rouge Area Live-In Caregiver](https://carejobs.now/jobs/griswold-home-care/baton-rouge-area-live-in-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Brookhaven, MS | $185/day | May 14, 2025 |
-| A Caring Hand at Home | [In home caregiver 4, 8, 12 hr shift days and nights dementia experience a plus](https://carejobs.now/jobs/a-caring-hand-at-home/in-home-caregiver-4-8-12-hr-shift-days-and-nights-dementia-experience-a-plus?utm_source=github&utm_medium=caregiver-jobs-list) | Tupelo, MS | $12-$15/hr | Mar 21, 2025 |
-| Right at Home Memphis East, TN | [Caregiver - Olive Branch](https://carejobs.now/jobs/right-at-home-memphis-east-tn/caregiver-olive-branch?utm_source=github&utm_medium=caregiver-jobs-list) | Olive Branch, MS | $13-$14/hr | May 8, 2023 |
 
 ## Home health aides
 
-**10 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
+**10 open in Mississippi. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -81,15 +81,18 @@ Jump to: [Caregivers](#caregivers) (107), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**7 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/direct-support-professional/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
+**66 open in Mississippi. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/mississippi?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Dec 30 |
+| Help at Home | [Direct Support Professional (DSP) - Ashland, MS](https://carejobs.now/jobs/help-at-home/direct-support-professional-dsp-ashland-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Ashland, MS |  | Jan 1 |
+| Help at Home | [Direct Support Professional (DSP) - Batesville, MS](https://carejobs.now/jobs/help-at-home/direct-support-professional-dsp-batesville-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Batesville, MS |  | Jan 1 |
+| Help at Home | [Direct Support Professional (DSP) - Bay St. Louis, MS](https://carejobs.now/jobs/help-at-home/direct-support-professional-dsp-bay-st-louis-ms?utm_source=github&utm_medium=caregiver-jobs-list) | Bay St. Louis, MS |  | Jan 1 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Dec 31 |
+| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Dec 31 |
 | AFNB Home Care | [Direct Support Worker](https://carejobs.now/jobs/afnb-home-care/direct-support-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Meadville, MS | $10.50-$14.50/hr | Dec 28 |
-| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) | Brandon, MS |  | Dec 22 |
 | AFNB Home Care | [Direct Care Worker](https://carejobs.now/jobs/afnb-home-care/direct-care-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Wiggins and Corinth, MS | $11/hr | Dec 21 |
 | North Mississippi Commission on Mental Illness & M | [Direct Care Worker](https://carejobs.now/jobs/north-mississippi-commission-on-mental-illness-and-m/direct-care-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, MS |  | Nov 18 |
-| Madison Court | [Weekend Warrior DSP](https://carejobs.now/jobs/madison-court/weekend-warrior-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, MS |  | Oct 29 |
+| Madison Court | [Weekend Direct Support Professionals](https://carejobs.now/jobs/madison-court/weekend-direct-support-professionals?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, MS |  | Oct 29 |
 | Rolling Hills Developmental Center | [Direct Support Professional](https://carejobs.now/jobs/rolling-hills-developmental-center/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Starkville, MS |  | Oct 29 |
 

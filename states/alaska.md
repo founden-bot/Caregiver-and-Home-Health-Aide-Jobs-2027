@@ -1,27 +1,27 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Alaska (2027)"
-description: "201 open caregiver and home health aide jobs in Alaska, at All Ways Caring HomeCare, Hearts and Hands of Care, BrightStar Care - Anchorage and others, with the pay each posting states. Updated every day."
+description: "199 open caregiver and home health aide jobs in Alaska, at All Ways Caring HomeCare, Hearts and Hands of Care, BrightStar Care - Anchorage and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (18), [Soldotna](../cities/soldotna-ak.md) (10)
 
-Jump to: [Caregivers](#caregivers) (193), [Direct support professionals](#direct-support-professionals) (8)
+Jump to: [Caregivers](#caregivers) (191), [Direct support professionals](#direct-support-professionals) (8)
 
 ## Caregivers
 
-**193 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.75 and $20.00, with $18.25 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/alaska?utm_source=github&utm_medium=caregiver-jobs-list).
+**191 open in Alaska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.75 and $20.00, with $18.25 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/alaska?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK |  | Dec 30 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK |  | Dec 31 |
 | Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Palmer, AK | $17-$28/hr | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage and Soldotna, AK |  | Dec 29 |
 | Senior Helpers | [Caregiver/CNA/HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Soldotna, AK |  | Dec 28 |
@@ -43,7 +43,7 @@ Jump to: [Caregivers](#caregivers) (193), [Direct support professionals](#direct
 | BrightStar Care - Anchorage | [Caregiver/PCA / $19+/hr DOE/ Anchorage](https://carejobs.now/jobs/brightstar-care-anchorage/caregiver-pca-19-hr-doe-anchorage?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage, AK | $19-$25/hr | Oct 8 |
 | BrightStar Care - Anchorage | [Caregiver/PCA / $19+/hr DOE/ Eagle River & Chugiak](https://carejobs.now/jobs/brightstar-care-anchorage/caregiver-pca-19-hr-doe-eagle-river-chugiak?utm_source=github&utm_medium=caregiver-jobs-list) | Wasilla and Eagle River, AK | $19-$25/hr | Oct 8 |
 | Preferred Care at Home | [Caregivers for ALH](https://carejobs.now/jobs/preferred-care-at-home/caregivers-for-alh?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage, AK | $18-$22/hr | Sep 5 |
-| Primrose Retirement Communities | [Resident Assistant](https://carejobs.now/jobs/primrose-retirement-communities/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Wasilla, AK |  | May 19 |
+| Primrose Retirement Communities | [Resident Assistant-Wasilla](https://carejobs.now/jobs/primrose-retirement-communities/resident-assistant-wasilla?utm_source=github&utm_medium=caregiver-jobs-list) | Wasilla, AK |  | Apr 20 |
 | Senior Helpers of the Kenai Peninsula | [In Home Caregiver Weekend availability](https://carejobs.now/jobs/senior-helpers-of-the-kenai-peninsula/in-home-caregiver-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Soldonta, AK | $19-$23/hr | Jan 15, 2026 |
 | HomeWell of Anchorage | [Caregiver for Elderly](https://carejobs.now/jobs/homewell-of-anchorage/caregiver-for-elderly?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage, AK | $18.25-$22/hr | Feb 25, 2025 |
 | HomeWell Senior Care | [Caregiver for Elderly](https://carejobs.now/jobs/homewell-senior-care/caregiver-for-elderly?utm_source=github&utm_medium=caregiver-jobs-list) | Anchorage, AK | $18.25-$22/hr | Feb 25, 2025 |
@@ -55,7 +55,7 @@ Jump to: [Caregivers](#caregivers) (193), [Direct support professionals](#direct
 
 ## Direct support professionals
 
-**8 open in Alaska. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/alaska?utm_source=github&utm_medium=caregiver-jobs-list).
+**8 open in Alaska. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/alaska?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

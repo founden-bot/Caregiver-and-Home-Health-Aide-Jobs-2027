@@ -5,9 +5,9 @@ description: "19 open caregiver and home health aide jobs in Honolulu, Hawaii, w
 
 # Caregiver, Home Health Aide and DSP Jobs in Honolulu, HI (2027)
 
-**19 open caregiver and home health aide jobs in Honolulu, HI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Hawaii: [caregivers](https://carejobs.now/occupations/caregiver/hawaii?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/hawaii?utm_source=github&utm_medium=caregiver-jobs-list).
+**19 open caregiver and home health aide jobs in Honolulu, HI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Hawaii: [caregivers](https://carejobs.now/occupations/caregiver/hawaii?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/hawaii?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Hawaii](../states/hawaii.md) · [All caregiver and home health aide jobs](../README.md)
 
@@ -15,6 +15,8 @@ description: "19 open caregiver and home health aide jobs in Honolulu, Hawaii, w
 |---|---|---|---|
 | Always Best Care Senior Services | [Nurse Aide / CNA - Now Hiring Compassionate Caregivers, Oahu](https://carejobs.now/jobs/always-best-care-senior-services/nurse-aide-cna-now-hiring-compassionate-caregivers-oahu?utm_source=github&utm_medium=caregiver-jobs-list) | $21-$30/hr | Oct 22 |
 | Always Best Care Senior Services | [Caregivers & Nurse Aides (NA) – $21-25/hr / Kaneohe Area](https://carejobs.now/jobs/always-best-care-senior-services/caregivers-nurse-aides-na-21-25-hr-kaneohe-area?utm_source=github&utm_medium=caregiver-jobs-list) | $21-$25/hr | Apr 28 |
+| Catalight | [Direct Support Professional](https://carejobs.now/jobs/catalight/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $17.50-$20/hr | Dec 31 |
+| Easterseals Hawaii | [Direct Support Professional](https://carejobs.now/jobs/easterseals-hawaii/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $17.50-$20/hr | Dec 31 |
 | Ohana Pacific Health | [Resident Aide](https://carejobs.now/jobs/ohana-pacific-health/resident-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $19.35-$21.25/hr | Dec 29 |
 | Senior Helpers | [Full-Time Caregiver](https://carejobs.now/jobs/senior-helpers/full-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 18 |
 | Griswold Home Care | [NOC Shift Hawaii Kai: Full-Time & Part-Time Caregivers](https://carejobs.now/jobs/griswold-home-care/noc-shift-hawaii-kai-full-time-part-time-caregivers?utm_source=github&utm_medium=caregiver-jobs-list) | $19-$25/hr | Nov 18 |
@@ -28,7 +30,5 @@ description: "19 open caregiver and home health aide jobs in Honolulu, Hawaii, w
 | Always Best Care Senior Services | [Evening Caregivers Needed - Pauoa & Alewa Heights](https://carejobs.now/jobs/always-best-care-senior-services/evening-caregivers-needed-pauoa-alewa-heights?utm_source=github&utm_medium=caregiver-jobs-list) | $21-$25/hr | Sep 4 |
 | Right at Home Aiea, HI | [Caregiver](https://carejobs.now/jobs/right-at-home-aiea-hi/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $21-$29/hr | May 15 |
 | Right at Home Aiea, HI | [In home Caregiver](https://carejobs.now/jobs/right-at-home-aiea-hi/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $21-$28/hr | May 14 |
-| Easterseals Hawaii | [Direct Support Professional](https://carejobs.now/jobs/easterseals-hawaii/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $17.50-18.50 Hourly | Mar 27 |
-| Catalight | [Direct Support Professional](https://carejobs.now/jobs/catalight/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | $17.50-18.50 Hourly | Dec 12, 2025 |
 | BrightStar Care of Honolulu | [In Home Caregiver Weekly Pay Oahu](https://carejobs.now/jobs/brightstar-care-of-honolulu/in-home-caregiver-weekly-pay-oahu?utm_source=github&utm_medium=caregiver-jobs-list) | $19-$23/hr | Nov 10, 2025 |
 | Catalight | [Direct Support Worker](https://carejobs.now/jobs/catalight/direct-support-worker?utm_source=github&utm_medium=caregiver-jobs-list) | $17.50 to $18.50/Hour | Oct 27, 2025 |

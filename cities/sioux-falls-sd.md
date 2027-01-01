@@ -5,9 +5,9 @@ description: "12 open caregiver and home health aide jobs in Sioux Falls, South 
 
 # Caregiver, Home Health Aide and DSP Jobs in Sioux Falls, SD (2027)
 
-**12 open caregiver and home health aide jobs in Sioux Falls, SD, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in South Dakota: [caregivers](https://carejobs.now/occupations/caregiver/south-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
+**12 open caregiver and home health aide jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in South Dakota: [caregivers](https://carejobs.now/occupations/caregiver/south-dakota?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Dakota](../states/south-dakota.md) · [All caregiver and home health aide jobs](../README.md)
 

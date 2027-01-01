@@ -5,16 +5,15 @@ description: "Open caregiver and home health aide jobs at Aveanna Healthcare, wi
 
 # Aveanna Healthcare: caregiver and home health aide jobs (2027)
 
-**8 open caregiver and home health aide jobs at Aveanna Healthcare on this list. Updated Dec 31, 2026.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**7 open caregiver and home health aide jobs at Aveanna Healthcare on this list. Updated Jan 1, 2027.** [Aveanna Healthcare on CareJobs.Now](https://carejobs.now/employers/aveanna-healthcare?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Home Health Aide HHA PRN Part Time - Boynton Beach, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-boynton-beach-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Boynton Beach, FL | $12-$22/hr | Oct 7 |
-| [Home Health Aide HHA PRN Part Time - Port Saint Lucie, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-port-saint-lucie-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Port St. Lucie, FL | $12-$22/hr | Oct 7 |
 | [Home Health Aide HHA PRN Part Time - Stuart, FL](https://carejobs.now/jobs/aveanna-healthcare/home-health-aide-hha-prn-part-time-stuart-fl?utm_source=github&utm_medium=caregiver-jobs-list) | Stuart, FL | $12-$22/hr | Oct 7 |
 | [Direct Support Professional - Buzzards Bay, MA](https://carejobs.now/jobs/aveanna-healthcare/direct-support-professional-buzzards-bay-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Buzzards Bay, MA | $18-$20/hr | Dec 14 |
 | [Direct Support Professional - Southbridge, MA](https://carejobs.now/jobs/aveanna-healthcare/direct-support-professional-southbridge-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Southbridge, MA | $18-$20/hr | Dec 14 |

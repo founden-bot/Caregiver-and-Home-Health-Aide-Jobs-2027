@@ -5,9 +5,9 @@ description: "11 open caregiver and home health aide jobs in Warwick, Rhode Isla
 
 # Caregiver, Home Health Aide and DSP Jobs in Warwick, RI (2027)
 
-**11 open caregiver and home health aide jobs in Warwick, RI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [home health aides](https://carejobs.now/occupations/home-health-aide/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
+**11 open caregiver and home health aide jobs in Warwick, RI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Rhode Island: [home health aides](https://carejobs.now/occupations/home-health-aide/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/rhode-island?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Rhode Island](../states/rhode-island.md) · [All caregiver and home health aide jobs](../README.md)
 

@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Always Best Care Senio
 
 # Always Best Care Senior Services: caregiver and home health aide jobs (2027)
 
-**32 open caregiver and home health aide jobs at Always Best Care Senior Services on this list. Updated Dec 31, 2026.** [Always Best Care Senior Services on CareJobs.Now](https://carejobs.now/employers/always-best-care-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**32 open caregiver and home health aide jobs at Always Best Care Senior Services on this list. Updated Jan 1, 2027.** [Always Best Care Senior Services on CareJobs.Now](https://carejobs.now/employers/always-best-care-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -20,6 +20,7 @@ description: "Open caregiver and home health aide jobs at Always Best Care Senio
 | [Certified Caregiver Snohomish County](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver-snohomish-county?utm_source=github&utm_medium=caregiver-jobs-list) | Everett, WA | $22-$25/hr | Aug 19 |
 | [Certified Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Edmonds, WA |  | Jun 22 |
 | [Caregivers & Nurse Aides (NA) – $21-25/hr / Kaneohe Area](https://carejobs.now/jobs/always-best-care-senior-services/caregivers-nurse-aides-na-21-25-hr-kaneohe-area?utm_source=github&utm_medium=caregiver-jobs-list) | Honolulu, HI | $21-$25/hr | Apr 28 |
+| [Caregiver/Home Care Aide](https://carejobs.now/jobs/always-best-care-senior-services/caregiver-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Roseville and Concord, CA | $20.50-$21/hr | Dec 31 |
 | [Caregiver $500 Sign On Bonus](https://carejobs.now/jobs/always-best-care-senior-services/caregiver-500-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Thorndale, PA | $17-$20/hr | Dec 30 |
 | [Caregiver HHA](https://carejobs.now/jobs/always-best-care-senior-services/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Oxford, PA | $17-$20/hr | Dec 30 |
 | [Hindi- Speaking Caregiver- Austin,TX](https://carejobs.now/jobs/always-best-care-senior-services/hindi-speaking-caregiver-austin-tx?utm_source=github&utm_medium=caregiver-jobs-list) | Round Rock, TX | $15-$18/hr | Dec 30 |
@@ -43,5 +44,4 @@ description: "Open caregiver and home health aide jobs at Always Best Care Senio
 | [Caregiver: Dover, DE (starting rate @ $16.75/hour)](https://carejobs.now/jobs/always-best-care-senior-services/caregiver-dover-de-starting-rate-16-75-hour?utm_source=github&utm_medium=caregiver-jobs-list) | Frankford, DE | $16.75-$17/hr | Feb 17, 2025 |
 | [Caregiver: Rehoboth, DE (starting rate @ $16.75/hour)](https://carejobs.now/jobs/always-best-care-senior-services/caregiver-rehoboth-de-starting-rate-16-75-hour?utm_source=github&utm_medium=caregiver-jobs-list) | Rehoboth, DE | $16.75-$17/hr | Feb 17, 2025 |
 | [Direct Support Staff](https://carejobs.now/jobs/always-best-care-senior-services/direct-support-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Madison, WI | $38,000.00 - $40,000.00 per year | Mar 31, 2023 |
-| [Senior Home Health Aide](https://carejobs.now/jobs/always-best-care-senior-services/senior-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bloomingdale, IL | $19/hr | Dec 20, 2022 |
 | [CNA / Home Health Aide](https://carejobs.now/jobs/always-best-care-senior-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Cecil and Harford County, MD |  | Jul 28, 2020 |

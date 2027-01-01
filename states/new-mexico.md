@@ -7,27 +7,27 @@ description: "112 open caregiver and home health aide jobs in New Mexico, at Add
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Albuquerque](../cities/albuquerque-nm.md) (26), [Santa Fe](../cities/santa-fe-nm.md) (8), [Rio Rancho](../cities/rio-rancho-nm.md) (6), [Gallup](../cities/gallup-nm.md) (5)
+By city: [Albuquerque](../cities/albuquerque-nm.md) (26), [Santa Fe](../cities/santa-fe-nm.md) (9), [Rio Rancho](../cities/rio-rancho-nm.md) (5)
 
 Jump to: [Caregivers](#caregivers) (83), [Home health aides](#home-health-aides) (18), [Direct support professionals](#direct-support-professionals) (11)
 
 ## Caregivers
 
-**83 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.63 and $18.50, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
+**83 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.69 and $18.50, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Edgewood and Albuquerque, NM |  | Dec 31 |
+| Dungarvin | [Caregiver](https://carejobs.now/jobs/dungarvin/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 31 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Dec 30 |
 | Senior Helpers | [Caregiver-LOS ALAMOS](https://carejobs.now/jobs/senior-helpers/caregiver-los-alamos?utm_source=github&utm_medium=caregiver-jobs-list) | Los Alamos, NM | $16-$20/hr | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Edgewood and Albuquerque, NM |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 30 |
 | Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17-$28/hr | Dec 30 |
 | Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, Jemez Springs and 1 more, NM | $12-$21.50/hr | Dec 30 |
-| Dungarvin | [Caregiver](https://carejobs.now/jobs/dungarvin/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Dec 29 |
 | Senior Helpers | [Caregiver-LOS LUNAS](https://carejobs.now/jobs/senior-helpers/caregiver-los-lunas?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $15-$20/hr | Dec 25 |
 | Dungarvin | [Lead Caregiver](https://carejobs.now/jobs/dungarvin/lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gallup, NM |  | Dec 21 |
@@ -50,7 +50,7 @@ Jump to: [Caregivers](#caregivers) (83), [Home health aides](#home-health-aides)
 | Addus HomeCare | [Flex Caregiver](https://carejobs.now/jobs/addus-homecare/flex-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Alamogordo, NM |  | Nov 5 |
 | Addus HomeCare | [Personal Care Aide](https://carejobs.now/jobs/addus-homecare/personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Gallup, NM |  | Nov 5 |
 | Integral Senior Living | [Caregiver - Full Time Assisted Living - Santa Fe, NM](https://carejobs.now/jobs/integral-senior-living/caregiver-full-time-assisted-living-santa-fe-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM |  | Oct 28 |
-| Integral Senior Living | [Caregiver- Assisted Living - Albuquerque, NM](https://carejobs.now/jobs/integral-senior-living/caregiver-assisted-living-albuquerque-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Oct 22 |
+| Integral Senior Living | [Caregiver- Assisted Living - Albuquerque, NM](https://carejobs.now/jobs/integral-senior-living/caregiver-assisted-living-albuquerque-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17-$19/hr | Oct 22 |
 | United Energy Workers Healthcare | [Personal Care Assistant ( PCA ) in Albuquerque, NM](https://carejobs.now/jobs/united-energy-workers-healthcare/personal-care-assistant-pca-in-albuquerque-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17.00 - $18.00 /Hr | Oct 19 |
 | United Energy Workers Healthcare | [Personal Care Assistant ( PCA ) in Espanola, NM](https://carejobs.now/jobs/united-energy-workers-healthcare/personal-care-assistant-pca-in-espanola-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Española, NM | $18.00 - $20.00 /Hr | Oct 19 |
 | Comfort Keepers | [Caregiver - East Mountains](https://carejobs.now/jobs/comfort-keepers/caregiver-east-mountains?utm_source=github&utm_medium=caregiver-jobs-list) | Edgewood, NM |  | Oct 13 |
@@ -64,14 +64,17 @@ Jump to: [Caregivers](#caregivers) (83), [Home health aides](#home-health-aides)
 
 ## Home health aides
 
-**18 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.75, with $17.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
+**18 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.75, with $17.50 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Addus HomeCare | [Flex Home Care Aide](https://carejobs.now/jobs/addus-homecare/flex-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Consequences, NM | $16 per hour | Nov 5 |
+| Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lordsburg, Deming and 18 more, NM |  | Nov 5 |
+| Addus HomeCare | [Home Care Aide Flex](https://carejobs.now/jobs/addus-homecare/home-care-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Sunland Park, Taos and 17 more, NM | $16-$16.50/hr | Nov 5 |
+| Addus HomeCare | [Home Health Aide Flex](https://carejobs.now/jobs/addus-homecare/home-health-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM | $17.00 per hour | Nov 5 |
 | Humana | [Home Health Aide PRN](https://carejobs.now/jobs/humana/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $37,440-$52,600/yr | Dec 23 |
 | Giving Home Health Care | [Home Health Aide (HHA or CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, Nambe and 10 more, NM | $15-$20/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Home Health Aide - PRN](https://carejobs.now/jobs/enhabit-home-health-and-hospice/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque and Las Cruces, NM |  | Dec 16 |
-| Addus HomeCare | [Home Health Aide Flex](https://carejobs.now/jobs/addus-homecare/home-health-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM | $17.00 per hour | Nov 5 |
 | La Vita Bella | [Home Health Aide](https://carejobs.now/jobs/la-vita-bella/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rio Rancho, NM | $16-$25/hr | Dec 15 |
 | Interim HealthCare CNM | [Home Health Aide](https://carejobs.now/jobs/interim-healthcare-cnm/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17.00 HR | Mar 11 |
 | Angels Above Home Care | [Home Health Aide (HHA) - PRN](https://carejobs.now/jobs/angels-above-home-care/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list) | New Mexico | $16.00-$18.00 per Hour | Dec 29 |
@@ -81,25 +84,22 @@ Jump to: [Caregivers](#caregivers) (83), [Home health aides](#home-health-aides)
 | La Vita Bella | [Home Health Aide (Evenings)](https://carejobs.now/jobs/la-vita-bella/home-health-aide-evenings?utm_source=github&utm_medium=caregiver-jobs-list) | Rio Rancho, NM | $16-$25/hr | Dec 15 |
 | La Vita Bella | [Home Health Aide (Weekends)](https://carejobs.now/jobs/la-vita-bella/home-health-aide-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Rio Rancho, NM | $16-$25/hr | Dec 15 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA) in Velarde, NM](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha-in-velarde-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Velarde, NM | $18-$20/hr | Nov 19 |
-| Addus HomeCare | [Flex Home Care Aide](https://carejobs.now/jobs/addus-homecare/flex-home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Consequences, NM | $16 per hour | Nov 5 |
-| Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lordsburg, Deming and 18 more, NM |  | Nov 5 |
-| Addus HomeCare | [Home Care Aide Flex](https://carejobs.now/jobs/addus-homecare/home-care-aide-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Sunland Park, Taos and 17 more, NM | $16-$16.50/hr | Nov 5 |
 | United Energy Workers Healthcare | [Home Health Aide (HHA) in Los Alamos, NM](https://carejobs.now/jobs/united-energy-workers-healthcare/home-health-aide-hha-in-los-alamos-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Los Alamos, NM | $18.00 - $20.00 /Hr | Oct 28 |
 | Always Best Care Senior Services | [Launch Your Healthcare Career – FREE Home Health Aide Training! PT & FT](https://carejobs.now/jobs/always-best-care-senior-services/launch-your-healthcare-career-free-home-health-aide-training-pt-ft?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $17/hr | Jul 16 |
 
 ## Direct support professionals
 
-**11 open in New Mexico. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.21 and $18.00, with $16.38 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
+**11 open in New Mexico. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.21 and $18.00, with $16.38 in the middle. The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/new-mexico?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Dungarvin | [Direct Support Professional](https://carejobs.now/jobs/dungarvin/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, Grants and 1 more, NM |  | Dec 31 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 31 |
+| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, Rio Rancho and 1 more, NM |  | Dec 31 |
+| Community Options | [Senior Direct Support Professional](https://carejobs.now/jobs/community-options/senior-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, NM |  | Dec 31 |
 | Dungarvin | [Float Direct Support Professional](https://carejobs.now/jobs/dungarvin/float-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM |  | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Farmington, NM |  | Dec 30 |
-| Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Santa Fe, Rio Rancho and 1 more, NM |  | Dec 30 |
 | Community Options | [Direct Support Professional (Part-Time)](https://carejobs.now/jobs/community-options/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Las Cruces, NM | $12.50-$20/hr | Dec 30 |
-| Community Options | [Lead Direct Support Professional](https://carejobs.now/jobs/community-options/lead-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque and Rio Rancho, NM | $14.20-$18/hr | Dec 29 |
 | Dungarvin | [Direct Support Professional Float](https://carejobs.now/jobs/dungarvin/direct-support-professional-float?utm_source=github&utm_medium=caregiver-jobs-list) | Gallup, NM |  | Dec 23 |
-| Dungarvin | [Direct Support Professional](https://carejobs.now/jobs/dungarvin/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Grants, Gallup and 1 more, NM |  | Dec 22 |
 | Great Livin' | [Living Support/Direct Support Professional (DSP) - Albuquerque, NM](https://carejobs.now/jobs/great-livin/living-support-direct-support-professional-dsp-albuquerque-nm?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $15-$18/hr | Nov 13 |
 | OOS Management (LBAPS) | [Children's Care Specialist, DSP Role](https://carejobs.now/jobs/oos-management-lbaps/children-s-care-specialist-dsp-role?utm_source=github&utm_medium=caregiver-jobs-list) | Albuquerque, NM | $20 to $25/hour | Sep 21 |
 

@@ -5,9 +5,9 @@ description: "12 open caregiver and home health aide jobs in St. Louis, Missouri
 
 # Caregiver, Home Health Aide and DSP Jobs in St. Louis, MO (2027)
 
-**12 open caregiver and home health aide jobs in St. Louis, MO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Missouri: [caregivers](https://carejobs.now/occupations/caregiver/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/missouri?utm_source=github&utm_medium=caregiver-jobs-list).
+**12 open caregiver and home health aide jobs in St. Louis, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [caregivers](https://carejobs.now/occupations/caregiver/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/missouri?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/missouri?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Missouri](../states/missouri.md) · [All caregiver and home health aide jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "12 open caregiver and home health aide jobs in St. Louis, Missouri
 |---|---|---|---|
 | All Ways Caring HomeCare | [Caregiver/Home Health Aide/PCA/CNA](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide-pca-cna?utm_source=github&utm_medium=caregiver-jobs-list) | $10-$17/hr | Dec 15 |
 | ComForCare | [Home Health Aide](https://carejobs.now/jobs/comforcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 11 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Mercy | [Primary Care Assistant-MA (Non-Exempt)](https://carejobs.now/jobs/mercy/primary-care-assistant-ma-non-exempt?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | $12-$21.50/hr | Dec 30 |

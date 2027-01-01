@@ -5,9 +5,9 @@ description: "21 open caregiver and home health aide jobs in Huntsville, Alabama
 
 # Caregiver, Home Health Aide and DSP Jobs in Huntsville, AL (2027)
 
-**21 open caregiver and home health aide jobs in Huntsville, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Alabama: [caregivers](https://carejobs.now/occupations/caregiver/alabama?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
+**21 open caregiver and home health aide jobs in Huntsville, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Alabama: [caregivers](https://carejobs.now/occupations/caregiver/alabama?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/alabama?utm_source=github&utm_medium=caregiver-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alabama](../states/alabama.md) · [All caregiver and home health aide jobs](../README.md)
 
@@ -25,8 +25,8 @@ description: "21 open caregiver and home health aide jobs in Huntsville, Alabama
 | Huntsville Hospital Health System | [Patient Care Aide - Acute Medical Care Unit III - PRN - 1st Shift](https://carejobs.now/jobs/hh-health-system/patient-care-aide-acute-medical-care-unit-iii-prn-1st-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 19 |
 | Huntsville Hospital Health System | [Patient Care Aide-Crestwood Medical Center-PRN-1st shift](https://carejobs.now/jobs/hh-health-system/patient-care-aide-crestwood-medical-center-prn-1st-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 19 |
 | Huntsville Hospital Health System | [Patient Care Aide-Crestwood Medical Center-PRN-3rd shift](https://carejobs.now/jobs/hh-health-system/patient-care-aide-crestwood-medical-center-prn-3rd-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Oct 19 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
 | Interim HealthCare - Birmingham, AL | [Caregiver](https://carejobs.now/jobs/interim-healthcare-birmingham-al/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $14-$16/hr | Dec 22 |
 | Preferred Care at Home | [Experienced Caregiver Needed for Assignments!](https://carejobs.now/jobs/preferred-care-at-home/experienced-caregiver-needed-for-assignments?utm_source=github&utm_medium=caregiver-jobs-list) | $13-$15/hr | Dec 14 |
 | Huntsville Hospital Health System | [Hospice Aide Inpatient Weekend - Hospice Family Care - PT - 1st Shift](https://carejobs.now/jobs/hh-health-system/hospice-aide-inpatient-weekend-hospice-family-care-pt-1st-shift?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 10 |

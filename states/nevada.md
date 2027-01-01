@@ -1,60 +1,60 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Nevada (2027)"
-description: "132 open caregiver and home health aide jobs in Nevada, at ComForCare, BAYADA Home Health Care, Clearwater Living and others, with the pay each posting states. Updated every day."
+description: "131 open caregiver and home health aide jobs in Nevada, at ComForCare, BAYADA Home Health Care, Clearwater Living and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Nevada (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (27), [Reno](../cities/reno-nv.md) (12), [Henderson](../cities/henderson-nv.md) (8)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (26), [Reno](../cities/reno-nv.md) (12), [Henderson](../cities/henderson-nv.md) (9)
 
-Jump to: [Caregivers](#caregivers) (121), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (5)
+Jump to: [Caregivers](#caregivers) (120), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (5)
 
 ## Caregivers
 
-**121 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.38 and $19.50, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
+**120 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.38 and $19.00, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | BAYADA Home Health Care | [Caregiver / CNA / PCA /HHA – In-Home Senior Care](https://carejobs.now/jobs/bayada/caregiver-cna-pca-hha-in-home-senior-care?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson and Las Vegas, NV |  | Dec 2 |
-| Oakmont Senior Living | [Caregiver](https://carejobs.now/jobs/oakmont-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 31 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas and Reno, NV |  | Dec 31 |
+| Oakmont Senior Living | [Caregiver](https://carejobs.now/jobs/oakmont-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Jan 1 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas and Reno, NV |  | Jan 1 |
+| Help at Home Senior Care Nevada | [In-Home Caregiver Comfortable Commuting to Surrounding Areas](https://carejobs.now/jobs/help-at-home-senior-care-nevada/in-home-caregiver-comfortable-commuting-to-surrounding-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV | $19-$25/hr | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, North Las Vegas and 2 more, NV |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fallon, Las Vegas and 3 more, NV |  | Dec 31 |
+| Chrysalis | [In Home Caregiver](https://carejobs.now/jobs/chrysalis/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno and Carson City, NV |  | Dec 31 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno and Las Vegas, NV |  | Dec 31 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 31 |
+| SYNERGY HomeCare (Henderson, NV) | [Afternoon/Evening Caregiver](https://carejobs.now/jobs/synergy-homecare-henderson-nv/afternoon-evening-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 31 |
+| SYNERGY HomeCare (Henderson, NV) | [Saturday & Sunday Caregiver](https://carejobs.now/jobs/synergy-homecare-henderson-nv/saturday-sunday-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 31 |
 | BAYADA Home Health Care | [Private Caregiver / Home Health Aide/ CNA / PCA](https://carejobs.now/jobs/bayada/private-caregiver-home-health-aide-cna-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $16.50/hr | Dec 30 |
 | Silverado | [Full Time Caregiver (NOC)](https://carejobs.now/jobs/silverado/full-time-caregiver-noc?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $18-$24/hr | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, North Las Vegas and 2 more, NV |  | Dec 30 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fallon, Las Vegas and 3 more, NV |  | Dec 30 |
-| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno and Las Vegas, NV |  | Dec 30 |
 | Professional Case Management | [Caregiver - PCA](https://carejobs.now/jobs/professional-case-management/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Amargosa, NV | $12-$21.50/hr | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | North Las Vegas and Las Vegas, NV |  | Dec 29 |
 | Clearwater Living | [Caregiver](https://carejobs.now/jobs/clearwater-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV |  | Dec 29 |
 | Clearwater Living | [Overnight Caregiver](https://carejobs.now/jobs/clearwater-living/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV |  | Dec 29 |
 | Comfort Keepers | [In Home Caregiver](https://carejobs.now/jobs/comfort-keepers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV |  | Dec 29 |
 | Assisting Hands Home Care | [Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 29 |
-| Interim HealthCare Northern CA, NV, OR | [Client Service Representative / Caregiver](https://carejobs.now/jobs/interim-healthcare-northern-ca-nv-or/client-service-representative-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Carson City, NV | $20-$21/hr | Dec 29 |
-| ComForCare | [In Home Caregiver](https://carejobs.now/jobs/comforcare/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 29 |
 | Danville Services | [Caregiver / Direct Care for Intermittent Services](https://carejobs.now/jobs/danville-services/caregiver-direct-care-for-intermittent-services?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV | $16.38/hour | Dec 29 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 29 |
 | ComForCare | [Overnight Caregiver](https://carejobs.now/jobs/comforcare/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 28 |
 | Eden Health | [In Home Caregiver](https://carejobs.now/jobs/eden-health/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Carson City, NV |  | Dec 24 |
 | BAYADA Home Health Care | [CNA/Personal Care Attendant (PCA) / Caregiver](https://carejobs.now/jobs/bayada/cna-personal-care-attendant-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 24 |
-| Chrysalis | [In Home Caregiver](https://carejobs.now/jobs/chrysalis/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Carson City and Reno, NV |  | Dec 24 |
+| ComForCare | [Caregiver/Personal Care Assistant](https://carejobs.now/jobs/comforcare/caregiver-personal-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $12-$25/hr | Dec 24 |
 | Bringing About Independence | [In-Home Caregiver](https://carejobs.now/jobs/bringing-about-independence/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $13-$13.5/hr | Dec 23 |
 | Renown Health | [Acute Float Pool-Care Aide](https://carejobs.now/jobs/renown-health/acute-float-pool-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV | $19.32-$23.61/hr | Dec 23 |
 | BrightStar Care Franchise Network | [Caregiver](https://carejobs.now/jobs/brightstar-care-franchise-network/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 21 |
 | Atria Senior Living | [Caregiver](https://carejobs.now/jobs/atria-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $15-$30/hr | Dec 17 |
 | Clearwater Living | [Memory Support Caregiver](https://carejobs.now/jobs/clearwater-living/memory-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV |  | Dec 16 |
 | High Desert Home Care | [Overnight Caregiver - Minden-Gardnerville - Gardnerville, NV](https://carejobs.now/jobs/high-desert-home-care/overnight-caregiver-minden-gardnerville-gardnerville-nv?utm_source=github&utm_medium=caregiver-jobs-list) | Gardnerville, NV | $17-$21/hr | Dec 11 |
-| SYNERGY HomeCare (Henderson, NV) | [Overnight Caregiver](https://carejobs.now/jobs/synergy-homecare-henderson-nv/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 8 |
 | One You Love Homecare | [Caregiver](https://carejobs.now/jobs/one-you-love-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Nov 26 |
-| Help at Home Senior Care Nevada | [Reno Caregivers A Meaningful Career](https://carejobs.now/jobs/help-at-home-senior-care-nevada/reno-caregivers-a-meaningful-career?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV | $19-$22.5/hr | Nov 20 |
-| Help at Home Senior Care Nevada | [Personal Senior Care Aide / Choose The Shifts That Fit Your Life](https://carejobs.now/jobs/help-at-home-senior-care-nevada/personal-senior-care-aide-choose-the-shifts-that-fit-your-life?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV | $19-$22.5/hr | Nov 19 |
+| Help at Home Senior Care Nevada | [Reno Caregivers A Meaningful Career](https://carejobs.now/jobs/help-at-home-senior-care-nevada/reno-caregivers-a-meaningful-career?utm_source=github&utm_medium=caregiver-jobs-list) | Reno, NV | $19-$25/hr | Nov 20 |
 | A Gentle Touch Home Care | [PCA/ A Gentle Touch Home Care / Caregivers / Pahrump, NV](https://carejobs.now/jobs/a-gentle-touch-home-care/pca-a-gentle-touch-home-care-caregivers-pahrump-nv?utm_source=github&utm_medium=caregiver-jobs-list) | Pahrump, NV | $16-$19/hr | Nov 18 |
 | A Gentle Touch Home Care | [Caregiver](https://carejobs.now/jobs/a-gentle-touch-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, Pahrump and 2 more, NV | $15-$18/hr | Nov 13 |
 | Senior Helpers | [Saturday Sunday Caregiver](https://carejobs.now/jobs/senior-helpers/saturday-sunday-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Nov 12 |
@@ -64,7 +64,7 @@ Jump to: [Caregivers](#caregivers) (121), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**6 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
+**6 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,13 +77,13 @@ Jump to: [Caregivers](#caregivers) (121), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**5 open in Nevada. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/direct-support-professional/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
+**5 open in Nevada. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/direct-support-professional/nevada?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 31 |
+| Brightli | [Direct Support Professional (Caregiver) - Nevada](https://carejobs.now/jobs/brightli/direct-support-professional-caregiver-nevada?utm_source=github&utm_medium=caregiver-jobs-list) | Elm St, NV |  | Dec 31 |
 | Sevita | [Life Skills Trainer](https://carejobs.now/jobs/sevita/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV |  | Dec 29 |
 | Refuge for Women | [Direct Care Associate](https://carejobs.now/jobs/refuge-for-women/direct-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Henderson, NV |  | Dec 29 |
 | Bringing About Independence | [Direct Support Professional](https://carejobs.now/jobs/bringing-about-independence/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $13-$13.5/hr | Dec 23 |
-| Chrysalis | [Residential Direct Care Staff](https://carejobs.now/jobs/chrysalis/residential-direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Las Vegas, NV | $14.00/ hour | Dec 18 |
 

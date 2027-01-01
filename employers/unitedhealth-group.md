@@ -5,15 +5,15 @@ description: "Open caregiver and home health aide jobs at UnitedHealth Group, wi
 
 # UnitedHealth Group: caregiver and home health aide jobs (2027)
 
-**19 open caregiver and home health aide jobs at UnitedHealth Group on this list. Updated Dec 31, 2026.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**19 open caregiver and home health aide jobs at UnitedHealth Group on this list. Updated Jan 1, 2027.** [UnitedHealth Group on CareJobs.Now](https://carejobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Trussville, AL | $13-$28.20/hr | Dec 13 |
+| [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Trussville, AL | $13-$28.20/hr | Dec 31 |
 | [Home Health Aide - Buffalo, NY](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-buffalo-ny?utm_source=github&utm_medium=caregiver-jobs-list) | Buffalo, NY | $18.65 to $24.23 per hour | Dec 10 |
 | [Home Health Aide HHA](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Kennesaw and Lawrenceville, GA | $14-$23.50/hr | Dec 8 |
 | [Home Health Aide PRN](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Covington and College Park, GA | $13-$20/hr | Dec 3 |

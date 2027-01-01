@@ -1,32 +1,32 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Arkansas (2027)"
-description: "133 open caregiver and home health aide jobs in Arkansas, at AFNB Home Care, A Place at Home Hot Springs, AEDD and others, with the pay each posting states. Updated every day."
+description: "132 open caregiver and home health aide jobs in Arkansas, at AFNB Home Care, A Place at Home Hot Springs, AEDD and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Arkansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Little Rock](../cities/little-rock-ar.md) (9), [Springdale](../cities/springdale-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (9)
 
-Jump to: [Caregivers](#caregivers) (102), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (25)
+Jump to: [Caregivers](#caregivers) (101), [Home health aides](#home-health-aides) (6), [Direct support professionals](#direct-support-professionals) (25)
 
 ## Caregivers
 
-**102 open in Arkansas. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $13.31 and $15.00, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
+**101 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $13.31 and $15.00, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Smith, Russellville and 1 more, AR |  | Dec 31 |
-| AFNB Home Care | [Caregiver](https://carejobs.now/jobs/afnb-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Poughkeepsie, Maynard and 4 more, AR | $10.50-$14.50/hr | Dec 30 |
-| AFNB Home Care | [Caregiver - PRN Shifts](https://carejobs.now/jobs/afnb-home-care/caregiver-prn-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Searcy, AR | $11/hr | Dec 30 |
-| Phoenix Senior Living | [Resident Care Associate](https://carejobs.now/jobs/phoenix-senior-living/resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Springdale, AR |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock and Benton, AR |  | Dec 30 |
-| AFNB Home Care | [In Home Caregiver](https://carejobs.now/jobs/afnb-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Pocahontas, Walnut Ridge and 4 more, AR | $10.50-$16/hr | Dec 29 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Smith, Russellville and 1 more, AR |  | Jan 1 |
+| Ciel Senior Living | [Resident Care Assistant](https://carejobs.now/jobs/ciel-senior-living/resident-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, AR |  | Dec 31 |
+| AFNB Home Care | [Caregiver](https://carejobs.now/jobs/afnb-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Poughkeepsie, Maynard and 4 more, AR | $10.50-$14.50/hr | Dec 31 |
+| AFNB Home Care | [Caregiver/PCA](https://carejobs.now/jobs/afnb-home-care/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Imboden, Lonoke and 2 more, AR | $10.50-$13/hr | Dec 31 |
+| AFNB Home Care | [In Home Caregiver](https://carejobs.now/jobs/afnb-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Pocahontas, Walnut Ridge and 4 more, AR | $10.50-$16/hr | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock and Benton, AR |  | Dec 31 |
 | Home Helpers Home Care | [Caregiver](https://carejobs.now/jobs/home-helpers-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Springdale, AR |  | Dec 29 |
 | Brookdale Senior Living | [Caregiver / Med. Tech](https://carejobs.now/jobs/brookdale-senior-living/caregiver-med-tech?utm_source=github&utm_medium=caregiver-jobs-list) | Conway, AR |  | Dec 23 |
 | Circle of Life | [Caregiver - Bentonville, AR](https://carejobs.now/jobs/circle-of-life/caregiver-bentonville-ar?utm_source=github&utm_medium=caregiver-jobs-list) | Bentonville, AR |  | Dec 23 |
@@ -64,7 +64,7 @@ Jump to: [Caregivers](#caregivers) (102), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**6 open in Arkansas. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
+**6 open in Arkansas. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ Jump to: [Caregivers](#caregivers) (102), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**25 open in Arkansas. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
+**25 open in Arkansas. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/arkansas?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -86,6 +86,6 @@ Jump to: [Caregivers](#caregivers) (102), [Home health aides](#home-health-aides
 | AEDD | [Residential Direct Support Professional - Male Group Home Mon-Fri 11:00 p.m-8:00a.m](https://carejobs.now/jobs/aedd/residential-direct-support-professional-male-group-home-mon-fri-11-00-p-m-8-00a-m?utm_source=github&utm_medium=caregiver-jobs-list) | North Little Rock, AR | $16/hr | Dec 11 |
 | AEDD | [Residential Direct Support Professional - Male Group Home Mon - Fri 3:00 p.m- 11:00p.m](https://carejobs.now/jobs/aedd/residential-direct-support-professional-male-group-home-mon-fri-3-00-p-m-11-00p-m?utm_source=github&utm_medium=caregiver-jobs-list) | Cabot, AR | $16/hr | Dec 11 |
 | Easterseals Arkansas | [Direct Support Professional - Butler PT](https://carejobs.now/jobs/easterseals-arkansas/direct-support-professional-butler-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock, AR |  | Oct 20 |
-| Easterseals Arkansas | [Direct Support Professional - Roommate Housing (Pool)](https://carejobs.now/jobs/easterseals-arkansas/direct-support-professional-roommate-housing-pool?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock, AR |  | Oct 9 |
+| Easterseals Arkansas | [Direct Support Professional - Roommate Housing (Pool)](https://carejobs.now/jobs/easterseals-arkansas/direct-support-professional-roommate-housing-pool?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock, AR |  | Oct 20 |
 | Easterseals Arkansas | [Direct Support Professional - Roommate Housing](https://carejobs.now/jobs/easterseals-arkansas/direct-support-professional-roommate-housing?utm_source=github&utm_medium=caregiver-jobs-list) | Little Rock, AR |  | Sep 3 |
 

@@ -7,7 +7,7 @@ description: "63 open caregiver and home health aide jobs in Montana, at Addus H
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,13 +17,14 @@ Jump to: [Caregivers](#caregivers) (39), [Home health aides](#home-health-aides)
 
 ## Caregivers
 
-**39 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.50 and $20.00, with $19.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/montana?utm_source=github&utm_medium=caregiver-jobs-list).
+**39 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.50 and $20.00, with $19.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/montana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT |  | Dec 31 |
+| Intermountain Health | [Nutrition Care Associate PRN](https://carejobs.now/jobs/intermountain-health/nutrition-care-associate-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT | $17.68-$24.38/hr | Dec 31 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Hamilton, Bozeman and 8 more, MT |  | Dec 30 |
 | Village Caregiving | [In-Home Caregiver](https://carejobs.now/jobs/village-caregiving/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Boulder, Townsend and 6 more, MT |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT |  | Dec 30 |
 | Live Well Home Care | [Personal Care Attendant](https://carejobs.now/jobs/live-well-home-care/personal-care-attendant?utm_source=github&utm_medium=caregiver-jobs-list) | Butte, Dillon and 4 more, MT | $17-$28/hr | Dec 30 |
 | Brookdale Senior Living | [Part Time Caregiver](https://carejobs.now/jobs/brookdale-senior-living/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bozeman, MT |  | Dec 29 |
 | Intermountain Health | [Nutrition Care Associate](https://carejobs.now/jobs/intermountain-health/nutrition-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Miles City, MT | $17.68-$24.38/hr | Dec 28 |
@@ -52,7 +53,6 @@ Jump to: [Caregivers](#caregivers) (39), [Home health aides](#home-health-aides)
 | North West Home Care | [Personal Care Assistant (PCA)](https://carejobs.now/jobs/north-west-home-care/personal-care-assistant-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Missoula and Helena, MT | $18-$21.50/hr | Nov 4 |
 | Live Well Home Care | [Caregiver](https://carejobs.now/jobs/live-well-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Missoula, MT | $16-$24/hr | Oct 29 |
 | Touchmark | [Caregiver](https://carejobs.now/jobs/touchmark/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Helena, MT | $17.50-$24.32/hr | Oct 22 |
-| Intermountain Health | [Nutrition Care Associate PRN](https://carejobs.now/jobs/intermountain-health/nutrition-care-associate-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT | $17.68-$24.38/hr | Oct 21 |
 | Benefis Health System | [Resident Care Attendant - Benefis Senior Services](https://carejobs.now/jobs/benefis-health-system/resident-care-attendant-benefis-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) | Great Falls, MT | $17.50/hourly | Aug 3 |
 | EPAGA Home Care | [In Home Caregiver-Columbia Falls](https://carejobs.now/jobs/epaga-home-care/in-home-caregiver-columbia-falls?utm_source=github&utm_medium=caregiver-jobs-list) | Columbia Falls, MT | $18-$21/hr | Jul 28 |
 | EPAGA Home Care | [In Home Caregiver](https://carejobs.now/jobs/epaga-home-care/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Flathead Valley, MT | $17-$21/hr | Jul 16 |
@@ -60,7 +60,7 @@ Jump to: [Caregivers](#caregivers) (39), [Home health aides](#home-health-aides)
 
 ## Home health aides
 
-**5 open in Montana. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/montana?utm_source=github&utm_medium=caregiver-jobs-list).
+**5 open in Montana. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/home-health-aide/montana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -72,11 +72,11 @@ Jump to: [Caregivers](#caregivers) (39), [Home health aides](#home-health-aides)
 
 ## Direct support professionals
 
-**19 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.75 and $23.25, with $20.50 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/montana?utm_source=github&utm_medium=caregiver-jobs-list).
+**19 open in Montana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.75 and $23.25, with $20.50 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/montana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT |  | Dec 30 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Billings, MT |  | Dec 31 |
 | Infinity Healthcare Services | [Direct Support Professional (DSP)](https://carejobs.now/jobs/infinity-healthcare-services/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Great Falls, MT | $17-$19/hr | Dec 20 |
 | Benchmark Human Services-MT | [Direct Support Professional, DSP](https://carejobs.now/jobs/benchmark-human-services-mt/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Helena, MT | $21-$23/hr | Dec 8 |
 | Aware | [Direct Care Professional - Residential Services (Butte, MT)](https://carejobs.now/jobs/aware/direct-care-professional-residential-services-butte-mt?utm_source=github&utm_medium=caregiver-jobs-list) | Butte, MT | $19.00/hour - $28.00/hour | Dec 8 |

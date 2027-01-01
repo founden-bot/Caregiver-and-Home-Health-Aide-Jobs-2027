@@ -5,14 +5,16 @@ description: "Open caregiver and home health aide jobs at Village Caregiving, wi
 
 # Village Caregiving: caregiver and home health aide jobs (2027)
 
-**15 open caregiver and home health aide jobs at Village Caregiving on this list. Updated Dec 31, 2026.** [Village Caregiving on CareJobs.Now](https://carejobs.now/employers/village-caregiving?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**17 open caregiver and home health aide jobs at Village Caregiving on this list. Updated Jan 1, 2027.** [Village Caregiving on CareJobs.Now](https://carejobs.now/employers/village-caregiving?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [In Home Caregiver - WEEKENDS/WEEKDAYS](https://carejobs.now/jobs/village-caregiving/in-home-caregiver-weekends-weekdays?utm_source=github&utm_medium=caregiver-jobs-list) | Fulton, IL | $15.5-$17.5/hr | Dec 31 |
+| [In Home Caregiver- Dubuque](https://carejobs.now/jobs/village-caregiving/in-home-caregiver-dubuque?utm_source=github&utm_medium=caregiver-jobs-list) | Dubuque, IA | $15.5-$17.5/hr | Dec 31 |
 | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bushnell, IL |  | Dec 30 |
 | [Caregiver Weekends](https://carejobs.now/jobs/village-caregiving/caregiver-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Bloomington, IN | $16-$18/hr | Dec 30 |
 | [Home Health Aide (HHA)](https://carejobs.now/jobs/village-caregiving/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Albert Lea, MN |  | Dec 30 |

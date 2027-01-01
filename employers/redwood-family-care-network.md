@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at Redwood Family Care Ne
 
 # Redwood Family Care Network: caregiver and home health aide jobs (2027)
 
-**16 open caregiver and home health aide jobs at Redwood Family Care Network on this list. Updated Dec 31, 2026.** [Redwood Family Care Network on CareJobs.Now](https://carejobs.now/employers/redwood-family-care-network?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**16 open caregiver and home health aide jobs at Redwood Family Care Network on this list. Updated Jan 1, 2027.** [Redwood Family Care Network on CareJobs.Now](https://carejobs.now/employers/redwood-family-care-network?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 

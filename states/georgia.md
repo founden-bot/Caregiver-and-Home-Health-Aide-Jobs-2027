@@ -1,41 +1,45 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Georgia (2027)"
-description: "755 open caregiver and home health aide jobs in Georgia, at Gaddiel Home Care Services, Sanzie HealthCare Services, Because We Care and others, with the pay each posting states. Updated every day."
+description: "902 open caregiver and home health aide jobs in Georgia, at Help at Home, Gaddiel Home Care Services, Because We Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Georgia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Macon](../cities/macon-ga.md) (9), [Atlanta](../cities/atlanta-ga.md) (7), [Fayetteville](../cities/fayetteville-ga.md) (6), [Augusta](../cities/augusta-ga.md) (5), [Griffin](../cities/griffin-ga.md) (5), [Norcross](../cities/norcross-ga.md) (5), [Valdosta](../cities/valdosta-ga.md) (5)
+By city: [Macon](../cities/macon-ga.md) (8), [Atlanta](../cities/atlanta-ga.md) (7), [Augusta](../cities/augusta-ga.md) (6), [Norcross](../cities/norcross-ga.md) (6), [Athens](../cities/athens-ga.md) (5), [Columbus](../cities/columbus-ga.md) (5), [Fayetteville](../cities/fayetteville-ga.md) (5), [Griffin](../cities/griffin-ga.md) (5), [Rome](../cities/rome-ga.md) (5), [Valdosta](../cities/valdosta-ga.md) (5)
 
-Jump to: [Caregivers](#caregivers) (649), [Home health aides](#home-health-aides) (55), [Direct support professionals](#direct-support-professionals) (51)
+Jump to: [Caregivers](#caregivers) (713), [Home health aides](#home-health-aides) (101), [Direct support professionals](#direct-support-professionals) (88)
 
 ## Caregivers
 
-**649 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $13.50 and $16.00, with $15.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
+**713 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $13.50 and $16.00, with $15.00 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Comfort Keepers | [Companion Caregiver](https://carejobs.now/jobs/comfort-keepers/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Valdosta, GA |  | Dec 8 |
 | Because We Care | [Certified Caregiver Position](https://carejobs.now/jobs/because-we-care/certified-caregiver-position?utm_source=github&utm_medium=caregiver-jobs-list) | Grayson, Decatur and 10 more, GA | $10-$14.50/hr | Oct 29 |
 | Because We Care | [Companion / Caregiver](https://carejobs.now/jobs/because-we-care/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Monticello, GA | $11-$13/hr | Oct 29 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rome, Roswell and 3 more, GA |  | Dec 31 |
+| Help at Home | [Personal Caregiver - Brunswick, GA](https://carejobs.now/jobs/help-at-home/personal-caregiver-brunswick-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Brunswick, GA |  | Jan 1 |
+| Help at Home | [Personal Caregiver - Darien, GA](https://carejobs.now/jobs/help-at-home/personal-caregiver-darien-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Darien, GA |  | Jan 1 |
+| Help at Home | [Personal Caregiver - driving required - Athens, GA](https://carejobs.now/jobs/help-at-home/personal-caregiver-driving-required-athens-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Athens, GA |  | Jan 1 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rome, Roswell and 3 more, GA |  | Jan 1 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Blairsville, Fort Oglethorpe and 10 more, GA |  | Dec 31 |
+| TerraBella Senior Living | [Care Giver - Marietta, GA](https://carejobs.now/jobs/terrabella-senior-living/care-giver-marietta-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Marietta, GA |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Augusta, Barnesville and 4 more, GA |  | Dec 31 |
+| Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Rome, GA |  | Dec 31 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jonesboro, GA |  | Dec 31 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Lilburn and Dunwoody, GA |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sandy Springs, GA |  | Dec 31 |
 | Interim HealthCare - Knaus Organization | [Caregiver](https://carejobs.now/jobs/interim-healthcare-knaus-organization/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Calhoun, Rome and 8 more, GA | $13-$17/hr | Dec 30 |
 | Interim HealthCare of Northwest Georgia | [Caregiver](https://carejobs.now/jobs/interim-healthcare-of-northwest-georgia/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Calhoun, Rome and 7 more, GA | $13-$17/hr | Dec 30 |
-| Phoenix Senior Living | [Resident Care Associate](https://carejobs.now/jobs/phoenix-senior-living/resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, Warner Robins and 5 more, GA |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Blairsville, Fort Oglethorpe and 10 more, GA |  | Dec 30 |
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Augusta, Barnesville and 4 more, GA |  | Dec 30 |
 | Charter Senior Living | [Caregiver (Resident Care Associate)](https://carejobs.now/jobs/charter-senior-living/caregiver-resident-care-associate?utm_source=github&utm_medium=caregiver-jobs-list) | Marietta, GA |  | Dec 30 |
-| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Jonesboro, GA |  | Dec 30 |
 | Gaddiel Home Care Services | [PRN Caregiver (Monday To Friday)](https://carejobs.now/jobs/gaddiel-home-care-services/prn-caregiver-monday-to-friday?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 30 |
 | Gaddiel Home Care Services | [PRN Caregiver (Weekend Only)](https://carejobs.now/jobs/gaddiel-home-care-services/prn-caregiver-weekend-only?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 30 |
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Lilburn and Dunwoody, GA |  | Dec 30 |
-| Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Sandy Springs, GA |  | Dec 30 |
 | SYNERGY HomeCare (Bowdon, GA) | [Caregiver/PCA - Buchanan](https://carejobs.now/jobs/synergy-homecare-bowdon-ga/caregiver-pca-buchanan?utm_source=github&utm_medium=caregiver-jobs-list) | Buchanan, GA | $13/hr | Dec 30 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cumming, Suwanee and 2 more, GA |  | Dec 29 |
 | Interim HealthCare - Knaus Organization | [Caregiver/PCA](https://carejobs.now/jobs/interim-healthcare-knaus-organization/caregiver-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Griffin, McDonough and 5 more, GA | $16-$17/hr | Dec 29 |
@@ -57,21 +61,17 @@ Jump to: [Caregivers](#caregivers) (649), [Home health aides](#home-health-aides
 | Gaddiel Home Care Services | [Help Client Attend Appointments – Caregiver/Driver 9:00 AM–2:00 PM - Transportation Role](https://carejobs.now/jobs/gaddiel-home-care-services/help-client-attend-appointments-caregiver-driver-9-00-am-2-00-pm-transportation-role?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA |  | Dec 27 |
 | CareBuilders at Home - Duluth GA | [Caregiver or CNA](https://carejobs.now/jobs/carebuilders-at-home-duluth-ga/caregiver-or-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Johns Creek, GA | $14 - $17/hour | Dec 26 |
 | Assisting Hands Home Care | [Weekend Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/weekend-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cumming, GA | $14.50-$20/hr | Dec 24 |
+| Caring Hearts of Georgia Health | [Part-Time PCA Caregiver](https://carejobs.now/jobs/caring-hearts-of-georgia-health/part-time-pca-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bowdon, GA |  | Dec 24 |
 | Caring Hearts of Georgia Health | [PCA Caregiver – Union City, GA (Wednesday–Friday)](https://carejobs.now/jobs/caring-hearts-of-georgia-health/pca-caregiver-union-city-ga-wednesday-friday?utm_source=github&utm_medium=caregiver-jobs-list) | Union City, GA |  | Dec 24 |
 | Always Best Care Senior Services | [CNA / Caregiver – 12-Hour Day & Overnight Shifts (Canton, GA)](https://carejobs.now/jobs/always-best-care-senior-services/cna-caregiver-12-hour-day-overnight-shifts-canton-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, GA | $16-$17/hr | Dec 23 |
-| Caring Hearts of Georgia Health | [PCA Caregiver – Peachtree City, GA (Immediate Openings – 2 Needed)](https://carejobs.now/jobs/caring-hearts-of-georgia-health/pca-caregiver-peachtree-city-ga-immediate-openings-2-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Peachtree City, GA |  | Dec 23 |
-| LCS (Life Care Services) | [Companion Private Duty](https://carejobs.now/jobs/lcs-life-care-services/companion-private-duty?utm_source=github&utm_medium=caregiver-jobs-list) | Evans, GA | up to $14/hr | Dec 23 |
-| Cedarhurst | [Resident Assistant](https://carejobs.now/jobs/cedarhurst/resident-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Alpharetta, GA |  | Dec 21 |
-| Senior Helpers | [Caregiver/CNA](https://carejobs.now/jobs/senior-helpers/caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Stone Mountain, Lilburn and 1 more, GA |  | Dec 18 |
-| TerraBella Senior Living | [Third Shift Care Giver 11 p.m. - 7 a.m. - Sugar Hill, GA](https://carejobs.now/jobs/terrabella-senior-living/third-shift-care-giver-11-p-m-7-a-m-sugar-hill-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Sugar Hill, GA |  | Dec 18 |
 
 ## Home health aides
 
-**55 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $13.00 and $16.50, with $14.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
+**101 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $13.00 and $16.50, with $14.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Conyers, GA | $13-$28.20/hr | Dec 13 |
+| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Conyers, GA | $13-$28.20/hr | Dec 31 |
 | Giving Home Health Care | [Home Health Aide (HHA) or Certified Nursing Assistant (CNA)](https://carejobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-certified-nursing-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta and Augusta, GA | $14-$20/hr | Dec 29 |
 | UnitedHealth Group | [Home Health Aide HHA](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Kennesaw and Lawrenceville, GA | $14-$23.50/hr | Dec 8 |
 | UnitedHealth Group | [Home Health Aide PRN](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Covington and College Park, GA | $13-$20/hr | Dec 3 |
@@ -80,20 +80,21 @@ Jump to: [Caregivers](#caregivers) (649), [Home health aides](#home-health-aides
 | Humana | [Home Health Aide-Per Diem](https://carejobs.now/jobs/humana/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA | $33,700-$52,600/yr | Oct 21 |
 | Destiny's Child | [Home Health Aide](https://carejobs.now/jobs/destinys-child/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA | $12.5-$13/hr | Aug 24, 2023 |
 | Right at Home Peachtree City | [Home Health Aide](https://carejobs.now/jobs/right-at-home-peachtree-city/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, Newnan and 2 more, GA | $14-$15/hr | Nov 14 |
-| Maxim Healthcare Services | [CNA - Home Health Aide](https://carejobs.now/jobs/maxim-healthcare-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Savannah, GA | $13-$16 / per hour | Dec 1 |
-| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Macon, GA |  | Dec 31 |
+| Help at Home | [Home Care Aide - Alpharetta, GA](https://carejobs.now/jobs/help-at-home/home-care-aide-alpharetta-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Alpharetta, GA |  | Jan 1 |
+| Help at Home | [Home Care Aide - Atlanta, GA](https://carejobs.now/jobs/help-at-home/home-care-aide-atlanta-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA |  | Jan 1 |
+| Help at Home | [Home Care Aide - Brookhaven, GA](https://carejobs.now/jobs/help-at-home/home-care-aide-brookhaven-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Brookhaven, GA |  | Jan 1 |
 | Compassus | [Hospice Aide PRN](https://carejobs.now/jobs/compassus/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville and Macon, GA |  | Dec 31 |
-| Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Roswell, GA |  | Dec 30 |
+| Modani Care | [Experienced HHA Job Opportunity!](https://carejobs.now/jobs/modani-care/experienced-hha-job-opportunity?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus and McRae-Helena, GA |  | Dec 31 |
 | Complete Home Care Holdings | [Home Health Aides Wanted (HHA)](https://carejobs.now/jobs/complete-home-care-holdings/home-health-aides-wanted-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Rome, GA |  | Dec 29 |
-| Modani Care | [Experienced HHA Job Opportunity](https://carejobs.now/jobs/modani-care/experienced-hha-job-opportunity?utm_source=github&utm_medium=caregiver-jobs-list) | McRae-Helena, GA |  | Dec 29 |
 | Gaddiel Home Care Services | [Bilingual Home Care Assistant](https://carejobs.now/jobs/gaddiel-home-care-services/bilingual-home-care-assistant?utm_source=github&utm_medium=caregiver-jobs-list) | Sandy Springs, GA |  | Dec 23 |
 | Maxim Healthcare Services | [HHA - Homecare](https://carejobs.now/jobs/maxim-healthcare-services/hha-homecare?utm_source=github&utm_medium=caregiver-jobs-list) | Augusta, GA | $12/ per hour | Dec 23 |
 | Wellstar Health System | [Home Health Aide / CNA Fulltime days ( In the Field)](https://carejobs.now/jobs/wellstar-health-system/home-health-aide-cna-fulltime-days-in-the-field?utm_source=github&utm_medium=caregiver-jobs-list) | Marietta, GA |  | Dec 19 |
 | Gaddiel Home Care Services | [Home Health Aide](https://carejobs.now/jobs/gaddiel-home-care-services/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross, GA |  | Dec 14 |
 | Right at Home Peachtree City | [Home Health Aide - Flexible Schedule - Same Day Pay - Benefit Package](https://carejobs.now/jobs/right-at-home-peachtree-city/home-health-aide-flexible-schedule-same-day-pay-benefit-package?utm_source=github&utm_medium=caregiver-jobs-list) | Peachtree City, Newnan and 4 more, GA | $14-$15/hr | Nov 26 |
 | Modani Care | [Home Health Aide – Join Our Growing Care Team](https://carejobs.now/jobs/modani-care/home-health-aide-join-our-growing-care-team?utm_source=github&utm_medium=caregiver-jobs-list) | White Plains, GA |  | Nov 24 |
+| Compassus | [Hospice Aide](https://carejobs.now/jobs/compassus/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Macon, GA |  | Nov 21 |
 | Right at Home Chattanooga | [Home Health Aide](https://carejobs.now/jobs/right-at-home-chattanooga/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Ringgold, GA | $15/hr | Nov 13 |
-| SYNERGY HomeCare (Lithonia, GA) | [HHA](https://carejobs.now/jobs/synergy-homecare-lithonia-ga/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Buford, GA | $16-$17/hr | Nov 11 |
+| SYNERGY HomeCare (Lithonia, GA) | [HHA](https://carejobs.now/jobs/synergy-homecare-lithonia-ga/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Norcross and Johns Creek, GA |  | Nov 11 |
 | Addus HomeCare | [Home Care Aide](https://carejobs.now/jobs/addus-homecare/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Augusta, GA |  | Nov 5 |
 | Modani Care | [Now Hiring HHA: Create Your Own Schedule, Full or Part-Time](https://carejobs.now/jobs/modani-care/now-hiring-hha-create-your-own-schedule-full-or-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Greensboro, GA |  | Oct 31 |
 | Because We Care | [Compassionate Home Health Aide](https://carejobs.now/jobs/because-we-care/compassionate-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Rutledge, GA | $13-$15/hr | Oct 29 |
@@ -111,16 +112,18 @@ Jump to: [Caregivers](#caregivers) (649), [Home health aides](#home-health-aides
 | Sanzie HealthCare Services | [CNA/Home Health Aide](https://carejobs.now/jobs/sanzie-healthcare-services/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Clarkesville, GA | $12-$14/hr | Jun 13, 2024 |
 | Right at Home Woodstock, GA | [Home Health Aides](https://carejobs.now/jobs/right-at-home-woodstock-ga/home-health-aides?utm_source=github&utm_medium=caregiver-jobs-list) | Woodstock, GA | $14-$16/hr | May 21, 2024 |
 | Comfort Keepers | [CNA/HHA/PCA/LPN Caregiver](https://carejobs.now/jobs/comfort-keepers/cna-hha-pca-lpn-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, GA |  | Apr 15, 2024 |
-| Comfort Keepers | [HHA Make a Difference With Comfort Keepers Lithonia](https://carejobs.now/jobs/comfort-keepers/hha-make-a-difference-with-comfort-keepers-lithonia?utm_source=github&utm_medium=caregiver-jobs-list) | Lithonia, GA |  | Aug 22, 2021 |
 
 ## Direct support professionals
 
-**51 open in Georgia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $15.00 and $17.50, with $15.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
+**88 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.00 and $17.50, with $15.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/georgia?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Stonecrest, Stone Mountain and 9 more, GA |  | Dec 30 |
-| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) | Lithia Springs, Stonecrest and 1 more, GA |  | Dec 22 |
+| Help at Home | [Direct Support Professional - Athens, GA](https://carejobs.now/jobs/help-at-home/direct-support-professional-athens-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Athens, GA |  | Jan 1 |
+| Help at Home | [Direct Support Professional - Auburn, GA](https://carejobs.now/jobs/help-at-home/direct-support-professional-auburn-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, GA |  | Jan 1 |
+| Help at Home | [Direct Support Professional - Augusta, GA](https://carejobs.now/jobs/help-at-home/direct-support-professional-augusta-ga?utm_source=github&utm_medium=caregiver-jobs-list) | Augusta, GA |  | Jan 1 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Stonecrest, Stone Mountain and 9 more, GA |  | Dec 31 |
+| Sevita | [Direct Support Professional \_1001](https://carejobs.now/jobs/sevita/direct-support-professional-1001?utm_source=github&utm_medium=caregiver-jobs-list) | Lithia Springs, Stonecrest and 1 more, GA |  | Dec 31 |
 | Legacy Behavioral Health Services | [Direct Support Professional](https://carejobs.now/jobs/legacy-behavioral-health-services/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Valdosta, GA |  | Dec 21 |
 | Devereux Advanced Behavioral Health | [Direct Support Professional](https://carejobs.now/jobs/devereux-advanced-behavioral-health/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Kennesaw, Hampton and 1 more, GA |  | Dec 17 |
 | PruittHealth | [Direct Care Staff](https://carejobs.now/jobs/pruitthealth/direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Valdosta, GA |  | Dec 16 |
@@ -156,7 +159,4 @@ Jump to: [Caregivers](#caregivers) (649), [Home health aides](#home-health-aides
 | River Edge Behavioral Health | [D185 - IDD-CSDC - Direct Support Professionals](https://carejobs.now/jobs/river-edge-behavioral-health/d185-idd-csdc-direct-support-professionals?utm_source=github&utm_medium=caregiver-jobs-list) | Macon, GA |  | Apr 24, 2025 |
 | Sanzie HealthCare Services | [Direct Support Professional](https://carejobs.now/jobs/sanzie-healthcare-services/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Jonesboro, Morrow and 2 more, GA | $14-$16/hr | Oct 3, 2024 |
 | Sanzie HealthCare Services | [Direct Support Professional Needed Immediately for The Fayette Area](https://carejobs.now/jobs/sanzie-healthcare-services/direct-support-professional-needed-immediately-for-the-fayette-area?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, GA | $14/hr | Mar 11, 2024 |
-| Sanzie HealthCare Services | [Direct Support Professional Needed Immediately for The Riverdale Area](https://carejobs.now/jobs/sanzie-healthcare-services/direct-support-professional-needed-immediately-for-the-riverdale-area?utm_source=github&utm_medium=caregiver-jobs-list) | Riverdale and Fayetteville, GA | $14/hr | Mar 8, 2024 |
-| Care Runners Home Care Services | [DSP-11:00am to 5:00pm](https://carejobs.now/jobs/care-runners-home-care-services/dsp-11-00am-to-5-00pm?utm_source=github&utm_medium=caregiver-jobs-list) | Macon, GA | $15-$16/hr | Jul 7, 2023 |
-| Destiny's Child | [Direct Support Professional](https://carejobs.now/jobs/destinys-child/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Atlanta, GA | $12.5-$13/hr | Dec 1, 2022 |
 

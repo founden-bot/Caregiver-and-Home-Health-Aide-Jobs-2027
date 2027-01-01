@@ -1,27 +1,27 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Massachusetts (2027)"
-description: "1,098 open caregiver and home health aide jobs in Massachusetts, at Associated Home Care, Guardian Angel Senior Services, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "1,101 open caregiver and home health aide jobs in Massachusetts, at Guardian Angel Senior Services, Associated Home Care, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Framingham](../cities/framingham-ma.md) (7), [Boston](../cities/boston-ma.md) (6), [Danvers](../cities/danvers-ma.md) (5)
+By city: [Framingham](../cities/framingham-ma.md) (7), [Boston](../cities/boston-ma.md) (6), [Danvers](../cities/danvers-ma.md) (5), [Plymouth](../cities/plymouth-ma.md) (5)
 
-Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides) (321), [Direct support professionals](#direct-support-professionals) (265)
+Jump to: [Caregivers](#caregivers) (515), [Home health aides](#home-health-aides) (322), [Direct support professionals](#direct-support-professionals) (264)
 
 ## Caregivers
 
-**512 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $21.50, with $20.00 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
+**515 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $21.50, with $20.00 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Cohasset, Wayland and 4 more, MA |  | Dec 30 |
+| Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Cohasset, Wayland and 4 more, MA |  | Dec 31 |
 | Bridge Senior Living | [Resident Caregiver - Franklin, MA](https://carejobs.now/jobs/bridge-senior-living/resident-caregiver-franklin-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Franklin, MA | $19-$20.75/hr | Dec 29 |
 | Associated Home Care | [Caregiver- HHA](https://carejobs.now/jobs/associated-home-care/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Everett, Natick and 6 more, MA | $20-$26/hr | Dec 28 |
 | Associated Home Care | [Caregiver - HHA Short Shifts](https://carejobs.now/jobs/associated-home-care/caregiver-hha-short-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$22/hr | Dec 21 |
@@ -30,15 +30,22 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Guardian Angel Senior Services | [BIL- Caregiver/PCA/HHA/CNA - Lowell, MA](https://carejobs.now/jobs/guardian-angel-senior-services/bil-caregiver-pca-hha-cna-lowell-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Lowell, MA | $18-$20/hr | Dec 23 |
 | Guardian Angel Senior Services | [Companion Caregiver - Hudson, MA](https://carejobs.now/jobs/guardian-angel-senior-services/companion-caregiver-hudson-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Hudson, MA |  | Dec 7 |
 | Right at Home Hyannis | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-hyannis/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Barnstable, MA | $20-$23/hr | Nov 11 |
-| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, MA |  | Dec 31 |
+| Guardian Angel Senior Services | [Caregiver- Homemakers/PCA/HHA - Sudbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/caregiver-homemakers-pca-hha-sudbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Sudbury, MA |  | Dec 30 |
+| Brookdale Senior Living | [Caregiver](https://carejobs.now/jobs/brookdale-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, MA |  | Jan 1 |
+| Senior Helpers | [Caregiver: CNA or HHA](https://carejobs.now/jobs/senior-helpers/caregiver-cna-or-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Scituate, MA |  | Dec 31 |
+| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Millis, Lawrence and 3 more, MA |  | Dec 31 |
+| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wellesley, Natick and 7 more, MA |  | Dec 31 |
+| Home Helpers Home Care of Burlington, MA | [Caregiver Needed for Male Veteran Client on Hospice Care in Reading, MA / $25/Hour](https://carejobs.now/jobs/home-helpers-home-care-of-burlington-ma/caregiver-needed-for-male-veteran-client-on-hospice-care-in-reading-ma-25-hour?utm_source=github&utm_medium=caregiver-jobs-list) | Reading, MA | $25/hr | Dec 31 |
+| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgewater, MA |  | Dec 31 |
+| HouseWorks Home Care | [Day/Evening Site Caregiver (CNA)](https://carejobs.now/jobs/houseworks-home-care/day-evening-site-caregiver-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Newton, MA | $20-$22/hr | Dec 31 |
+| HouseWorks Home Care | [Medical Companion Driver (HHA)](https://carejobs.now/jobs/houseworks-home-care/medical-companion-driver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, MA | $20-$22/hr | Dec 31 |
+| SYNERGY HomeCare (Holbrook, MA) | [Urgent Caregiver Hiring - $21–$24/hr / Flexible Availability](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/urgent-caregiver-hiring-21-24-hr-flexible-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Milford, MA | $21-$24/hr | Dec 31 |
 | Village Caregiving | [Caregiver](https://carejobs.now/jobs/village-caregiving/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Falmouth, Middleborough and 2 more, MA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Patient Care Aide](https://carejobs.now/jobs/concentric-healthcare-solutions/patient-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Beverly, MA |  | Dec 30 |
-| Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Millis, Lawrence and 3 more, MA |  | Dec 30 |
 | Griswold Home Care | [Caregiver](https://carejobs.now/jobs/griswold-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Westfield, Beverly and 4 more, MA |  | Dec 30 |
 | Associated Home Care | [Caregiver - Home Health Aide](https://carejobs.now/jobs/associated-home-care/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Billerica, Tyngsborough and 2 more, MA | $20-$24/hr | Dec 30 |
 | Associated Home Care | [Caregiver - Home Health Aide - Andover, MA](https://carejobs.now/jobs/associated-home-care/caregiver-home-health-aide-andover-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Andover, MA | $20-$21/hr | Dec 30 |
 | Associated Home Care | [Caregiver - Home Health Aide - Chelmsford, MA](https://carejobs.now/jobs/associated-home-care/caregiver-home-health-aide-chelmsford-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Chelmsford, MA | $20-$21/hr | Dec 30 |
-| ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Wellesley, Natick and 7 more, MA |  | Dec 30 |
 | Elara Caring | [Special Care Aide, Personal Care Services](https://carejobs.now/jobs/elara-caring/special-care-aide-personal-care-services?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, MA | $21.00-- 25.00/hour | Dec 30 |
 | Guardian Angel Senior Services | [Care with heart -Become a Caregiver - Milford, MA](https://carejobs.now/jobs/guardian-angel-senior-services/care-with-heart-become-a-caregiver-milford-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Milford, MA | $18-$20/hr | Dec 30 |
 | Guardian Angel Senior Services | [Caregiver – Flexible Hours & Paid Travel Time - Framingham, MA](https://carejobs.now/jobs/guardian-angel-senior-services/caregiver-flexible-hours-paid-travel-time-framingham-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Framingham, MA |  | Dec 30 |
@@ -48,14 +55,12 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | LCS (Life Care Services) | [CNA/Caregiver](https://carejobs.now/jobs/lcs-life-care-services/cna-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Woburn, MA | $20-$25/hr | Dec 29 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fitchburg and Chelmsford, MA |  | Dec 29 |
 | Assisting Hands Home Care | [Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lexington, MA |  | Dec 29 |
+| Home Helpers Home Care of Burlington, MA | [Caregiver Needed for Male Client with MS in Cambridge, MA / $30+/Hour](https://carejobs.now/jobs/home-helpers-home-care-of-burlington-ma/caregiver-needed-for-male-client-with-ms-in-cambridge-ma-30-hour?utm_source=github&utm_medium=caregiver-jobs-list) | Middlesex County, MA | $30-$35/hr | Dec 29 |
 | Professional Care Match | [Hourly Caregiver](https://carejobs.now/jobs/professional-care-match/hourly-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fall River, Warren and 8 more, MA | $18-$22/hr | Dec 29 |
-| SYNERGY HomeCare (Holbrook, MA) | [Caregiver Hiring Now – $21 to $24/hr / Flexible Availability](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/caregiver-hiring-now-21-to-24-hr-flexible-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Quincy, MA | $21-$24/hr | Dec 29 |
 | Life Care Centers of America | [Personal Care Assistant (Non Certified)](https://carejobs.now/jobs/life-care-centers-of-america/personal-care-assistant-non-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Stoneham, MA |  | Dec 28 |
 | Cape Cod Healthcare | [Personal Care Attendant (PCA) Heritage at Falmouth](https://carejobs.now/jobs/cape-cod-healthcare/personal-care-attendant-pca-heritage-at-falmouth?utm_source=github&utm_medium=caregiver-jobs-list) | Falmouth, MA |  | Dec 25 |
-| Homewatch CareGivers | [In Home Caregiver](https://carejobs.now/jobs/homewatch-caregivers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgewater, MA |  | Dec 25 |
 | BAYADA Home Health Care | [Entry Level - PCA Caring for Seniors - Personal Care Aide](https://carejobs.now/jobs/bayada/entry-level-pca-caring-for-seniors-personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bourne, MA |  | Dec 24 |
 | BAYADA Home Health Care | [Caregiver - CNA / HHA - Flexible Day Hours](https://carejobs.now/jobs/bayada/caregiver-cna-hha-flexible-day-hours?utm_source=github&utm_medium=caregiver-jobs-list) | Bourne, MA | $23/hr | Dec 24 |
-| Senior Helpers | [Part - Time Caregiver](https://carejobs.now/jobs/senior-helpers/part-time-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Carlisle, MA | $15-$24/hr | Dec 23 |
 | BAYADA Home Health Care | [Homemakers needed for the Greenfield and surrounding areas](https://carejobs.now/jobs/bayada/homemakers-needed-for-the-greenfield-and-surrounding-areas?utm_source=github&utm_medium=caregiver-jobs-list) | Greenfield, MA | $23.00 / hour | Dec 23 |
 | Visiting Angels of West Springfield | [Caregiver](https://carejobs.now/jobs/visiting-angels-of-west-springfield/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Westfield and West Springfield, MA | $17-$18.5/hr | Dec 23 |
 | Home Helpers Home Care of Burlington, MA | [24 hr shift Caregiver Needed in Danvers and Middleton](https://carejobs.now/jobs/home-helpers-home-care-of-burlington-ma/24-hr-shift-caregiver-needed-in-danvers-and-middleton?utm_source=github&utm_medium=caregiver-jobs-list) | Danvers, MA | $19-$23/hr | Dec 22 |
@@ -64,17 +69,14 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | A Place At Home Merrimack Valley | [Weekend morning caregiver CNA or HHA](https://carejobs.now/jobs/a-place-at-home-merrimack-valley/weekend-morning-caregiver-cna-or-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Dracut, MA | $22-$24/hr | Dec 21 |
 | CMK Home Care | [Greek speaking Caregiver needed](https://carejobs.now/jobs/cmk-home-care/greek-speaking-caregiver-needed?utm_source=github&utm_medium=caregiver-jobs-list) | Watertown, MA | $23/hr | Dec 18 |
 | Visiting Angels - Auburn | [CAREGIVER I All shifts available](https://carejobs.now/jobs/visiting-angels-auburn/caregiver-i-all-shifts-available?utm_source=github&utm_medium=caregiver-jobs-list) | Lexington and Bedford, MA | $17-$22/hr | Dec 18 |
-| Visiting Angels - Auburn | [Daytime Caregiver (6:30 AM – 4:30 PM)](https://carejobs.now/jobs/visiting-angels-auburn/daytime-caregiver-6-30-am-4-30-pm?utm_source=github&utm_medium=caregiver-jobs-list) | Tyngsboro, MA | $18-$22/hr | Dec 18 |
-| Visiting Angels - Auburn | [Full-Time Caregiver – Consistent Hours Available](https://carejobs.now/jobs/visiting-angels-auburn/full-time-caregiver-consistent-hours-available?utm_source=github&utm_medium=caregiver-jobs-list) | Westford, MA | $18-$22/hr | Dec 18 |
-| ComForCare | [Immediate Caregiver/HHA/PCA/CNA Hours in Lakeville MA 22hr](https://carejobs.now/jobs/comforcare/immediate-caregiver-hha-pca-cna-hours-in-lakeville-ma-22hr?utm_source=github&utm_medium=caregiver-jobs-list) | Lakeville, MA | $22/hr | Dec 18 |
-| Atria Senior Living | [Caregiver](https://carejobs.now/jobs/atria-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Newburyport, Burlington and 4 more, MA | $15-$30/hr | Dec 17 |
 
 ## Home health aides
 
-**321 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.00 in the middle. The 54 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
+**322 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.50 and $22.00, with $20.00 in the middle. The 55 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Home Health Aide](https://carejobs.now/jobs/sevita/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, Worcester and 4 more, MA |  | Dec 16 |
 | BAYADA Home Health Care | [HHA, Home Health Aide](https://carejobs.now/jobs/bayada/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Dartmouth and Plymouth, MA |  | Dec 28 |
 | BAYADA Home Health Care | [Home health aide](https://carejobs.now/jobs/bayada/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Lynn and Dedham, MA |  | Dec 21 |
 | Associated Home Care | [Home Health Aide](https://carejobs.now/jobs/associated-home-care/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Taunton, Middleboro and 9 more, MA | $17.50-$25/hr | Dec 21 |
@@ -82,17 +84,16 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Associated Home Care | [Home Health Aide - Driver preferred](https://carejobs.now/jobs/associated-home-care/home-health-aide-driver-preferred?utm_source=github&utm_medium=caregiver-jobs-list) | Kingston, Carver and 1 more, MA | $20-$21/hr | Dec 21 |
 | Associated Home Care | [Home Health Aide/Short Shifts](https://carejobs.now/jobs/associated-home-care/home-health-aide-short-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Brockton, Wareham and 1 more, MA | $20-$25/hr | Dec 21 |
 | BAYADA Home Health Care | [Home Health Aide (HHA)](https://carejobs.now/jobs/bayada/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Waltham, Beverly and 3 more, MA |  | Dec 17 |
-| Sevita | [Home Health Aide](https://carejobs.now/jobs/sevita/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, Worcester and 4 more, MA |  | Dec 16 |
 | BrightStar Care Franchise Network | [Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Waltham and Concord, MA |  | Dec 15 |
 | Senior Helpers | [Certified Home Health Aide (CHHA)](https://carejobs.now/jobs/senior-helpers/certified-home-health-aide-chha?utm_source=github&utm_medium=caregiver-jobs-list) | Lawrence and Danvers, MA | $16.50-$21/hr | Dec 9 |
 | Benchmark Senior Living | [HHA Home Health Aide](https://carejobs.now/jobs/benchmark-senior-living/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Haverhill, MA | $19-$20.50/hr | Nov 25 |
 | BrightStar Care Franchise Network | [Home Health Aide or Caregiver](https://carejobs.now/jobs/brightstar-care-franchise-network/home-health-aide-or-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Belmont, Bedford and 3 more, MA | $17-$22/hr | Nov 11 |
 | UnitedHealth Group | [Home Health Aide Per Diem](https://carejobs.now/jobs/unitedhealth-group/home-health-aide-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Marlborough, MA | $13.00 to $20.00 per hour | Oct 30 |
+| HouseWorks Home Care | [Home Health Aide / CNA](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Canton, Newton and 10 more, MA | $20-$22/hr | Dec 31 |
 | Guardian Angel Senior Services | [Home Care Aide (HHA, CNA, PCA) /no experience - Shrewsbury, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-shrewsbury-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Shrewsbury, MA | $18-$20/hr | Dec 30 |
 | Guardian Angel Senior Services | [CNA HHA CAREGIVERS - North Adams, MA](https://carejobs.now/jobs/guardian-angel-senior-services/cna-hha-caregivers-north-adams-ma?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, MA | $18-$20/hr | Dec 29 |
-| HouseWorks Home Care | [Home Health Aide/CNA](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, Burlington and 10 more, MA | $20-$22/hr | Dec 11 |
 | Guardian Angel Senior Services | [Home Care Aide (HHA, CNA, PCA) /no experience - Natick, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-hha-cna-pca-no-experience-natick-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Natick, MA | $20-$22/hr | Dec 7 |
-| Cape Senior Home Healthcare | [Home Health AIde](https://carejobs.now/jobs/cape-senior-home-healthcare/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$23/hr | Dec 1 |
+| Cape Senior Home Healthcare | [HHA](https://carejobs.now/jobs/cape-senior-home-healthcare/hha?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, MA | $20-$23/hr | Dec 1 |
 | Right at Home Boston Southwest | [Home Health Aide](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Attleboro, MA | $16-$19/hr | Oct 29 |
 | Right at Home Boston Southwest | [Home Health Aide (HHA, CNA, PCA) with Weekend Availability](https://carejobs.now/jobs/right-at-home-boston-southwest/home-health-aide-hha-cna-pca-with-weekend-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Brockton, MA | $16.00-$19.00 per hour | Oct 29 |
 | BrightStar Care Franchise Network | [Certified Home Health Aide](https://carejobs.now/jobs/brightstar-care-franchise-network/certified-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Providence, West Warwick and 7 more, MA | $18-$23/hr | Oct 15 |
@@ -101,11 +102,17 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Croí Health | [Home Health Aide](https://carejobs.now/jobs/cro-health/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Weymouth, MA | $22.00/hr | Jul 9 |
 | Guardian Angel Senior Services | [Home Health Aide/Certified Nursing Assistants/PCA - Medway, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-health-aide-certified-nursing-assistants-pca-medway-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$23/hr | Dec 30 |
 | BrightStar Care Franchise Network | [Home Health Aide HHA Certified Nurses Assistant CNA](https://carejobs.now/jobs/brightstar-care-franchise-network/home-health-aide-hha-certified-nurses-assistant-cna?utm_source=github&utm_medium=caregiver-jobs-list) | Lynn, MA | $19-$25/hr | Dec 28 |
+| Professional Care Match | [Home Health Aide](https://carejobs.now/jobs/professional-care-match/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Plymouth, Mashpee and 7 more, MA | $17-$23/hr | Jan 1 |
+| Professional Care Match | [Home Health Aide or Home Care Assistant in Swampscott MA](https://carejobs.now/jobs/professional-care-match/home-health-aide-or-home-care-assistant-in-swampscott-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Swampscott, MA | $19-$30/hr | Jan 1 |
+| Professional Care Match | [Traveling CNAs HHAs PCAs for MA and Maine Live in and Local Hourly Shifts Caregiver Assignments](https://carejobs.now/jobs/professional-care-match/traveling-cnas-hhas-pcas-for-ma-and-maine-live-in-and-local-hourly-shifts-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Great Barrington, Worcester and 3 more, MA | $16.15-$30/hr | Jan 1 |
+| HouseWorks Home Care | [Home Health Aide / CNA (Short Shifts)](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna-short-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Boston and Newton, MA | $20-$22/hr | Dec 31 |
+| HouseWorks Home Care | [Home Health Aide Weekends Only](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-weekends-only?utm_source=github&utm_medium=caregiver-jobs-list) | Dedham and Newton, MA | $20-$22/hr | Dec 31 |
+| SYNERGY HomeCare (Holbrook, MA) | [Home Health Aide (CNA/HHA/PCA)](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/home-health-aide-cna-hha-pca?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$24/hr | Dec 31 |
+| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bourne and Needham, MA | $13-$28.20/hr | Dec 31 |
 | Brookdale Senior Living | [Home Care Aide](https://carejobs.now/jobs/brookdale-senior-living/home-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Framingham, MA |  | Dec 30 |
+| SYNERGY HomeCare (Holbrook, MA) | [Certified Nursing Assistants, Home Health Aides, and Personal Care Assistants](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/certified-nursing-assistants-home-health-aides-and-personal-care-assistants?utm_source=github&utm_medium=caregiver-jobs-list) | Millis, MA | $21-$24/hr | Dec 30 |
 | Guardian Angel Senior Services | [Home Care Aide for Elderly Clients - Framingham, MA](https://carejobs.now/jobs/guardian-angel-senior-services/home-care-aide-for-elderly-clients-framingham-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Framingham, MA |  | Dec 30 |
 | SYNERGY HomeCare (Holbrook, MA) | [CNA/HHA/PCA Caregiver - $20 to $24 Hourly / Urgent Hiring](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/cna-hha-pca-caregiver-20-to-24-hourly-urgent-hiring?utm_source=github&utm_medium=caregiver-jobs-list) | Holbrook, MA | $20-$24/hr | Dec 30 |
-| SYNERGY HomeCare (Holbrook, MA) | [Home Care Aide – 20 to 40 Hours with Flexible Availability](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/home-care-aide-20-to-40-hours-with-flexible-availability?utm_source=github&utm_medium=caregiver-jobs-list) | Medway, MA | $21-$24/hr | Dec 30 |
-| SYNERGY HomeCare (Holbrook, MA) | [Mattapan Home Care Aides – Urgent Need](https://carejobs.now/jobs/synergy-homecare-holbrook-ma/mattapan-home-care-aides-urgent-need?utm_source=github&utm_medium=caregiver-jobs-list) | N/a, MA | $21-$24/hr | Dec 30 |
 | Senior Helpers | [Home Health Aide](https://carejobs.now/jobs/senior-helpers/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bellingham and Gloucester, MA |  | Dec 29 |
 | Home Matters of Greater Boston West | [Home Health Aides and Personal Care Attendants - Live in Case in Methuen](https://carejobs.now/jobs/home-matters-of-greater-boston-west/home-health-aides-and-personal-care-attendants-live-in-case-in-methuen?utm_source=github&utm_medium=caregiver-jobs-list) | Methuen, MA | $18-$21/hr | Dec 26 |
 | Cape Cod Healthcare | [Certified Hospice Aide McCarthy Care Center](https://carejobs.now/jobs/cape-cod-healthcare/certified-hospice-aide-mccarthy-care-center?utm_source=github&utm_medium=caregiver-jobs-list) | East Sandwich, MA |  | Dec 23 |
@@ -118,33 +125,28 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Home Matters of Greater Boston West | [Home Health Aides & Personal Care Attendants – North Andover/ Morning Shift (10 AM–2 PM, 4 Hours)](https://carejobs.now/jobs/home-matters-of-greater-boston-west/home-health-aides-personal-care-attendants-north-andover-morning-shift-10-am-2-pm-4-hours?utm_source=github&utm_medium=caregiver-jobs-list) | North Andover, MA | $18-$21/hr | Dec 16 |
 | Cape Cod Healthcare | [Certified Home Health Aide, (Per Diem), Martha's Vineyard, VNA of Cape Cod](https://carejobs.now/jobs/cape-cod-healthcare/certified-home-health-aide-per-diem-martha-s-vineyard-vna-of-cape-cod?utm_source=github&utm_medium=caregiver-jobs-list) | Vineyard Haven, MA |  | Dec 16 |
 | Vinfen | [Certified Home Health Aide (Brain Injury)](https://carejobs.now/jobs/vinfen/certified-home-health-aide-brain-injury?utm_source=github&utm_medium=caregiver-jobs-list) | Haverhill, MA | $23.82/hr | Dec 16 |
-| Professional Care Match | [Home Health Aide or Home Care Assistant in Hopkinton MA](https://carejobs.now/jobs/professional-care-match/home-health-aide-or-home-care-assistant-in-hopkinton-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Hopkinton, MA | $19-$30/hr | Dec 16 |
 | Home Matters of Greater Boston West | [Home Health Aides & Personal Care Attendants – Revere / 1 .5 hour shift (10AM to 11:30AM)](https://carejobs.now/jobs/home-matters-of-greater-boston-west/home-health-aides-personal-care-attendants-revere-1-5-hour-shift-10am-to-11-30am?utm_source=github&utm_medium=caregiver-jobs-list) | Revere, MA | $18-$21/hr | Dec 14 |
-| UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Bourne and Needham, MA | $13-$28.20/hr | Dec 13 |
 | Assisting Hands Home Care | [CNA HHA Caregiver](https://carejobs.now/jobs/assisting-hands-home-care/cna-hha-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Norwood, MA | $15-$22/hr | Dec 11 |
 | Assisting Hands Home Care | [Home Care HHA](https://carejobs.now/jobs/assisting-hands-home-care/home-care-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Boston, MA | $19-$22/hr | Dec 11 |
 | Assisting Hands Home Care | [HHA Home Care](https://carejobs.now/jobs/assisting-hands-home-care/hha-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | Quincy, MA | $19-$22/hr | Dec 11 |
-| HouseWorks Home Care | [Home Health Aide / CNA (Short Shifts)](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-cna-short-shifts?utm_source=github&utm_medium=caregiver-jobs-list) | Boston and Newton, MA | $20-$22/hr | Dec 11 |
-| HouseWorks Home Care | [Home Health Aide Weekends Only](https://carejobs.now/jobs/houseworks-home-care/home-health-aide-weekends-only?utm_source=github&utm_medium=caregiver-jobs-list) | Dedham and Newton, MA | $20-$22/hr | Dec 11 |
 | Right at Home Hyannis | [Home Health Aide East Falmouth](https://carejobs.now/jobs/right-at-home-hyannis/home-health-aide-east-falmouth?utm_source=github&utm_medium=caregiver-jobs-list) | Falmouth, MA | $20-$23/hr | Dec 11 |
 | Benchmark Senior Living | [HHA Home Health Aide Part Time](https://carejobs.now/jobs/benchmark-senior-living/hha-home-health-aide-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Framingham, MA | $19-$20.50/hr | Dec 10 |
-| Aviva Senior Living | [CNA/Home Health Aide Full Time 7:00am-3:00pm - Woburn, MA](https://carejobs.now/jobs/aviva-senior-living/cna-home-health-aide-full-time-7-00am-3-00pm-woburn-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Woburn, MA | $21-$23/hr | Dec 9 |
 
 ## Direct support professionals
 
-**265 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.25 and $21.00, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
+**264 open in Massachusetts. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.25 and $21.00, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/massachusetts?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Easton, Westport and 13 more, MA |  | Dec 31 |
+| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, Barre and 8 more, MA |  | Jan 1 |
+| Venture Community Services | [101-18 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/101-18-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Spencer, MA | $17.5-$19/hr | Dec 31 |
+| Venture Community Services | [101-19 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/101-19-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Spencer, MA | $17.50-$19 per hour | Dec 31 |
+| Venture Community Services | [101-13 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/101-13-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Spencer, MA | $17.50 - 19.00 per hour | Dec 31 |
+| Sevita | [Overnight Direct Care Staff](https://carejobs.now/jobs/sevita/overnight-direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Cambridge, MA |  | Dec 31 |
 | People Incorporated | [Direct Care Professional Full Time](https://carejobs.now/jobs/people-incorporated/direct-care-professional-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fall River, Mansfield and 3 more, MA | $21.00 / hour | Dec 31 |
 | People Incorporated | [Direct Care Professional Part Time](https://carejobs.now/jobs/people-incorporated/direct-care-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fall River, MA | $21.00 / hour | Dec 31 |
 | People Incorporated | [Direct Care Professional Per Diem](https://carejobs.now/jobs/people-incorporated/direct-care-professional-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Fall River, Mansfield and 3 more, MA | $19.00 - $20.00/hour | Dec 31 |
-| Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | North Adams, Barre and 9 more, MA |  | Dec 30 |
-| Venture Community Services | [109-11 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/109-11-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Fiskdale, MA | $17.50-$19.00 per hour | Dec 30 |
-| Venture Community Services | [107-10 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/107-10-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Dudley, MA | $17.50 - 19.00 per hour | Dec 30 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Easton, Westport and 13 more, MA |  | Dec 30 |
-| Sevita | [Overnight Direct Care Staff](https://carejobs.now/jobs/sevita/overnight-direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Cambridge, MA |  | Dec 28 |
-| Venture Community Services | [6016-06 Direct Support Professional](https://carejobs.now/jobs/venture-community-services/6016-06-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Dudley, MA | $17.5-$19/hr | Dec 23 |
 | North Suffolk Community Services | [Residential Support Specialist](https://carejobs.now/jobs/north-suffolk-community-services/residential-support-specialist?utm_source=github&utm_medium=caregiver-jobs-list) | Chelsea, Boston and 4 more, MA |  | Dec 21 |
 | May Institute | [Direct Support Professional - Day Hab](https://carejobs.now/jobs/may-institute/direct-support-professional-day-hab?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph and Revere, MA | $21.50/hr | Dec 21 |
 | North Suffolk Community Services | [Residential Support Specialist - ASL](https://carejobs.now/jobs/north-suffolk-community-services/residential-support-specialist-asl?utm_source=github&utm_medium=caregiver-jobs-list) | Revere, MA | $20-$22.40/hr | Dec 17 |
@@ -168,6 +170,7 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Sunshine Village | [Direct Support Professional - Agawam Dayhab - Agawam, MA](https://carejobs.now/jobs/sunshine-village/direct-support-professional-agawam-dayhab-agawam-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Agawam, MA |  | Nov 13 |
 | Nonotuck Resource Associates | [Direct Support Professional (Brockton, MA) - Brockton, MA](https://carejobs.now/jobs/nonotuck-resource-associates/direct-support-professional-brockton-ma-brockton-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Brockton, MA | $22-$24/hr | Nov 13 |
 | Nonotuck Resource Associates | [Direct Support Professional (Sharon, MA) - Sharon, MA](https://carejobs.now/jobs/nonotuck-resource-associates/direct-support-professional-sharon-ma-sharon-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Sharon, MA | $22-$24/hr | Nov 13 |
+| Nonotuck Resource Associates | [Direct Support Professional (Western Mass) - Northampton, MA](https://carejobs.now/jobs/nonotuck-resource-associates/direct-support-professional-western-mass-northampton-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Northampton, MA | $22-$24/hr | Nov 13 |
 | The Minute Man Arc for Human Services | [Day Habilitation Specialist - Concord, MA](https://carejobs.now/jobs/the-minute-man-arc-for-human-services/day-habilitation-specialist-concord-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, MA | $21/hr | Nov 11 |
 | Cooperative for Human Services | [Direct Support Worker](https://carejobs.now/jobs/cooperative-for-human-services/direct-support-worker?utm_source=github&utm_medium=caregiver-jobs-list) | Medford, Saugus and 1 more, MA | $20.69-$22.81/hr | Nov 10 |
 | Arc of Opportunity | [Direct Support Professional-CBDES](https://carejobs.now/jobs/arc-of-opportunity/direct-support-professional-cbdes?utm_source=github&utm_medium=caregiver-jobs-list) | Fitchburg, MA | $20.81-$21.85/hr | Nov 5 |
@@ -175,5 +178,4 @@ Jump to: [Caregivers](#caregivers) (512), [Home health aides](#home-health-aides
 | Northeast Arc | [Direct Support Professional - 2nd shift - Danvers](https://carejobs.now/jobs/northeast-arc/direct-support-professional-2nd-shift-danvers?utm_source=github&utm_medium=caregiver-jobs-list) | Danvers, MA | $23.00 to $24.00 per hour | Nov 5 |
 | Northeast Arc | [Direct Support Professional - Awake](https://carejobs.now/jobs/northeast-arc/direct-support-professional-awake?utm_source=github&utm_medium=caregiver-jobs-list) | Danvers, MA | $23.50-$24.50/ Hour | Nov 5 |
 | Northeast Arc | [Direct Support Professional - Danvers, MA](https://carejobs.now/jobs/northeast-arc/direct-support-professional-danvers-ma?utm_source=github&utm_medium=caregiver-jobs-list) | Danvers, MA | $23.50-$24.50/ Hour | Nov 5 |
-| Needs Center | [Direct Support Professional \~ $1,500 sign-on bonus!](https://carejobs.now/jobs/needs-center/direct-support-professional-1-500-sign-on-bonus?utm_source=github&utm_medium=caregiver-jobs-list) | Billerica, Methuen and 4 more, MA | $20-$21/hr | Nov 5 |
 

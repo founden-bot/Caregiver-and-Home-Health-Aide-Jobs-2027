@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at United Energy Workers 
 
 # United Energy Workers Healthcare: caregiver and home health aide jobs (2027)
 
-**9 open caregiver and home health aide jobs at United Energy Workers Healthcare on this list. Updated Dec 31, 2026.** [United Energy Workers Healthcare on CareJobs.Now](https://carejobs.now/employers/united-energy-workers-healthcare?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**9 open caregiver and home health aide jobs at United Energy Workers Healthcare on this list. Updated Jan 1, 2027.** [United Energy Workers Healthcare on CareJobs.Now](https://carejobs.now/employers/united-energy-workers-healthcare?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 

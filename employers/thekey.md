@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at TheKey, with the pay e
 
 # TheKey: caregiver and home health aide jobs (2027)
 
-**15 open caregiver and home health aide jobs at TheKey on this list. Updated Dec 31, 2026.** [TheKey on CareJobs.Now](https://carejobs.now/employers/thekey?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**13 open caregiver and home health aide jobs at TheKey on this list. Updated Jan 1, 2027.** [TheKey on CareJobs.Now](https://carejobs.now/employers/thekey?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -18,8 +18,6 @@ description: "Open caregiver and home health aide jobs at TheKey, with the pay e
 | [Caregiver (CNA/GNA)](https://carejobs.now/jobs/thekey/caregiver-cna-gna?utm_source=github&utm_medium=caregiver-jobs-list) | Burtonsville, Wheaton-Glenmont and 2 more, MD | $18-$20/hr | Dec 12 |
 | [Caregiver - Short Shifts in South Waterfront](https://carejobs.now/jobs/thekey/caregiver-short-shifts-in-south-waterfront?utm_source=github&utm_medium=caregiver-jobs-list) | Portland, OR | $22-$25/hr | Dec 12 |
 | [Caregivers - Happy Valley / Clackamas](https://carejobs.now/jobs/thekey/caregivers-happy-valley-clackamas?utm_source=github&utm_medium=caregiver-jobs-list) | Happy Valley, OR | $22-$25/hr | Dec 12 |
-| [Caregivers - Mcminville](https://carejobs.now/jobs/thekey/caregivers-mcminville?utm_source=github&utm_medium=caregiver-jobs-list) | McMinnville, OR | $22-$25/hr | Dec 12 |
-| [Experienced Caregiver/Companion](https://carejobs.now/jobs/thekey/experienced-caregiver-companion?utm_source=github&utm_medium=caregiver-jobs-list) | Mansfield, Durham and 23 more, CT | $18-$20/hr | Dec 12 |
 | [In-Home Caregiver - Elkhorn](https://carejobs.now/jobs/thekey/in-home-caregiver-elkhorn?utm_source=github&utm_medium=caregiver-jobs-list) | Elkhorn, NE | $16-$18.5/hr | Dec 12 |
 | [In Home Caregiver](https://carejobs.now/jobs/thekey/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Omaha, NE |  | Dec 3 |
 | [Experienced D.C. HHA](https://carejobs.now/jobs/thekey/experienced-d-c-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Kettering, MD | $20-22 per hour | Oct 30 |

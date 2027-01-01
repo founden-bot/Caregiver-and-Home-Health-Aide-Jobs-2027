@@ -5,9 +5,9 @@ description: "Open caregiver and home health aide jobs at VitalCaring, with the 
 
 # VitalCaring: caregiver and home health aide jobs (2027)
 
-**10 open caregiver and home health aide jobs at VitalCaring on this list. Updated Dec 31, 2026.** [VitalCaring on CareJobs.Now](https://carejobs.now/employers/vitalcaring?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**9 open caregiver and home health aide jobs at VitalCaring on this list. Updated Jan 1, 2027.** [VitalCaring on CareJobs.Now](https://carejobs.now/employers/vitalcaring?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All caregiver and home health aide jobs](../README.md)
 
@@ -18,8 +18,7 @@ description: "Open caregiver and home health aide jobs at VitalCaring, with the 
 | [Home Health Aide, HHA - PRN](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Joplin and Springfield, MO |  | Sep 9 |
 | [Home Health Aide (HHA) - PRN - Beaumont](https://carejobs.now/jobs/vitalcaring/home-health-aide-hha-prn-beaumont?utm_source=github&utm_medium=caregiver-jobs-list) | Beaumont, TX |  | Aug 10 |
 | [Home Health Aide - PRN](https://carejobs.now/jobs/vitalcaring/home-health-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Independence, MO |  | Jul 1 |
-| [Hospice Aide - Full- Time](https://carejobs.now/jobs/vitalcaring/hospice-aide-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Crockett, TX |  | Dec 30 |
-| [Hospice Aide - PRN](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Hammond, LA |  | Dec 10 |
+| [Hospice Aide - PRN](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Hammond, LA |  | Nov 20 |
 | [Hospice Aide - PRN Flex](https://carejobs.now/jobs/vitalcaring/hospice-aide-prn-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Shenandoah, TX |  | Nov 13 |
 | [Hospice Aide](https://carejobs.now/jobs/vitalcaring/hospice-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Corinth, MS |  | Nov 1 |
 | [Home Health Aide - PRN FLEX](https://carejobs.now/jobs/vitalcaring/home-health-aide-prn-flex?utm_source=github&utm_medium=caregiver-jobs-list) | Wichita, KS |  | Apr 30 |
