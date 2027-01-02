@@ -126,6 +126,7 @@ Jump to: [Caregivers](#caregivers) (1,567), [Home health aides](#home-health-aid
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Brownsville, San Angelo and 10 more, TX |  | Dec 31 |
+| Sevita | [Forest Trail Direct Support Professional (Split)](https://carejobs.now/jobs/sevita/forest-trail-direct-support-professional-split?utm_source=github&utm_medium=caregiver-jobs-list) | San Angelo, TX | $10.00-$10.50hr | Jun 23 |
 | Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Corpus Christi, Dallas and 1 more, TX |  | Dec 31 |
 | Community Options | [Direct Support Professional (DSP)](https://carejobs.now/jobs/community-options/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | San Antonio, Lubbock and 2 more, TX | $12.50-$18/hr | Dec 31 |
 | Community Options | [Senior Direct Support Professional](https://carejobs.now/jobs/community-options/senior-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Corpus Christi, San Antonio and 2 more, TX |  | Dec 31 |
@@ -147,6 +148,5 @@ Jump to: [Caregivers](#caregivers) (1,567), [Home health aides](#home-health-aid
 | Right at Home Southeast San Antonio | [Direct Support Professional Caregiver](https://carejobs.now/jobs/right-at-home-southeast-san-antonio/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | La Vernia, TX |  | Oct 29 |
 | Refuge for Women | [Direct Care Associate - PRN](https://carejobs.now/jobs/refuge-for-women/direct-care-associate-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Clute and Denton, TX |  | Oct 15 |
 | Autism Treatment Center | [PRN - Direct Support Professional (SUB)](https://carejobs.now/jobs/autism-treatment-center/prn-direct-support-professional-sub?utm_source=github&utm_medium=caregiver-jobs-list) | San Antonio, TX | $10.00 per hour | Aug 18 |
-| Sevita | [Forest Trail Direct Support Professional (Split)](https://carejobs.now/jobs/sevita/forest-trail-direct-support-professional-split?utm_source=github&utm_medium=caregiver-jobs-list) | San Angelo, TX | $10.00-$10.50hr | Jun 23 |
 | Autism Treatment Center | [Life Skills Trainer](https://carejobs.now/jobs/autism-treatment-center/life-skills-trainer?utm_source=github&utm_medium=caregiver-jobs-list) | Dallas, TX |  | May 5 |
 

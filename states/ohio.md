@@ -17,7 +17,7 @@ Jump to: [Caregivers](#caregivers) (475), [Home health aides](#home-health-aides
 
 ## Caregivers
 
-**475 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
+**475 open in Ohio. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $18.00, with $17.00 in the middle. The 49 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/ohio?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Jump to: [Caregivers](#caregivers) (475), [Home health aides](#home-health-aides
 | Sevita | [Group Home Caregiver](https://carejobs.now/jobs/sevita/group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Geneva and New Franklin, OH |  | Dec 30 |
 | Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Mount Orab, Bexley and 3 more, OH |  | Dec 31 |
 | Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Fayetteville, Loudonville and 15 more, OH |  | Dec 31 |
+| Sunrise Senior Living | [Caregiver PT](https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Parma, OH |  | Dec 3 |
 | Cherished Companions Home Care | [Part-Time Elderly Companion/ Caregiver](https://carejobs.now/jobs/cherished-companions-home-care/part-time-elderly-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Middlefield, OH | $16.75-$18.75/hr | Jun 20, 2025 |
 | Touching Hearts of Cleveland | [Companion Caregiver](https://carejobs.now/jobs/touching-hearts-of-cleveland/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Akron, Wadsworth and 1 more, OH |  | Nov 20 |
 | Right at Home Cleveland West | [Companion Caregiver](https://carejobs.now/jobs/right-at-home-cleveland-west/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cleveland, OH | $13-$15/hr | Oct 29 |

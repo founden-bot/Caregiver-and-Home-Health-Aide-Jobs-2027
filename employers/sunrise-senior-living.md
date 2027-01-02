@@ -5,7 +5,7 @@ description: "Open caregiver and home health aide jobs at Sunrise Senior Living,
 
 # Sunrise Senior Living: caregiver and home health aide jobs (2027)
 
-**22 open caregiver and home health aide jobs at Sunrise Senior Living on this list. Updated Jan 1, 2027.** [Sunrise Senior Living on CareJobs.Now](https://carejobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
+**23 open caregiver and home health aide jobs at Sunrise Senior Living on this list. Updated Jan 1, 2027.** [Sunrise Senior Living on CareJobs.Now](https://carejobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=caregiver-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -24,6 +24,7 @@ description: "Open caregiver and home health aide jobs at Sunrise Senior Living,
 | [Full-time Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/full-time-caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township and Franklin Lakes, NJ |  | Dec 4 |
 | [Part-time Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/part-time-caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, Franklin Lakes and 3 more, NJ |  | Dec 4 |
 | [Caregiver (CHHA or CNA Required)](https://carejobs.now/jobs/sunrise-senior-living/caregiver-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, Morris Plains and 1 more, NJ |  | Dec 3 |
+| [Caregiver PT](https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt?utm_source=github&utm_medium=caregiver-jobs-list) | Parma, OH |  | Dec 3 |
 | [FT Lead Caregiver](https://carejobs.now/jobs/sunrise-senior-living/ft-lead-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Raleigh and Charlotte, NC |  | Dec 3 |
 | [HHA/PT](https://carejobs.now/jobs/sunrise-senior-living/hha-pt?utm_source=github&utm_medium=caregiver-jobs-list) | New York, NY |  | Nov 25 |
 | [Overnight Caregiver (Fridays) - CHHA or CNA Required](https://carejobs.now/jobs/sunrise-senior-living/overnight-caregiver-fridays-chha-or-cna-required?utm_source=github&utm_medium=caregiver-jobs-list) | Randolph Township, NJ |  | Oct 15 |

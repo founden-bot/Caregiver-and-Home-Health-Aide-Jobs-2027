@@ -11,21 +11,17 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (29), [Tucson](../cities/tucson-az.md) (19), [Mesa](../cities/mesa-az.md) (10), [Chandler](../cities/chandler-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (7), [Glendale](../cities/glendale-az.md) (6), [Cottonwood](../cities/cottonwood-az.md) (5), [Gilbert](../cities/gilbert-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (29), [Tucson](../cities/tucson-az.md) (18), [Mesa](../cities/mesa-az.md) (10), [Chandler](../cities/chandler-az.md) (8), [Scottsdale](../cities/scottsdale-az.md) (7), [Cottonwood](../cities/cottonwood-az.md) (5), [Gilbert](../cities/gilbert-az.md) (5), [Glendale](../cities/glendale-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5)
 
 Jump to: [Caregivers](#caregivers) (411), [Home health aides](#home-health-aides) (30), [Direct support professionals](#direct-support-professionals) (115)
 
 ## Caregivers
 
-**411 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.00, with $17.73 in the middle. The 53 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/arizona?utm_source=github&utm_medium=caregiver-jobs-list).
+**411 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.00, with $17.73 in the middle. The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/arizona?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cottonwood, Phoenix and 18 more, AZ |  | Dec 31 |
 | Sevita | [In-Home Caregiver](https://carejobs.now/jobs/sevita/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Prescott, Phoenix and 2 more, AZ |  | Dec 31 |
-| Sevita | [Direct Support Caregiver](https://carejobs.now/jobs/sevita/direct-support-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Glendale, Bullhead City and 1 more, AZ |  | Dec 31 |
-| Sevita | [Mental Health Caregiver](https://carejobs.now/jobs/sevita/mental-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler and Tempe, AZ |  | Dec 29 |
-| Sevita | [Home Health Caregiver](https://carejobs.now/jobs/sevita/home-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Nov 13 |
 | Brookdale Senior Living | [Certified Caregiver](https://carejobs.now/jobs/brookdale-senior-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Tucson, AZ |  | Dec 24 |
 | Spectrum Retirement Communities | [Certified Caregiver, Assisted Living](https://carejobs.now/jobs/spectrum-retirement-communities/certified-caregiver-assisted-living?utm_source=github&utm_medium=caregiver-jobs-list) | Chandler and Mesa, AZ | $19 - $22/hour | Dec 23 |
 | LCS (Life Care Services) | [Certified Caregiver - PRN - Home Care](https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-prn-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $18.50 - $22.50/hour | Dec 21 |
@@ -42,6 +38,7 @@ Jump to: [Caregivers](#caregivers) (411), [Home health aides](#home-health-aides
 | Senior Helpers | [Caregiver](https://carejobs.now/jobs/senior-helpers/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kingman, Second Mesa and 23 more, AZ |  | Dec 31 |
 | Brookdale Senior Living | [Clare Bridge Caregiver](https://carejobs.now/jobs/brookdale-senior-living/clare-bridge-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Gilbert and Mesa, AZ |  | Dec 31 |
 | LCS (Life Care Services) | [Certified Caregiver: Full-Time Nights](https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-full-time-nights?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ | $18.00 - $23.00/hour | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Cottonwood, Phoenix and 18 more, AZ |  | Dec 31 |
 | Sevita | [Caregiver - Part TIme](https://carejobs.now/jobs/sevita/caregiver-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Prescott Valley, Glendale and 5 more, AZ |  | Dec 31 |
 | Sevita | [Behavioral Group Home Caregiver](https://carejobs.now/jobs/sevita/behavioral-group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Phoenix, AZ |  | Dec 31 |
 | ComForCare | [Caregiver](https://carejobs.now/jobs/comforcare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Ahwatukee, Marana and 3 more, AZ |  | Dec 31 |

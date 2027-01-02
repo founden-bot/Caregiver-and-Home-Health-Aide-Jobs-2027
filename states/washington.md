@@ -28,7 +28,6 @@ Jump to: [Caregivers](#caregivers) (501), [Home health aides](#home-health-aides
 | Cascadia Senior Living | [Nursing MC - Caregiver - Per Diem](https://carejobs.now/jobs/cascadia-senior-living/nursing-mc-caregiver-per-diem?utm_source=github&utm_medium=caregiver-jobs-list) | Olympia, WA | $20.06-$25.75/hr | Nov 5 |
 | Cascadia Senior Living | [Nursing - Caregiver - PRN](https://carejobs.now/jobs/cascadia-senior-living/nursing-caregiver-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Yakima, WA | $18.87-$22.3/hr | Oct 26 |
 | Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, Issaquah and 1 more, WA |  | Dec 31 |
-| All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Kelso, Gold Bar and 23 more, WA |  | Dec 17 |
 | Amada Senior Care Southwest Washington | [Certified Caregiver- Benefits paid- Weekly Pay](https://carejobs.now/jobs/amada-senior-care-southwest-washington/certified-caregiver-benefits-paid-weekly-pay?utm_source=github&utm_medium=caregiver-jobs-list) | Vancouver, WA | $15-$20 per hour | Oct 29 |
 | Always Best Care Senior Services | [Certified Caregiver Snohomish County](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver-snohomish-county?utm_source=github&utm_medium=caregiver-jobs-list) | Everett, WA | $22-$25/hr | Aug 19 |
 | Always Best Care Senior Services | [Certified Caregiver](https://carejobs.now/jobs/always-best-care-senior-services/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Edmonds, WA |  | Jun 22 |
@@ -68,6 +67,7 @@ Jump to: [Caregivers](#caregivers) (501), [Home health aides](#home-health-aides
 | Right at Home Renton | [In Home Caregiver CNA HCA](https://carejobs.now/jobs/right-at-home-renton/in-home-caregiver-cna-hca?utm_source=github&utm_medium=caregiver-jobs-list) | Issaquah, WA | $21.3-$25/hr | Dec 18 |
 | WA12, SYNERGY HomeCare of Tri-Cities | [Fulltime Weekend Caregiver](https://carejobs.now/jobs/wa12-synergy-homecare-of-tri-cities/fulltime-weekend-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kennewick, WA | $24-$29/hr | Dec 18 |
 | All Ways Caring HomeCare | [Caregiver](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lakewood, Brewster and 7 more, WA | $13-$27.28/hr | Dec 17 |
+| All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Kelso, Gold Bar and 23 more, WA |  | Dec 17 |
 | Aegis Living | [Caregiver](https://carejobs.now/jobs/aegis-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kirkland, Bellevue and 4 more, WA | $18-$24/hr | Dec 17 |
 | SYNERGY HomeCare (Bellevue, WA) | [In Home Caregiver](https://carejobs.now/jobs/synergy-homecare-bellevue-wa/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Bellevue, WA | $24-$29/hr | Dec 17 |
 

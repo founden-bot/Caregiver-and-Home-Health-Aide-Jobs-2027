@@ -1,11 +1,11 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Tucson, AZ (2027)"
-description: "19 open caregiver and home health aide jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "18 open caregiver and home health aide jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Tucson, AZ (2027)
 
-**19 open caregiver and home health aide jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [caregivers](https://carejobs.now/occupations/caregiver/arizona?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/arizona?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/arizona?utm_source=github&utm_medium=caregiver-jobs-list).
+**18 open caregiver and home health aide jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [caregivers](https://carejobs.now/occupations/caregiver/arizona?utm_source=github&utm_medium=caregiver-jobs-list), [home health aides](https://carejobs.now/occupations/home-health-aide/arizona?utm_source=github&utm_medium=caregiver-jobs-list), [direct support professionals](https://carejobs.now/occupations/direct-support-professional/arizona?utm_source=github&utm_medium=caregiver-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,7 +15,6 @@ description: "19 open caregiver and home health aide jobs in Tucson, Arizona, wi
 |---|---|---|---|
 | BAYADA Home Health Care | [HHA, Home Health Aide](https://carejobs.now/jobs/bayada/hha-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 28 |
 | Brookdale Senior Living | [Certified Caregiver](https://carejobs.now/jobs/brookdale-senior-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 24 |
-| Sevita | [Home Health Caregiver](https://carejobs.now/jobs/sevita/home-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Nov 13 |
 | UnitedHealth Group | [CNA Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/cna-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $13-$25.05/hr | Nov 13 |
 | Sunrise Senior Living | [Caregiver](https://carejobs.now/jobs/sunrise-senior-living/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Sunrise Senior Living | [Certified Caregiver](https://carejobs.now/jobs/sunrise-senior-living/certified-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |

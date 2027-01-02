@@ -1,6 +1,6 @@
 ---
 title: "Caregiver, Home Health Aide and DSP Jobs in Oklahoma (2027)"
-description: "123 open caregiver and home health aide jobs in Oklahoma, at Home of Hope, Angels Care Home Health, Home Helpers Home Care and others, with the pay each posting states. Updated every day."
+description: "123 open caregiver and home health aide jobs in Oklahoma, at Angels Care Home Health, Home Helpers Home Care, ComForCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Caregiver, Home Health Aide and DSP Jobs in Oklahoma (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tulsa](../cities/tulsa-ok.md) (18), [Oklahoma City](../cities/oklahoma-city-ok.md) (15), [Norman](../cities/norman-ok.md) (6)
+By city: [Tulsa](../cities/tulsa-ok.md) (17), [Oklahoma City](../cities/oklahoma-city-ok.md) (15), [Norman](../cities/norman-ok.md) (6)
 
 Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides) (37), [Direct support professionals](#direct-support-professionals) (10)
 
@@ -101,18 +101,15 @@ Jump to: [Caregivers](#caregivers) (76), [Home health aides](#home-health-aides)
 
 ## Direct support professionals
 
-**10 open in Oklahoma. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
+**10 open in Oklahoma. Updated Jan 1, 2027.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/oklahoma?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Home of Hope | [HTS/Direct Support Professional Vinita](https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-vinita?utm_source=github&utm_medium=caregiver-jobs-list) | Vinita, OK | $10-$14.8/hr | Dec 23 |
-| Home of Hope | [HTS/Direct Support Professional Tulsa](https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-tulsa?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK | $11-$14.8/hr | Dec 23 |
-| Home of Hope | [HTS/Direct Support Professional Jay](https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-jay?utm_source=github&utm_medium=caregiver-jobs-list) | Jay, OK | $11-$14.8/hr | Dec 23 |
-| Home of Hope | [HTS/Direct Support Professional Claremore](https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-claremore?utm_source=github&utm_medium=caregiver-jobs-list) | Claremore, OK | $11-$14.8/hr | Dec 23 |
 | Dungarvin | [Direct Support Professional](https://carejobs.now/jobs/dungarvin/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Yukon, Oklahoma City and 1 more, OK |  | Dec 31 |
 | ComForCare | [Direct Care Professional - Senior Services](https://carejobs.now/jobs/comforcare/direct-care-professional-senior-services?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 31 |
 | Home of Hope | [Direct Care Staff Miami](https://carejobs.now/jobs/home-of-hope/direct-care-staff-miami?utm_source=github&utm_medium=caregiver-jobs-list) | Miami, OK | $10/hr | Dec 23 |
 | Home of Hope | [Direct Care Staff Vinita](https://carejobs.now/jobs/home-of-hope/direct-care-staff-vinita?utm_source=github&utm_medium=caregiver-jobs-list) | Vinita, OK | $10/hr | Dec 23 |
+| Home of Hope | [HTS/Direct Support Professional Vinita](https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-vinita?utm_source=github&utm_medium=caregiver-jobs-list) | Vinita, OK | $10-$14.8/hr | Dec 23 |
 | Hands of Heartland | [Direct Support Professional](https://carejobs.now/jobs/hands-of-heartland/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | Dec 15 |
 | Hands of Heartland | [Habilitation Specialist I](https://carejobs.now/jobs/hands-of-heartland/habilitation-specialist-i?utm_source=github&utm_medium=caregiver-jobs-list) | Tulsa, OK |  | May 26 |
 

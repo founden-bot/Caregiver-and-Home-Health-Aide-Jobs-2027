@@ -543,7 +543,6 @@
    "where": "Holly Pond, Baileyton and 1 more, AL",
    "states": [
     "AL",
-    "AZ",
     "FL",
     "GA",
     "IA",
@@ -1329,7 +1328,6 @@
    "where": "Anchorage, Homer and 4 more, AK",
    "states": [
     "AK",
-    "CA",
     "CT",
     "ID",
     "KY",
@@ -1656,55 +1654,6 @@
    "url": "https://carejobs.now/jobs/senior-helpers-of-the-kenai-peninsula/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Caregiver",
-   "employer": "Sevita",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Cottonwood, Phoenix and 18 more, AZ",
-   "states": [
-    "AR",
-    "AZ",
-    "CA",
-    "CO",
-    "DE",
-    "FL",
-    "GA",
-    "IA",
-    "ID",
-    "IL",
-    "IN",
-    "KS",
-    "KY",
-    "LA",
-    "MD",
-    "ME",
-    "MI",
-    "MN",
-    "MO",
-    "MS",
-    "MT",
-    "NC",
-    "ND",
-    "NJ",
-    "NM",
-    "NV",
-    "OH",
-    "OK",
-    "PA",
-    "SC",
-    "TN",
-    "TX",
-    "VA",
-    "WA",
-    "WI",
-    "WV",
-    "WY"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "In-Home Caregiver",
    "employer": "Sevita",
    "kinds": [
@@ -1720,35 +1669,6 @@
    ],
    "posted_on": "2026-12-31",
    "url": "https://carejobs.now/jobs/sevita/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Mental Health Caregiver",
-   "employer": "Sevita",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Chandler and Tempe, AZ",
-   "states": [
-    "AZ",
-    "LA",
-    "MN"
-   ],
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/sevita/mental-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Home Health Caregiver",
-   "employer": "Sevita",
-   "kinds": [
-    "caregiver"
-   ],
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ",
-    "MN"
-   ],
-   "posted_on": "2026-11-13",
-   "url": "https://carejobs.now/jobs/sevita/home-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Certified Caregiver",
@@ -1967,6 +1887,55 @@
    "pay": "$18.00 - $23.00/hour",
    "posted_on": "2026-12-31",
    "url": "https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-full-time-nights?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Caregiver",
+   "employer": "Sevita",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Cottonwood, Phoenix and 18 more, AZ",
+   "states": [
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "DE",
+    "FL",
+    "GA",
+    "IA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MD",
+    "ME",
+    "MI",
+    "MN",
+    "MO",
+    "MS",
+    "MT",
+    "NC",
+    "ND",
+    "NJ",
+    "NM",
+    "NV",
+    "OH",
+    "OK",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WA",
+    "WI",
+    "WV",
+    "WY"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Caregiver - Part TIme",
@@ -9308,6 +9277,20 @@
    "url": "https://carejobs.now/jobs/sevita/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Mental Health Caregiver",
+   "employer": "Sevita",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Kenner, LA",
+   "states": [
+    "LA",
+    "MN"
+   ],
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/sevita/mental-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Caregiver - Own Transportation Required",
    "employer": "AFNB Home Care",
    "kinds": [
@@ -11259,6 +11242,19 @@
    "url": "https://carejobs.now/jobs/sevita/in-home-caregiver-full-time?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Caregiver",
+   "employer": "Sevita",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "North Branch and Fridley, MN",
+   "states": [
+    "MN"
+   ],
+   "posted_on": "2026-11-13",
+   "url": "https://carejobs.now/jobs/sevita/home-health-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Encore at North Branch Caregiver PM shift, NOC Shift PT or FT.",
    "employer": "Encore Senior Living",
    "kinds": [
@@ -12546,8 +12542,7 @@
    "where": "Libby, MT",
    "states": [
     "MT",
-    "NM",
-    "PA"
+    "NM"
    ],
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/addus-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
@@ -12561,8 +12556,7 @@
    "where": "Kalispell, MT",
    "states": [
     "MT",
-    "NM",
-    "PA"
+    "NM"
    ],
    "posted_on": "2026-11-05",
    "url": "https://carejobs.now/jobs/addus-homecare/personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list"
@@ -15834,6 +15828,19 @@
    ],
    "posted_on": "2026-11-11",
    "url": "https://carejobs.now/jobs/wallick-communities/personal-care-assistant-hilliard-oh?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Caregiver PT",
+   "employer": "Sunrise Senior Living",
+   "kinds": [
+    "caregiver"
+   ],
+   "where": "Parma, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/sunrise-senior-living/caregiver-pt?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Part-Time Elderly Companion/ Caregiver",
@@ -29675,6 +29682,20 @@
    "url": "https://carejobs.now/jobs/lake-sunapee-vna/homecare-home-health-aide-lna-part-time-to-full-time?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Home Health Aide - $3k Sign On",
+   "employer": "BrightSpring Health Services",
+   "kinds": [
+    "home-health-aide"
+   ],
+   "where": "Bayonne, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$20.00 - $22.00 / Hour",
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/brightspring-health-services/home-health-aide-3k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Home Health Aide",
    "employer": "Brookdale Senior Living",
    "kinds": [
@@ -39016,58 +39037,6 @@
    "url": "https://carejobs.now/jobs/sevita/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Copy - Direct Support Professional",
-   "employer": "Sevita",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Columbus, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/sevita/copy-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "DSP Southview French lick 4p-12a (Weekends as needed)",
-   "employer": "Sevita",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "French Lick, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/sevita/dsp-southview-french-lick-4p-12a-weekends-as-needed?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "DSP Southview French lick 12a-8a",
-   "employer": "Sevita",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "French Lick, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/sevita/dsp-southview-french-lick-12a-8a?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "FW Wallace Direct Support Professional",
-   "employer": "Sevita",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Merrillville, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-11-09",
-   "url": "https://carejobs.now/jobs/sevita/fw-wallace-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "TEMPORARY Direct Support Professional",
    "employer": "Mosaic",
    "kinds": [
@@ -39204,6 +39173,19 @@
    "pay": "$15-$16.5/hr",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/tangram/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Copy - Direct Support Professional",
+   "employer": "Sevita",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Columbus, IN",
+   "states": [
+    "IN"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/sevita/copy-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Direct Support Professional",
@@ -39564,6 +39546,34 @@
    "pay": "$18–$22/hr",
    "posted_on": "2026-11-06",
    "url": "https://carejobs.now/jobs/sevita/lead-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Direct Support Professional I (Homes)",
+   "employer": "Imagine The Possibilities",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Oskaloosa, Manchester and 9 more, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/imagine-the-possibilities/direct-support-professional-i-homes?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "HCBS Homes Direct Support Professional I",
+   "employer": "Imagine The Possibilities",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Edgewood, Burlington and 4 more, IA",
+   "states": [
+    "IA"
+   ],
+   "pay": "$17-$19/hr",
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/imagine-the-possibilities/hcbs-homes-direct-support-professional-i?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Overnight Direct Care Staff",
@@ -43560,20 +43570,6 @@
    "url": "https://carejobs.now/jobs/monadnock-family-services/residential-support-staff?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "Direct Support Professional (DSP) – Priority Hiring | Fast-Track Application Process Full-Time & Part-Time",
-   "employer": "Our House",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Basking Ridge, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$20-$21/hr",
-   "posted_on": "2026-11-12",
-   "url": "https://carejobs.now/jobs/our-house/direct-support-professional-dsp-priority-hiring-fast-track-application-process-full-time?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Direct Support Professional (DSP) – Priority Hiring | Fast-Track Application Process",
    "employer": "Our House",
    "kinds": [
@@ -44016,6 +44012,20 @@
    "pay": "$20–$26/hr",
    "posted_on": "2026-11-18",
    "url": "https://carejobs.now/jobs/guided-steps/dsp?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "Direct Support Professional (DSP) – Priority Hiring | Fast-Track Application Process Full-Time & Part-Time",
+   "employer": "Our House",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Basking Ridge, NJ",
+   "states": [
+    "NJ"
+   ],
+   "pay": "$20-$21/hr",
+   "posted_on": "2026-11-12",
+   "url": "https://carejobs.now/jobs/our-house/direct-support-professional-dsp-priority-hiring-fast-track-application-process-full-time?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Float Direct Support Professional",
@@ -45636,62 +45646,6 @@
    "url": "https://carejobs.now/jobs/new-avenues-to-independence/direct-support-professional-all-shifts?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
-   "title": "HTS/Direct Support Professional Vinita",
-   "employer": "Home of Hope",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Vinita, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$10-$14.8/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-vinita?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "HTS/Direct Support Professional Tulsa",
-   "employer": "Home of Hope",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Tulsa, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$11-$14.8/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-tulsa?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "HTS/Direct Support Professional Jay",
-   "employer": "Home of Hope",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Jay, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$11-$14.8/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-jay?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "HTS/Direct Support Professional Claremore",
-   "employer": "Home of Hope",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "Claremore, OK",
-   "states": [
-    "OK"
-   ],
-   "pay": "$11-$14.8/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-claremore?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
    "title": "Direct Care Professional - Senior Services",
    "employer": "ComForCare",
    "kinds": [
@@ -45731,6 +45685,20 @@
    "pay": "$10/hr",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/home-of-hope/direct-care-staff-vinita?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
+   "title": "HTS/Direct Support Professional Vinita",
+   "employer": "Home of Hope",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "Vinita, OK",
+   "states": [
+    "OK"
+   ],
+   "pay": "$10-$14.8/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/home-of-hope/hts-direct-support-professional-vinita?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Habilitation Specialist I",
@@ -47172,6 +47140,20 @@
    "url": "https://carejobs.now/jobs/smoky-mountain-childrens-home/direct-care-staff-part-time-group-home?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
+   "title": "Forest Trail Direct Support Professional (Split)",
+   "employer": "Sevita",
+   "kinds": [
+    "direct-support-professional"
+   ],
+   "where": "San Angelo, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$10.00-$10.50hr",
+   "posted_on": "2026-06-23",
+   "url": "https://carejobs.now/jobs/sevita/forest-trail-direct-support-professional-split?utm_source=github&utm_medium=caregiver-jobs-list"
+  },
+  {
    "title": "Direct Support Professional / Caregiver PRN",
    "employer": "Dungarvin",
    "kinds": [
@@ -47372,20 +47354,6 @@
    "pay": "$10.00 per hour",
    "posted_on": "2026-08-18",
    "url": "https://carejobs.now/jobs/autism-treatment-center/prn-direct-support-professional-sub?utm_source=github&utm_medium=caregiver-jobs-list"
-  },
-  {
-   "title": "Forest Trail Direct Support Professional (Split)",
-   "employer": "Sevita",
-   "kinds": [
-    "direct-support-professional"
-   ],
-   "where": "San Angelo, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$10.00-$10.50hr",
-   "posted_on": "2026-06-23",
-   "url": "https://carejobs.now/jobs/sevita/forest-trail-direct-support-professional-split?utm_source=github&utm_medium=caregiver-jobs-list"
   },
   {
    "title": "Life Skills Trainer",

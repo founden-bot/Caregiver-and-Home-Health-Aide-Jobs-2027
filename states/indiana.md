@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All caregiver and home health aide jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Evansville](../cities/evansville-in.md) (24), [Indianapolis](../cities/indianapolis-in.md) (17), [South Bend](../cities/south-bend-in.md) (12), [Fort Wayne](../cities/fort-wayne-in.md) (9), [Lafayette](../cities/lafayette-in.md) (7), [Valparaiso](../cities/valparaiso-in.md) (7), [Merrillville](../cities/merrillville-in.md) (6), [Bloomington](../cities/bloomington-in.md) (5), [Fishers](../cities/fishers-in.md) (5), [Greenwood](../cities/greenwood-in.md) (5), [Marion](../cities/marion-in.md) (5)
+By city: [Evansville](../cities/evansville-in.md) (24), [Indianapolis](../cities/indianapolis-in.md) (17), [South Bend](../cities/south-bend-in.md) (12), [Fort Wayne](../cities/fort-wayne-in.md) (9), [Lafayette](../cities/lafayette-in.md) (7), [Valparaiso](../cities/valparaiso-in.md) (7), [Bloomington](../cities/bloomington-in.md) (5), [Fishers](../cities/fishers-in.md) (5), [Greenwood](../cities/greenwood-in.md) (5), [Marion](../cities/marion-in.md) (5), [Merrillville](../cities/merrillville-in.md) (5)
 
 Jump to: [Caregivers](#caregivers) (288), [Home health aides](#home-health-aides) (205), [Direct support professionals](#direct-support-professionals) (126)
 
@@ -167,28 +167,25 @@ Jump to: [Caregivers](#caregivers) (288), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**126 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.25 and $18.05, with $17.00 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
+**126 open in Indiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $15.25 and $18.05, with $17.00 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/indiana?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Seymour, New Albany and 23 more, IN |  | Dec 31 |
 | Sevita | [Direct Support Professional/Caregiver](https://carejobs.now/jobs/sevita/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Franklin, IN |  | Sep 29 |
-| Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, New Haven and 1 more, IN |  | Dec 29 |
-| Sevita | [Copy - Direct Support Professional](https://carejobs.now/jobs/sevita/copy-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus, IN |  | Dec 14 |
-| Sevita | [DSP Southview French lick 4p-12a (Weekends as needed)](https://carejobs.now/jobs/sevita/dsp-southview-french-lick-4p-12a-weekends-as-needed?utm_source=github&utm_medium=caregiver-jobs-list) | French Lick, IN |  | Dec 14 |
-| Sevita | [DSP Southview French lick 12a-8a](https://carejobs.now/jobs/sevita/dsp-southview-french-lick-12a-8a?utm_source=github&utm_medium=caregiver-jobs-list) | French Lick, IN |  | Dec 9 |
-| Sevita | [FW Wallace Direct Support Professional](https://carejobs.now/jobs/sevita/fw-wallace-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Merrillville, IN |  | Nov 9 |
 | Mosaic | [TEMPORARY Direct Support Professional](https://carejobs.now/jobs/mosaic/temporary-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | South Bend, Elkhart and 1 more, IN |  | Dec 23 |
 | Help at Home | [Bilingual Spanish Direct Support Professional - Fort Wayne, IN](https://carejobs.now/jobs/help-at-home/bilingual-spanish-direct-support-professional-fort-wayne-in?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, IN |  | Jan 1 |
 | Help at Home | [Direct Support Professional - Attica, IN](https://carejobs.now/jobs/help-at-home/direct-support-professional-attica-in?utm_source=github&utm_medium=caregiver-jobs-list) | Attica, IN |  | Jan 1 |
 | Help at Home | [Direct Support Professional - Auburn, IN](https://carejobs.now/jobs/help-at-home/direct-support-professional-auburn-in?utm_source=github&utm_medium=caregiver-jobs-list) | Auburn, IN |  | Jan 1 |
 | Dungarvin | [Direct support professional (DSP)/ Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN |  | Dec 30 |
 | Dungarvin | [DSP](https://carejobs.now/jobs/dungarvin/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, Franklin and 4 more, IN |  | Dec 29 |
+| Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) | Fort Wayne, New Haven and 1 more, IN |  | Dec 29 |
 | Dungarvin | [Direct Support Professional / Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Shelbyville, IN |  | Dec 28 |
 | AW Holdings | [DSP Career Coach](https://carejobs.now/jobs/aw-holdings/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond and Fort Wayne, IN | $15-$16/hr | Dec 18 |
 | Benchmark Human Services-IN | [DSP Career Coach](https://carejobs.now/jobs/benchmark-human-services-in/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | Richmond and Fort Wayne, IN | $15-$16/hr | Dec 18 |
 | Services & Supports | [Direct Support Professional-Noblesville- Facility Based](https://carejobs.now/jobs/services-and-supports/direct-support-professional-noblesville-facility-based?utm_source=github&utm_medium=caregiver-jobs-list) | Noblesville, IN | $18.18/hr | Dec 17 |
 | Tangram | [Direct Support Professional](https://carejobs.now/jobs/tangram/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis and Lafayette, IN | $15-$16.5/hr | Dec 16 |
+| Sevita | [Copy - Direct Support Professional](https://carejobs.now/jobs/sevita/copy-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Columbus, IN |  | Dec 14 |
 | Supportive Community Innovations | [Direct Support Professional](https://carejobs.now/jobs/supportive-community-innovations/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Evansville, IN | $17/hr | Dec 10 |
 | Opportunities for Positive Growth | [Direct Support Professional FT/PT Days and Weekends](https://carejobs.now/jobs/opportunities-for-positive-growth/direct-support-professional-ft-pt-days-and-weekends?utm_source=github&utm_medium=caregiver-jobs-list) | Fishers, IN | $17/hr | Dec 2 |
 | Damar Services | [Advanced Direct Support Professional](https://carejobs.now/jobs/damar-services/advanced-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Indianapolis, IN |  | Dec 2 |

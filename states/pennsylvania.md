@@ -17,7 +17,7 @@ Jump to: [Caregivers](#caregivers) (1,129), [Home health aides](#home-health-aid
 
 ## Caregivers
 
-**1,129 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $14.50 and $17.50, with $16.50 in the middle. The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
+**1,129 open in Pennsylvania. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $14.50 and $17.50, with $16.50 in the middle. The 48 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/pennsylvania?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,8 +26,6 @@ Jump to: [Caregivers](#caregivers) (1,129), [Home health aides](#home-health-aid
 | Sevita | [Overnight Caregiver](https://carejobs.now/jobs/sevita/overnight-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Kingston and Mountain Top, PA |  | Dec 31 |
 | DON Services | [Personal Care Attendant- Ambridge PA. Beaver County](https://carejobs.now/jobs/don-services/personal-care-attendant-ambridge-pa-beaver-county?utm_source=github&utm_medium=caregiver-jobs-list) | Ambridge, PA |  | Oct 29 |
 | Garden Spot Village | [Homemaker - Skilled Nursing](https://carejobs.now/jobs/garden-spot-village/homemaker-skilled-nursing?utm_source=github&utm_medium=caregiver-jobs-list) | New Holland, PA | $17.75/hr | Mar 19 |
-| Addus HomeCare | [CAREGIVER](https://carejobs.now/jobs/addus-homecare/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Lancaster, State College and 13 more, PA |  | Nov 5 |
-| Addus HomeCare | [Personal Care Aide](https://carejobs.now/jobs/addus-homecare/personal-care-aide?utm_source=github&utm_medium=caregiver-jobs-list) | DuBois, Brookville and 2 more, PA |  | Nov 5 |
 | Sevita | [Evening Caregiver](https://carejobs.now/jobs/sevita/evening-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Clarks Summit, PA | $16/hour | Dec 18 |
 | Helping Hand Nurse | [Caregiver HHA](https://carejobs.now/jobs/helping-hand-nurse/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Media and Bensalem Township, PA | $13-$14/hr | Dec 15 |
 | Caresense Home Health | [Caregiver / HHA](https://carejobs.now/jobs/caresense-home-health/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Philadelphia, Pittsburgh and 1 more, PA | $11-$15/hr | Nov 19 |

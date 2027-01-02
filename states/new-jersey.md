@@ -77,10 +77,11 @@ Jump to: [Caregivers](#caregivers) (278), [Home health aides](#home-health-aides
 
 ## Home health aides
 
-**676 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.81 and $20.50, with $19.50 in the middle. The 62 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
+**676 open in New Jersey. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.81 and $20.50, with $19.50 in the middle. The 63 below are some of them: [all of them, with filters](https://carejobs.now/occupations/home-health-aide/new-jersey?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BrightSpring Health Services | [Home Health Aide - $3k Sign On](https://carejobs.now/jobs/brightspring-health-services/home-health-aide-3k-sign-on?utm_source=github&utm_medium=caregiver-jobs-list) | Bayonne, NJ | $20.00 - $22.00 / Hour | Oct 19 |
 | Brookdale Senior Living | [Home Health Aide](https://carejobs.now/jobs/brookdale-senior-living/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Emerson, Wayne Township and 4 more, NJ |  | Dec 29 |
 | Hunterdon Health Care System | [Home Health Aide Certified](https://carejobs.now/jobs/hunterdon-health-care-system/home-health-aide-certified?utm_source=github&utm_medium=caregiver-jobs-list) | Flemington, NJ | $20.50-$25.63/hr | Dec 22 |
 | BAYADA Home Health Care | [Home health aide](https://carejobs.now/jobs/bayada/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Livingston Township and Mount Laurel Township, NJ |  | Dec 21 |
@@ -150,12 +151,11 @@ Jump to: [Caregivers](#caregivers) (278), [Home health aides](#home-health-aides
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cherry Hill Township, Mays Landing and 23 more, NJ |  | Dec 31 |
-| Our House | [Direct Support Professional (DSP) – Priority Hiring / Fast-Track Application Process Full-Time & Part-Time](https://carejobs.now/jobs/our-house/direct-support-professional-dsp-priority-hiring-fast-track-application-process-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Basking Ridge, NJ | $20-$21/hr | Nov 12 |
 | Our House | [Direct Support Professional (DSP) – Priority Hiring / Fast-Track Application Process](https://carejobs.now/jobs/our-house/direct-support-professional-dsp-priority-hiring-fast-track-application-process?utm_source=github&utm_medium=caregiver-jobs-list) | Bridgewater Township and Summit, NJ | $20-$21/hr | Nov 12 |
 | Merakey | [Direct Support Professional](https://carejobs.now/jobs/merakey/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cinnaminson Township, Alloway Township and 8 more, NJ |  | Jan 1 |
 | Merakey | [Direct Support Professional - PRN](https://carejobs.now/jobs/merakey/direct-support-professional-prn?utm_source=github&utm_medium=caregiver-jobs-list) | Marlton, NJ |  | Jan 1 |
 | Keystone Human Services | [Intellectual Disability - Direct Support Professional](https://carejobs.now/jobs/keystone-human-services/intellectual-disability-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Linden, Bound Brook and 1 more, NJ |  | Jan 1 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cherry Hill Township, Mays Landing and 23 more, NJ |  | Dec 31 |
 | Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Scotch Plains Township, Westfield and 18 more, NJ |  | Dec 31 |
 | Community Options | [Direct Support Professional (DSP)](https://carejobs.now/jobs/community-options/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Livingston Township and Moorestown Township, NJ | $12.50-$18/hr | Dec 31 |
 | Dungarvin | [Direct support professional (DSP)/ Caregiver](https://carejobs.now/jobs/dungarvin/direct-support-professional-dsp-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Piscataway Township, Howell Township and 3 more, NJ |  | Dec 30 |
@@ -191,4 +191,5 @@ Jump to: [Caregivers](#caregivers) (278), [Home health aides](#home-health-aides
 | Ameriwell Care | [Direct Support Professional (DSP) – Consistent Daytime Hours + 401(k)](https://carejobs.now/jobs/ameriwell-care/direct-support-professional-dsp-consistent-daytime-hours-401-k?utm_source=github&utm_medium=caregiver-jobs-list) | Boonton, NJ | $22-$25/hr | Nov 21 |
 | ASG Home Care | [Overnight DSP](https://carejobs.now/jobs/asg-home-care/overnight-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Buena, NJ | $18-$24/hr | Nov 19 |
 | Guided Steps | [DSP](https://carejobs.now/jobs/guided-steps/dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Atlantic County, Edison Township and 1 more, NJ | $20-$26/hr | Nov 18 |
+| Our House | [Direct Support Professional (DSP) – Priority Hiring / Fast-Track Application Process Full-Time & Part-Time](https://carejobs.now/jobs/our-house/direct-support-professional-dsp-priority-hiring-fast-track-application-process-full-time?utm_source=github&utm_medium=caregiver-jobs-list) | Basking Ridge, NJ | $20-$21/hr | Nov 12 |
 

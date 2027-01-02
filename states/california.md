@@ -17,7 +17,7 @@ Jump to: [Caregivers](#caregivers) (2,059), [Home health aides](#home-health-aid
 
 ## Caregivers
 
-**2,059 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $21.50, with $20.25 in the middle. The 51 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/california?utm_source=github&utm_medium=caregiver-jobs-list).
+**2,059 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $21.50, with $20.25 in the middle. The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/caregiver/california?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,7 +28,6 @@ Jump to: [Caregivers](#caregivers) (2,059), [Home health aides](#home-health-aid
 | Maxim Healthcare Services | [Behavioral Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/behavioral-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Pleasanton and Fairfield, CA | $22-$30/hr | Dec 18 |
 | Sunrise Senior Living | [Care Manager](https://carejobs.now/jobs/sunrise-senior-living/care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Riverside, Thousand Oaks and 17 more, CA |  | Dec 31 |
 | Sunrise Senior Living | [Lead Care Manager](https://carejobs.now/jobs/sunrise-senior-living/lead-care-manager?utm_source=github&utm_medium=caregiver-jobs-list) | Beverly Hills, Oceanside and 1 more, CA |  | Dec 31 |
-| All Ways Caring HomeCare | [Caregiver/Home Health Aide](https://carejobs.now/jobs/all-ways-caring-homecare/caregiver-home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | Concord, Discovery Bay and 19 more, CA |  | Dec 17 |
 | Maxim Healthcare Services | [Companion Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Visalia, Merced and 6 more, CA |  | Dec 29 |
 | Maxim Healthcare Services | [In-Home Companion Caregiver](https://carejobs.now/jobs/maxim-healthcare-services/in-home-companion-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | Antioch and Concord, CA | $20.34 - $21.50/hour | Dec 22 |
 | ComForCare | [Caregiver / HHA](https://carejobs.now/jobs/comforcare/caregiver-hha?utm_source=github&utm_medium=caregiver-jobs-list) | Chula Vista, CA | $13-$20/hr | Oct 21 |

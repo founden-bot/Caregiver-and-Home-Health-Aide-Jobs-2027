@@ -94,12 +94,14 @@ Jump to: [Caregivers](#caregivers) (207), [Home health aides](#home-health-aides
 
 ## Direct support professionals
 
-**94 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.75, with $17.32 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
+**94 open in Iowa. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $18.75, with $17.32 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/direct-support-professional/iowa?utm_source=github&utm_medium=caregiver-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Shelby, Council Bluffs and 20 more, IA |  | Dec 31 |
 | Sevita | [Lead Direct Support Professional](https://carejobs.now/jobs/sevita/lead-direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids and Marion, IA | $18-$22/hr | Nov 6 |
+| Imagine The Possibilities | [Direct Support Professional I (Homes)](https://carejobs.now/jobs/imagine-the-possibilities/direct-support-professional-i-homes?utm_source=github&utm_medium=caregiver-jobs-list) | Oskaloosa, Manchester and 9 more, IA | $17-$19/hr | Oct 20 |
+| Imagine The Possibilities | [HCBS Homes Direct Support Professional I](https://carejobs.now/jobs/imagine-the-possibilities/hcbs-homes-direct-support-professional-i?utm_source=github&utm_medium=caregiver-jobs-list) | Edgewood, Burlington and 4 more, IA | $17-$19/hr | Oct 20 |
 | Amergis Healthcare Staffing | [Direct Support Professional (DSP)](https://carejobs.now/jobs/amergis/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | Garnavillo, Guttenberg and 5 more, IA |  | Jan 1 |
 | Sevita | [Overnight Direct Care Staff](https://carejobs.now/jobs/sevita/overnight-direct-care-staff?utm_source=github&utm_medium=caregiver-jobs-list) | Cedar Rapids, IA |  | Dec 31 |
 | Community Options | [Direct Support Professional](https://carejobs.now/jobs/community-options/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) | Council Bluffs, IA |  | Dec 31 |

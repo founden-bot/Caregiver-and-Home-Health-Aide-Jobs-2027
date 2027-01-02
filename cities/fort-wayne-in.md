@@ -14,11 +14,11 @@ description: "9 open caregiver and home health aide jobs in Fort Wayne, Indiana,
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Help at Home | [Home Health Aide - Fort Wayne, IN](https://carejobs.now/jobs/help-at-home/home-health-aide-fort-wayne-in?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
-| Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Community Home Health Care & CIHC | [Caregiver HHA/CNA](https://carejobs.now/jobs/community-home-health-care-and-cihc/caregiver-hha-cna?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 4 |
 | Community Home Health Care & CIHC | [Home Health Aide (HHA)](https://carejobs.now/jobs/community-home-health-care-and-cihc/home-health-aide-hha?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 4 |
 | Help at Home | [Bilingual Spanish Direct Support Professional - Fort Wayne, IN](https://carejobs.now/jobs/help-at-home/bilingual-spanish-direct-support-professional-fort-wayne-in?utm_source=github&utm_medium=caregiver-jobs-list) |  | Jan 1 |
 | Elara Caring | [Lead Caregiver - PRN/On-Call](https://carejobs.now/jobs/elara-caring/lead-caregiver-prn-on-call?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 30 |
+| Sevita | [Direct Support Professional Part-Time](https://carejobs.now/jobs/sevita/direct-support-professional-part-time?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | AW Holdings | [DSP Career Coach](https://carejobs.now/jobs/aw-holdings/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Dec 18 |
 | Benchmark Human Services-IN | [DSP Career Coach](https://carejobs.now/jobs/benchmark-human-services-in/dsp-career-coach?utm_source=github&utm_medium=caregiver-jobs-list) | $15-$16/hr | Dec 18 |
 | Community Home Health Care & CIHC | [HHA -Home Health Aide North](https://carejobs.now/jobs/community-home-health-care-and-cihc/hha-home-health-aide-north?utm_source=github&utm_medium=caregiver-jobs-list) | $16-$18/hr | Nov 17 |

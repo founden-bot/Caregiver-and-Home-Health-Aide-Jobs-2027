@@ -13,8 +13,6 @@ description: "29 open caregiver and home health aide jobs in Phoenix, Arizona, w
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
-| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | Sevita | [In-Home Caregiver](https://carejobs.now/jobs/sevita/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | LCS (Life Care Services) | [Certified Caregiver - PRN - Home Care](https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-prn-home-care?utm_source=github&utm_medium=caregiver-jobs-list) | $18.50 - $22.50/hour | Dec 21 |
 | Humana | [Home Health Aide](https://carejobs.now/jobs/humana/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $33,700-$56,900/yr | Oct 21 |
@@ -24,6 +22,8 @@ description: "29 open caregiver and home health aide jobs in Phoenix, Arizona, w
 | Community Options | [Direct Support Professional (DSP)](https://carejobs.now/jobs/community-options/direct-support-professional-dsp?utm_source=github&utm_medium=caregiver-jobs-list) | $12.50-$18/hr | Dec 31 |
 | LCS (Life Care Services) | [Certified Caregiver: Full-Time Nights](https://carejobs.now/jobs/lcs-life-care-services/certified-caregiver-full-time-nights?utm_source=github&utm_medium=caregiver-jobs-list) | $18.00 - $23.00/hour | Dec 31 |
 | Sevita | [Behavioral Group Home Caregiver](https://carejobs.now/jobs/sevita/behavioral-group-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Sevita | [Caregiver](https://carejobs.now/jobs/sevita/caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
+| Sevita | [Direct Support Professional](https://carejobs.now/jobs/sevita/direct-support-professional?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Home Health Aide](https://carejobs.now/jobs/unitedhealth-group/home-health-aide?utm_source=github&utm_medium=caregiver-jobs-list) | $13-$28.20/hr | Dec 31 |
 | Senior Helpers | [In Home Caregiver](https://carejobs.now/jobs/senior-helpers/in-home-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) |  | Dec 29 |
 | Valley of the Sun Homecare | [Phoenix Full Time Potential Caregiver](https://carejobs.now/jobs/valley-of-the-sun-homecare/phoenix-full-time-potential-caregiver?utm_source=github&utm_medium=caregiver-jobs-list) | $18-$23.25/hr | Dec 29 |
